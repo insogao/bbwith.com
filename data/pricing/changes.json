@@ -1125,5 +1125,91 @@
   "period": "year_monthly",
   "from": "16 USD",
   "to": "20 USD"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "gemini",
+  "kind": "promo",
+  "title": "大学生免费一年Pro",
+  "detail": "可免费获得 12 个月 Google AI Pro 订阅"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "grok",
+  "kind": "promo",
+  "title": "高级版黑五特价",
+  "detail": "首2个月共$30，之后每月$30"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro 限时积分礼",
+  "detail": "40 美元 Computer 积分"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max 限时积分礼",
+  "detail": "350 美元 Computer 积分"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion用量限时优惠",
+  "detail": "Copilot Fusion 使用费享30%折扣，截止12月31日。"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "suno",
+  "kind": "promo",
+  "title": "黑五年度方案额外7折",
+  "detail": "首年价 Pro $67.20、Premier $201.60、Platinum $840；续费分别$96/$288/$1,200每年。"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创企业资助计划",
+  "detail": "免费 12 个月，含 3300 万字符额度"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "黑五最高省61%",
+  "detail": "指定方案享优惠，限时赠1个月会员及180天无限生成。"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "月付首3月65折",
+  "detail": "Standard $6.5/月、Pro $24/月、Premier $135/月、Ultra+ $402/月；限前 3 个月，之后分别按 $8.8、$32.56、$181.99、$544.99/月续费；一次性优惠，可随时取消"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级加10%",
+  "detail": "输入推荐码升级，可额外获得 10% 升级权益"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费积分",
+  "detail": "登录后可在个人工作区领取限时免费积分，并享订阅者专属权益"
+ },
+ {
+  "t": "2026-11-29 06:42",
+  "id": "manus",
+  "kind": "price",
+  "plan": "Max",
+  "period": "year",
+  "from": "1600 USD",
+  "to": "2000 USD"
  }
 ]
