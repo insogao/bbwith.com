@@ -1211,5 +1211,166 @@
   "period": "year",
   "from": "1600 USD",
   "to": "2000 USD"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "gemini",
+  "kind": "promo",
+  "title": "大学生免费用 Pro 一年",
+  "detail": "可免费使用完整 Pro 方案 12 个月"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "grok",
+  "kind": "promo",
+  "title": "黑五买1送1",
+  "detail": "首2个月共30美元，之后每月30美元"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro限时赠40美元积分",
+  "detail": "额外赠送 40 美元 Computer 积分"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max限时赠350美元积分",
+  "detail": "额外赠送 350 美元 Computer 积分"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion 用量七折",
+  "detail": "Copilot Fusion 用量享 30% 折扣，截止 2026-12-31。"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "suno",
+  "kind": "price",
+  "plan": "Pro",
+  "period": "month",
+  "from": "10 USD",
+  "to": "8 GBP"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "suno",
+  "kind": "price",
+  "plan": "Pro",
+  "period": "year",
+  "from": "67.2 USD",
+  "to": "50.4 GBP"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "suno",
+  "kind": "price",
+  "plan": "Premier",
+  "period": "month",
+  "from": "30 USD",
+  "to": "22 GBP"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "suno",
+  "kind": "price",
+  "plan": "Premier",
+  "period": "year",
+  "from": "201.6 USD",
+  "to": "151.2 GBP"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "suno",
+  "kind": "price",
+  "plan": "Platinum",
+  "period": "month",
+  "from": "120 USD",
+  "to": "90 GBP"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "suno",
+  "kind": "price",
+  "plan": "Platinum",
+  "period": "year",
+  "from": "840 USD",
+  "to": "630 GBP"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "黑五最高 55% 折扣",
+  "detail": "适用于 ElevenCreative 付费方案"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 黑五首年特价",
+  "detail": "首年 99 美元，之后 220 美元/年"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Pro 黑五首年特价",
+  "detail": "首年 445.50 美元，之后 990 美元/年"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创免费 12 个月",
+  "detail": "含 3300 万字符，用于构建、发布和测试"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "黑五限时折扣",
+  "detail": "指定方案最高 61% 折扣"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "限时会员赠送",
+  "detail": "额外获得 1 个月会籍"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "无限生成赠送",
+  "detail": "额外 180 天无限轻松生成"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首3月享35%折扣",
+  "detail": "月付首3个月：Standard $6.5后$8.8/月；Pro $24后$32.56/月；Premier $135后$181.99/月；Ultra+ $402后$544.99/月；一次性优惠，可取消。"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "年付限时5折",
+  "detail": "年付订阅适用，享50%折扣"
+ },
+ {
+  "t": "2026-11-30 06:43",
+  "id": "manus",
+  "kind": "price",
+  "plan": "Max",
+  "period": "year",
+  "from": "2000 USD",
+  "to": "1600 USD"
  }
 ]
