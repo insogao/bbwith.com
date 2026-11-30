@@ -968,6 +968,7 @@ def build_home(day, cur, chg, prev):
 <h2>每个会员，各种买法的到手价</h2>
 {freshness(day)}
 {overview_table(day, cur)}
+<p class="src">按产品看各档位最便宜的地区：{" · ".join(f'<a href="/{p}/">{e(PRODUCTS[p]["name"].split("（")[0])}</a>' for p in PRODUCTS if any(k[0] == p for k in cur))}</p>
 <p class="src"><a href="/daily/{date}/">今日价格日报</a> · <a href="/ai-pricing/">更多 AI 产品的官网价格</a></p>
 """
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": SITE_NAME, "url": SITE + "/", "inLanguage": "zh-CN"},
@@ -1274,6 +1275,16 @@ def build_deal_hubs(day, cur):
     return urls
 
 
+# Search title/description for a deal while it runs (seo 2026-11-30): answer "can I still get it, how" instead of
+# the launch-week headline. Facts are the deal file's own (eligibility / how / end); dropped once the deal ends.
+DEAL_SEO = {
+    "google-ai-black-friday-2026": (
+        "Google AI Pro / Plus 黑五最高 5 折：11 月 27 日起非订阅用户也能买，怎么参加 · 比比价",
+        "Google AI Plus / Pro 黑五最高 5 折：现有订阅用户 11/20 起、非订阅用户 11/27 起可参加。登录 Google One 的 Google AI"
+        " 方案页点顶部横幅进入，折扣因账号而异，以结账页为准；预计 12 月 2 日前后结束。"),
+}
+
+
 def build_deals(day):
     for d in DEALS:
         path = deal_url(d)
@@ -1301,7 +1312,8 @@ def build_deals(day):
                       "dateModified": d["verified_on"], "expires": d.get("end"), "inLanguage": "zh-CN", "description": d["summary"],
                       "mainEntityOfPage": SITE + path, "author": {"@type": "Organization", "name": SITE_NAME, "url": SITE},
                       "publisher": {"@type": "Organization", "name": SITE_NAME, "url": SITE}}]
-        write(path, page(f"{d['title']}（{zh_date(d['start'])}）· 比比价", d["summary"][:150], path, body, ld, d["verified_on"]))
+        t_, d_ = DEAL_SEO.get(d["id"], (None, None)) if d["active"] else (None, None)
+        write(path, page(t_ or f"{d['title']}（{zh_date(d['start'])}）· 比比价", d_ or d["summary"][:150], path, body, ld, d["verified_on"]))
     rows = lambda ds: "".join(f'<li data-prod="{d["product"]}"><a href="{deal_url(d)}">{e(d["title"])}</a> <small>{e(d["discount"])} · {e(deal_period(d))}</small></li>' for d in ds)
     cr_html, cr_ld = crumbs([("首页", "/"), ("优惠", "/deals/")])
     # group the auto-detected offers by product, one card each
@@ -1331,8 +1343,16 @@ def build_deals(day):
 </div>
 <p class="hint">活动内容以官网结账页为准。更新于 {e(PRICING.get("time", ""))}（北京时间）。<a href="/ai-pricing/">各家 AI 官方价格 →</a></p>
 {f'<h2>已结束</h2><ul class="list">{rows(ended)}</ul>' if ended else ''}"""
-    write("/deals/", page("AI 会员优惠：ChatGPT、Claude、Gemini、Midjourney、可灵等限时折扣 · 比比价",
-                          "ChatGPT、Claude、Gemini 等 AI 会员正在进行的折扣、首月优惠和限时活动，每天更新。", "/deals/", body, [cr_ld], day["date"]))
+    # seo 2026-11-30: say how many offers are live and name the first few, so the result answers "what's on sale now"
+    short = lambda n: re.split(r"（| / ", n)[0]
+    offers = [(short(PRODUCTS.get(d["product"], {"name": d["product"]})["name"]), re.sub(r"（.*?）", "", d["title"])) for d in verified] + \
+             [(short(p["name"]), x["title"]) for p, xs in groups.values() for x in xs]
+    hub_t = (f"AI 会员优惠（{zh_date(day['date'])}）：{n_all} 个正在进行的折扣，"
+             + "、".join(list(dict.fromkeys(n for n, _ in offers))[:4]) + " 等 · 比比价") if n_all else \
+        "AI 会员优惠：ChatGPT、Claude、Gemini、Midjourney、可灵等限时折扣 · 比比价"
+    hub_d = ("正在进行的 AI 会员折扣：" + "；".join(t if n in t else f"{n} {t}" for n, t in offers[:3]) + "。每天更新，附官网和礼品卡买法。") if offers else \
+        "ChatGPT、Claude、Gemini 等 AI 会员正在进行的折扣、首月优惠和限时活动，每天更新。"
+    write("/deals/", page(hub_t, hub_d[:160], "/deals/", body, [cr_ld], day["date"]))
 
 
 # ---------- guides ----------
@@ -1545,6 +1565,13 @@ def plan_price(x):
 
 
 FX_ALL = {}
+# seo 2026-11-30 test: put the entry price in the search title for these pages first (high impressions, 0 clicks);
+# widen to the other /ai-pricing/ pages only if their click-through improves.
+PRICE_IN_TITLE = {"kimi", "kling"}
+
+
+def short_usd(v):
+    return f"${v:,.2f}".replace(".00", "")
 
 
 def build_pricing(day, cur):
@@ -1600,7 +1627,13 @@ def build_pricing(day, cur):
 {regional}
 <p class="note">官网价格多为美国价，不含税，实际以结账页为准。</p>
 <p class="src"><a href="/ai-pricing/">全部 AI 官方价格</a> · <a href="/deals/">AI 会员优惠</a></p>"""
-        write(path, page(f"{p['name']} 会员多少钱？官网价格和优惠（{zh_date(day['date'])}）· 比比价",
+        title_ = f"{p['name']} 会员多少钱？官网价格和优惠（{zh_date(day['date'])}）· 比比价"
+        if pid in PRICE_IN_TITLE and cheapest:
+            cp = min((x for x in plans if x.get("period") == "month" and (plan_price(x)[1] or 0) > 0), key=lambda x: plan_price(x)[1])
+            yr = next((plan_price(x)[1] for x in plans if x.get("period") == "year" and x.get("name") == cp.get("name")), None)
+            extra = (f"，{p['promos'][0]['title']}" if p.get("promos") else (f"，年付 {short_usd(yr)}" if yr else ""))
+            title_ = f"{p['name']} 会员多少钱？{cp.get('name', '')} {short_usd(cheapest)}/月起{extra}（{zh_date(day['date'])}）· 比比价"
+        write(path, page(title_,
                          lead[:150], path, body, [cr_ld], day["date"], noindex=not plans))
         if plans:  # a page with no prices at all stays out of the sitemap
             urls.append(path)
@@ -2261,6 +2294,11 @@ def build_gift(day, cur):
         title = f"{name}区 App Store 礼品卡哪里买最便宜？{len(shops_here)} 家平台报价对比（{zh_date(GIFT['date'])}）"
         desc = (f"{name}区苹果礼品卡今日报价：" + (f"最低 {SHOPS[b['shop']]['name']} {face_text(b)} 售 {usd(b['usd'])}，溢价 {pct(b['prem'])}。" if b else "")
                 + "附用礼品卡订阅 ChatGPT、Claude、Gemini 等会员的实付价格。")
+        ali = [SHOPS[x]["name"] for x in shops_here if PAY.get(x, {}).get("alipay", ("no",))[0] == "yes"]
+        if cc == "us":  # seo 2026-11-30: searchers type 美区 / Apple 礼品卡 and ask how to pay
+            title = (f"美区 Apple 礼品卡哪里买最便宜？{'支付宝可买，' if ali else ''}{len(shops_here)} 家平台报价对比（{zh_date(GIFT['date'])}）")
+            desc = ((f"美区 App Store 礼品卡今日最低：{SHOPS[b['shop']]['name']} {face_text(b)} 售 {usd(b['usd'])}（比面值{pct(b['prem'])}）。" if b else "")
+                    + (f"支持支付宝：{'、'.join(ali)}。" if ali else "") + "附用美区礼品卡订阅 ChatGPT、Claude、Gemini 的实付价格。")
         ld = [cr_ld, {"@context": "https://schema.org", "@type": "FAQPage",
                       "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
         write(path, page(title, desc, path, body, ld, GIFT["date"]))
