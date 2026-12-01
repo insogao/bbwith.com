@@ -1449,5 +1449,89 @@
   "kind": "promo",
   "title": "黑五限时优惠",
   "detail": "最高 33% 折扣；Max 首年 $1,600，次年 $2,000/年（税前）"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "grok",
+  "kind": "promo",
+  "title": "黑五买一月送一月",
+  "detail": "支付1个月订阅费用，额外获赠1个月"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "grok",
+  "kind": "promo",
+  "title": "黑五Premium两月特价",
+  "detail": "$30/2个月，之后按$30/月续费"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro 限时赠额度",
+  "detail": "额外赠送 $40 Computer 额度"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max 限时赠额度",
+  "detail": "额外赠送 $350 Computer 额度"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "AI用量限时7折",
+  "detail": "Copilot Fusion 使用费享 30% 折扣，截止 2026-12-31。"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "suno",
+  "kind": "promo",
+  "title": "黑五额外7折",
+  "detail": "年付首年总价：Pro $67.20、Premier $201.60、Platinum $840；之后按原年价续费。"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "网络星期一会员优惠",
+  "detail": "指定会员方案最高省61%，另赠最长180天无限生成。"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "月付首3个月65折",
+  "detail": "Standard $6.5、Pro $24、Premier $135、Ultra+ $402，之后按续费价，可随时取消。"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0模型6折",
+  "detail": "Kling Image 4.0 - 8K 模型使用享 40% 折扣。"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "4K生成2次免费试用",
+  "detail": "限时享 62% 生成折扣，体验专业级 4K 画面。"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级返10%",
+  "detail": "输入推荐码升级可额外获得 10%。"
+ },
+ {
+  "t": "2026-12-02 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费领积分",
+  "detail": "在个人工作区领取限时免费积分，并享订阅者专属权益。"
  }
 ]
