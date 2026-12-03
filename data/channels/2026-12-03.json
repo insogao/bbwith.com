@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
- "time": "2026-12-03T16:52+08:00",
+ "time": "2026-12-03T20:56+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.674984,
- "listings_seen": 414,
+ "listings_seen": 410,
  "mode": "sample",
  "plans": {
   "google-ai/pro": {
@@ -20,24 +20,24 @@
    "topup": {
     "count": 6,
     "min": 120.0,
-    "p25": 120.0,
-    "median": 127.0,
+    "p25": 125.0,
+    "median": 126.5,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "us-ios": {
       "count": 4,
       "min": 120.0,
-      "p25": 120.0,
-      "median": 122.5,
+      "p25": 125.0,
+      "median": 126.5,
       "sales": 0,
       "trimmed": 0
      },
      "other": {
       "count": 2,
-      "min": 129.0,
-      "p25": 129.0,
-      "median": 129.5,
+      "min": 125.0,
+      "p25": 125.0,
+      "median": 127.0,
       "sales": 0,
       "trimmed": 0
      }
@@ -50,7 +50,7 @@
     "p25": 90.0,
     "median": 90.0,
     "sales": 0,
-    "trimmed": 0,
+    "trimmed": 1,
     "no_guarantee": 0
    }
   },
@@ -279,7 +279,7 @@
     "p25": 55.0,
     "median": 60.0,
     "sales": 0,
-    "trimmed": 2,
+    "trimmed": 1,
     "no_guarantee": 0
    },
    "promo": {
@@ -399,71 +399,6 @@
     "min": 269.81,
     "p25": 269.81,
     "median": 269.81,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
-   }
-  },
-  "google-ai/ultra": {
-   "shared": {
-    "count": 2,
-    "min": 144.99,
-    "p25": 144.99,
-    "median": 153.995,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
-   },
-   "topup": {
-    "count": 6,
-    "min": 449.99,
-    "p25": 550.0,
-    "median": 735.0,
-    "sales": 0,
-    "trimmed": 0,
-    "routes": {
-     "other": {
-      "count": 2,
-      "min": 550.0,
-      "p25": 550.0,
-      "median": 750.0,
-      "sales": 0,
-      "trimmed": 0
-     },
-     "us-ios": {
-      "count": 4,
-      "min": 449.99,
-      "p25": 710.0,
-      "median": 735.0,
-      "sales": 0,
-      "trimmed": 0
-     }
-    },
-    "no_guarantee": 0
-   },
-   "account-long": {
-    "count": 2,
-    "min": 360.0,
-    "p25": 360.0,
-    "median": 395.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
-   },
-   "seat": {
-    "count": 2,
-    "min": 199.0,
-    "p25": 199.0,
-    "median": 239.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
-   },
-   "account-short": {
-    "count": 2,
-    "min": 430.0,
-    "p25": 430.0,
-    "median": 540.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -590,10 +525,10 @@
   },
   "chatgpt/team": {
    "seat": {
-    "count": 9,
-    "min": 35.0,
-    "p25": 80.0,
-    "median": 99.0,
+    "count": 10,
+    "min": 30.0,
+    "p25": 45.0,
+    "median": 94.5,
     "sales": 0,
     "trimmed": 5,
     "no_guarantee": 0
@@ -661,10 +596,10 @@
     "no_guarantee": 0
    },
    "promo": {
-    "count": 6,
+    "count": 5,
     "min": 578.9,
-    "p25": 585.0,
-    "median": 614.0,
+    "p25": 608.0,
+    "median": 620.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -674,6 +609,62 @@
     "min": 608.0,
     "p25": 608.0,
     "median": 608.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "google-ai/ultra": {
+   "shared": {
+    "count": 1,
+    "min": 263.0,
+    "p25": 263.0,
+    "median": 263.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "topup": {
+    "count": 3,
+    "min": 710.0,
+    "p25": 710.0,
+    "median": 760.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "us-ios": {
+      "count": 2,
+      "min": 710.0,
+      "p25": 710.0,
+      "median": 735.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "other": {
+      "count": 1,
+      "min": 950.0,
+      "p25": 950.0,
+      "median": 950.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "seat": {
+    "count": 3,
+    "min": 199.0,
+    "p25": 199.0,
+    "median": 279.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "account-long": {
+    "count": 1,
+    "min": 430.0,
+    "p25": 430.0,
+    "median": 430.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -783,17 +774,6 @@
     "min": 980.0,
     "p25": 980.0,
     "median": 980.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
-   }
-  },
-  "google-ai/plus": {
-   "promo": {
-    "count": 1,
-    "min": 6.0,
-    "p25": 6.0,
-    "median": 6.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
