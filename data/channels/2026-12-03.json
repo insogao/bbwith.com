@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
- "time": "2026-12-03T12:49+08:00",
+ "time": "2026-12-03T16:52+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.674984,
- "listings_seen": 443,
+ "listings_seen": 414,
  "mode": "sample",
  "plans": {
   "google-ai/pro": {
@@ -17,20 +17,11 @@
     "trimmed": 0,
     "no_guarantee": 0
    },
-   "promo": {
-    "count": 4,
-    "min": 23.0,
-    "p25": 60.0,
-    "median": 75.0,
-    "sales": 0,
-    "trimmed": 1,
-    "no_guarantee": 0
-   },
    "topup": {
-    "count": 7,
-    "min": 110.0,
+    "count": 6,
+    "min": 120.0,
     "p25": 120.0,
-    "median": 125.0,
+    "median": 127.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
@@ -43,21 +34,21 @@
       "trimmed": 0
      },
      "other": {
-      "count": 3,
-      "min": 110.0,
-      "p25": 110.0,
-      "median": 129.0,
+      "count": 2,
+      "min": 129.0,
+      "p25": 129.0,
+      "median": 129.5,
       "sales": 0,
       "trimmed": 0
      }
     },
     "no_guarantee": 0
    },
-   "shared": {
+   "promo": {
     "count": 1,
-    "min": 20.0,
-    "p25": 20.0,
-    "median": 20.0,
+    "min": 90.0,
+    "p25": 90.0,
+    "median": 90.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -171,20 +162,20 @@
     "trimmed": 0,
     "no_guarantee": 0
    },
-   "account-short": {
-    "count": 3,
-    "min": 1050.0,
-    "p25": 1050.0,
-    "median": 1950.0,
-    "sales": 0,
-    "trimmed": 2,
-    "no_guarantee": 0
-   },
    "shared": {
     "count": 1,
     "min": 1600.0,
     "p25": 1600.0,
     "median": 1600.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 3,
+    "min": 1050.0,
+    "p25": 1050.0,
+    "median": 1950.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -239,10 +230,10 @@
   },
   "chatgpt/plus": {
    "topup": {
-    "count": 18,
+    "count": 17,
     "min": 105.0,
     "p25": 110.0,
-    "median": 122.0,
+    "median": 123.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
@@ -255,10 +246,10 @@
       "trimmed": 0
      },
      "us-ios": {
-      "count": 7,
-      "min": 121.0,
-      "p25": 123.0,
-      "median": 125.0,
+      "count": 6,
+      "min": 123.0,
+      "p25": 125.0,
+      "median": 127.5,
       "sales": 0,
       "trimmed": 0
      },
@@ -292,10 +283,10 @@
     "no_guarantee": 0
    },
    "promo": {
-    "count": 18,
+    "count": 19,
     "min": 57.0,
-    "p25": 75.0,
-    "median": 106.235,
+    "p25": 68.0,
+    "median": 104.99,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -418,32 +409,32 @@
     "count": 2,
     "min": 144.99,
     "p25": 144.99,
-    "median": 154.495,
+    "median": 153.995,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
    },
    "topup": {
-    "count": 23,
-    "min": 350.0,
-    "p25": 380.0,
-    "median": 550.0,
+    "count": 6,
+    "min": 449.99,
+    "p25": 550.0,
+    "median": 735.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
-     "us-ios": {
-      "count": 17,
-      "min": 350.0,
-      "p25": 380.0,
-      "median": 490.0,
+     "other": {
+      "count": 2,
+      "min": 550.0,
+      "p25": 550.0,
+      "median": 750.0,
       "sales": 0,
       "trimmed": 0
      },
-     "other": {
-      "count": 6,
-      "min": 450.0,
-      "p25": 490.0,
-      "median": 620.0,
+     "us-ios": {
+      "count": 4,
+      "min": 449.99,
+      "p25": 710.0,
+      "median": 735.0,
       "sales": 0,
       "trimmed": 0
      }
@@ -451,37 +442,28 @@
     "no_guarantee": 0
    },
    "account-long": {
-    "count": 4,
+    "count": 2,
     "min": 360.0,
-    "p25": 430.0,
-    "median": 430.0,
+    "p25": 360.0,
+    "median": 395.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "seat": {
+    "count": 2,
+    "min": 199.0,
+    "p25": 199.0,
+    "median": 239.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
    },
    "account-short": {
     "count": 2,
-    "min": 650.0,
-    "p25": 650.0,
-    "median": 775.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
-   },
-   "seat": {
-    "count": 4,
-    "min": 146.0,
-    "p25": 199.0,
-    "median": 239.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 1
-   },
-   "promo": {
-    "count": 1,
-    "min": 449.0,
-    "p25": 449.0,
-    "median": 449.0,
+    "min": 430.0,
+    "p25": 430.0,
+    "median": 540.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -490,7 +472,7 @@
   "chatgpt/pro-200": {
    "topup": {
     "count": 24,
-    "min": 959.99,
+    "min": 955.0,
     "p25": 1000.0,
     "median": 1059.0,
     "sales": 0,
@@ -506,7 +488,7 @@
      },
      "ph": {
       "count": 7,
-      "min": 985.0,
+      "min": 955.0,
       "p25": 1000.0,
       "median": 1030.0,
       "sales": 0,
