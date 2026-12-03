@@ -1657,5 +1657,91 @@
   "period": "month",
   "from": "200 USD",
   "to": "199 USD"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "gemini",
+  "kind": "price",
+  "plan": "Google AI Ultra",
+  "period": "month",
+  "from": "199.99 USD",
+  "to": "99.99 USD"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro限时积分赠送",
+  "detail": "赠40美元Computer积分"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max限时积分赠送",
+  "detail": "赠350美元Computer积分"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion 用量 7 折",
+  "detail": "Copilot Fusion 用量享 30% 折扣，截止 12 月 31 日。"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月特价",
+  "detail": "$1，之后 $6/月"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月 5 折",
+  "detail": "$11，之后 $22/月"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "创业公司免费 12 个月",
+  "detail": "含 3300 万字符，用于构建、发布和测试"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "Seedance2.5升级优惠",
+  "detail": "升级享最高5折，并获最高180天无限生成"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "kling",
+  "kind": "promo",
+  "title": "月付首3月65折",
+  "detail": "Standard 6.5、Pro 24、Premier 135、Ultra+ 402 美元/月；之后恢复原价，一次性优惠，可随时取消。"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "kling",
+  "kind": "promo",
+  "title": "4K生成限时62%折扣",
+  "detail": "Premier/Ultra+ 享2次免费试用，体验专业4K画面。"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级优惠",
+  "detail": "输入推荐码升级，可加10%。"
+ },
+ {
+  "t": "2026-12-04 06:45",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0生成6折",
+  "detail": "Kling Image 4.0 - 8K 生成享40%折扣。"
  }
 ]
