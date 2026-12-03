@@ -1,10 +1,10 @@
 {
  "date": "2026-12-04",
- "time": "2026-12-04T00:48+08:00",
+ "time": "2026-12-04T04:41+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.674984,
- "listings_seen": 405,
+ "listings_seen": 406,
  "mode": "sample",
  "plans": {
   "google-ai/pro": {
@@ -20,7 +20,7 @@
    "topup": {
     "count": 5,
     "min": 120.0,
-    "p25": 125.0,
+    "p25": 120.0,
     "median": 125.0,
     "sales": 0,
     "trimmed": 0,
@@ -35,9 +35,9 @@
      },
      "other": {
       "count": 1,
-      "min": 125.0,
-      "p25": 125.0,
-      "median": 125.0,
+      "min": 120.0,
+      "p25": 120.0,
+      "median": 120.0,
       "sales": 0,
       "trimmed": 0
      }
@@ -527,7 +527,7 @@
    "seat": {
     "count": 11,
     "min": 30.0,
-    "p25": 42.0,
+    "p25": 35.0,
     "median": 90.0,
     "sales": 0,
     "trimmed": 5,
