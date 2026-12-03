@@ -69,4 +69,12 @@ jobs:
         if: steps.collect.outcome == 'failure'
         run: |
           cat data/channels/status.json || true
-          exit 1
+          # email on the first failed run, then once a day (the 00:xx UTC run) until the token is renewed
+          python3 - <<'PY'
+          import json, datetime as dt, sys
+          st = json.load(open("data/channels/status.json"))
+          since = dt.datetime.fromisoformat(st.get("since") or st["checked"])
+          now = dt.datetime.now(dt.timezone.utc)
+          first = (now - since).total_seconds() < 5 * 3600
+          sys.exit(1 if first or now.hour < 4 else 0)
+          PY
