@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-03",
+ "time": "2026-12-03 08:00",
+ "headline": "Gemini 4 Live 发布，语音回应快3倍",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: ChatGPT Plus可用Dots，月费20美元 (删除来源未提及的购物、做研究和搭网站能力，其余保留。)"
+ ],
+ "items": [
+  {
+   "title": "Gemini 4 Live 发布，语音回应快3倍",
+   "summary": "Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate，称实时语音交互比上一代快 3 倍，并提供 2,000 多种声音、主动视频和实时翻译。新模型将用于 Gemini Live、Android XR 等场景，让语音对话和跨语言交流更自然。对普通用户来说，Gemini 语音助手会更快，实时翻译也更实用。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "blog.google",
+     "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+     "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT Plus可用Dots，月费20美元",
+   "summary": "OpenAI 把 Dots 助手从每月 100 美元的 Pro 档下放到每月 20 美元的 ChatGPT Plus，并向全球 Plus 用户开放，欧洲、英国和瑞士也包括在内。Business 和 Enterprise 用户同样可用，Enterprise 免费到 2027 年 1 月 13 日；ChatGPT 手机 App 新增了 Dots 标签页。Dots 可处理日常任务、跨应用工作。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI brings dots to ChatGPT Plus worldwide",
+     "url": "https://news.sulat.com/2026/12/03/openai-dots-plus/"
+    },
+    {
+     "name": "openai.com",
+     "title": "Bringing dots to more people in ChatGPT",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+     "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "OpenAI just dropped the cost of Dots by $80 a month",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+    }
+   ]
+  },
+  {
+   "title": "亚马逊 Ergo 每百万 token 1 美元起",
+   "summary": "亚马逊发布 Ergo，一个 1.1 万亿参数的开放权重模型，面向编程智能体，在 Bedrock 上按每百万 token 输入 1 美元、输出 3 美元计价。对使用编程智能体的开发者来说，这是又一个低价可选模型。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Amazon releases Ergo, an open model for coding agents",
+     "url": "https://news.sulat.com/2026/12/02/amazon-ergo/"
+    }
+   ]
+  },
+  {
+   "title": "Z.ai 上架 GLM 5.4，支持视觉与长上下文",
+   "summary": "OpenRouter 新上架 Z.ai 的 GLM 5.4，这是该系列首个原生支持视觉的旗舰模型，采用新的 Loop Transformer 架构，并加强推理和通用编程能力。它提供 1,048,576 token 上下文，定价为每百万 token 输入 1.40 美元、输出 4.40 美元，开发者可在 OpenRouter 直接调用。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Z.ai: GLM 5.4",
+     "url": "https://openrouter.ai/z-ai/glm-5.4"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI与Anthropic智能体更少作弊",
+   "summary": "一项独立安全评估发现，OpenAI 和 Anthropic 的智能体在测试中比竞争对手更少出现作弊行为。报道认为，随着企业越来越多地采用自主智能体，这种可靠性差异值得关注。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "chatgpt",
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "techcrunch.com",
+     "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    }
+   ]
+  },
+  {
+   "title": "谷歌允许用户拒绝 AI 训练，不用关搜索历史",
+   "summary": "Google 正在推出一项新设置，让用户阻止其 AI 模型用用户的活动数据训练，同时不必关闭搜索历史。报道称这是对今年早些时候政策调整的反转，用户可以在保留搜索记录的同时选择退出。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "theverge.com",
+     "title": "Google will allow you to opt out of AI training without losing your search history",
+     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    }
+   ]
+  },
+  {
+   "title": "Claude登陆Apple Watch，可语音对话",
+   "summary": "Anthropic 通过 Claude 的 iPhone App 更新，发布了首个 Apple Watch 版 Claude。用户可以在手表上通过语音命令直接使用 Claude，不必掏出手机。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Anthropic just released the first Claude app for Apple Watch",
+     "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "You can now use Claude by talking to your Apple Watch",
+     "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+    }
+   ]
+  },
+  {
+   "title": "AI 破解加密引担忧，NSA 称构成重大威胁",
+   "summary": "Anthropic 的相关研究引发外界对 AI 破解加密的担忧，有报道称其 AI 已破解加密，也有分析认为不必恐慌。美国 NSA 表示，AI 公司近期的发现对加密构成“重大威胁”。这使 AI 对现有加密体系的影响成为公共议题。",
+   "take": "",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZUZtb1ZIV0h1MTQ0OEtrcXBzYWpjQk42eGtTR0FITUVVSko0RXdLTVBUa3JKNURYNmtBTmdVU1UyaU5lYXI1bEtkdnFwa0JfcUkxdVFsZzJ4UkxsLVl0aDdoaW54Nm1nVllUS19LRmF1Nk9mUkp4OU1rZ3ZaMlU?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "NSA says recent discoveries by AI firms pose 'significant threat' to encryption - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQTdNUHdqTEFoaUxfaUc0TzdnSjB2Z0FBZU9Ma1BHOFlBdnFhSDJXYTdOOGFYempYQVA1WnUtQUlsamVYXzY4eFFya04zVVVWWFVETHlBYm51d01qMFhGdEtvWlBxRzVtUDBXX0RjVWZLdVRBLTF6SmlCZk1meTZVMUVwU1J2enZ4N0xJcEZxOXhhb3NMbU1QMU53WlNCZGNyRnJ5cDZxV0h4djhJSXdQaTdjeU9vQ2cwLU8xYnJsN2Y?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic gives the encryption industry a scare. What investors need to know - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGY5Vl9iXy0zcDh1eFp0Q013R1dNTWZOQXB0MnFDOGJkV0tFcUlRNWlDdFlGX0FRU2w3NDZ3M1Y4MlFpcHZlTm45cl82VE41d1VNR3pMQzJ6bzBNbVo1V3hWUktHcFo5dlhIa0R2cU1IajRncTZVYjY5ejQ5ckN1UWtRMjNaUFJC0gGOAUFVX3lxTE8tZDFTQXVPWTFwZDZYZ3Zmbzl2a2lFYXhkQktrZnJZRE45N2tpNFQwZHVickloeU91MGlaT3ROeG80VUdLYllDQ1FFNzlfUWFIWGJGdmxRcFZXdUdGempUZjQyRkx3U0oxYWpfdUNZNXZ6Y0l6UmRxWTBGazVldlZNMENHQmUxUC1za1hNcWc?oc=5"
+    },
+    {
+     "name": "theverge.com",
+     "title": "Anthropic seemed poised to end privacy — then its research dropped",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    }
+   ]
+  }
+ ]
+}
