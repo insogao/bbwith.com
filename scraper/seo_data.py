@@ -135,14 +135,14 @@ if CF:
         out["daily"] = [{"date": x["dimensions"]["date"], "requests": x["sum"]["requests"], "pageViews": x["sum"]["pageViews"],
                          "uniques": x["uniq"]["uniques"],
                          "status": {str(s["edgeResponseStatus"]): s["requests"] for s in x["sum"]["responseStatusMap"]}} for x in daily]
-        # Cloudflare's own "nginx-ssl early hints" prefetches show up as 504s; they are not visitors, so they are filtered out.
+        # Cloudflare's own early-hints prefetches ("nginx-ssl early hints", "fl2 early hints") show up as 504s; they are not visitors, so they are filtered out.
         # last 24h by path for errors and by user agent for crawlers (adaptive datasets keep ~1 day on free plans)
         since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=23)).strftime("%Y-%m-%dT%H:%M:%SZ")
         try:
             g = gql("""query($z:String!,$t:Time!){viewer{zones(filter:{zoneTag:$z}){
-                errs: httpRequestsAdaptiveGroups(limit:50, filter:{datetime_geq:$t, edgeResponseStatus_geq:500, userAgent_neq:"nginx-ssl early hints"}, orderBy:[count_DESC]){count dimensions{clientRequestPath edgeResponseStatus}}
-                errwho: httpRequestsAdaptiveGroups(limit:20, filter:{datetime_geq:$t, edgeResponseStatus_geq:500, userAgent_neq:"nginx-ssl early hints"}, orderBy:[count_DESC]){count dimensions{userAgent clientCountryName datetimeHour originResponseStatus cacheStatus}}
-                total: httpRequestsAdaptiveGroups(limit:20, filter:{datetime_geq:$t, userAgent_neq:"nginx-ssl early hints"}, orderBy:[count_DESC]){count dimensions{edgeResponseStatus}}
+                errs: httpRequestsAdaptiveGroups(limit:50, filter:{datetime_geq:$t, edgeResponseStatus_geq:500, userAgent_notlike:"%early hints"}, orderBy:[count_DESC]){count dimensions{clientRequestPath edgeResponseStatus}}
+                errwho: httpRequestsAdaptiveGroups(limit:20, filter:{datetime_geq:$t, edgeResponseStatus_geq:500, userAgent_notlike:"%early hints"}, orderBy:[count_DESC]){count dimensions{userAgent clientCountryName datetimeHour originResponseStatus cacheStatus}}
+                total: httpRequestsAdaptiveGroups(limit:20, filter:{datetime_geq:$t, userAgent_notlike:"%early hints"}, orderBy:[count_DESC]){count dimensions{edgeResponseStatus}}
                 bots: httpRequestsAdaptiveGroups(limit:40, filter:{datetime_geq:$t}, orderBy:[count_DESC]){count dimensions{userAgent}}}}}""",
                     {"z": zid, "t": since})
             out["errors_who_24h"] = [dict(x["dimensions"], n=x["count"]) for x in g["errwho"]]
