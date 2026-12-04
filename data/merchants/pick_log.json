@@ -584,5 +584,74 @@
    }
   ],
   "dropped": []
+ },
+ {
+  "date": "2026-12-04",
+  "removed_gone": [
+   "G25453926",
+   "G33746589"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G23882537",
+    "shop": "open-store",
+    "total": 128.5,
+    "reason": "同档最低价，说明明确包到账并含订阅质保，封号不保等限制已披露，适合纳入监控。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-04",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G22381636",
+    "shop": "代充源头 批发一手 欢迎对接  麻烦移步总店 总店对接马：88888 店铺地址：https://www.16688.com.cn/shop/AOTEMAN",
+    "total": 195.32,
+    "reason": "有明确30天订阅质保且49人付款、店铺信号较强，虽价格偏高且封号不赔，但相比其他候选条款更清楚，可作高价备选。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-04",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G47687155",
+    "shop": "秋九一AI直购",
+    "total": 678.48,
+    "reason": "SuperGrok 月付代充，30天质保掉订阅并按剩余天数退款，条款清楚且价格与最低候选持平。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-04",
+  "plan": "claude/max-20x",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G71286073",
+    "shop": "AI一手源头",
+    "total": 1644.8,
+    "reason": "1644.8元为同档低价，写明30天订阅质保，前置条件、封号不保及退款扣费规则清楚。"
+   },
+   {
+    "goods_no": "G13392123",
+    "shop": "👑XAI店铺（全品类✨超市）🔥",
+    "total": 1644.8,
+    "reason": "1644.8元同价且店铺有保证金、付款人数多，KYC和封号不保等限制写得明确。"
+   }
+  ],
+  "dropped": []
  }
 ]
