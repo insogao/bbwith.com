@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-05",
+ "time": "2026-12-05 07:59",
+ "headline": "Qwen4 小模型开源，3B 激活就能跑长任务",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: 谷歌砍 Google AI Ultra 订阅用量四成 (把产品名由 Gemini Ultra/Gemini AI Ultra 更正为来源中的 Google AI Ultra（其 Gemini 用量上限）。)",
+  "fix: Chrome 自动浏览下放到 AI Plus 档 (删去来源未提及的“最高档订阅/入门付费档”定位，保留功能扩展到更便宜 AI Plus 档及部分用户不可用。)",
+  "fix: OpenAI 收入不及内部目标，科技股应声下跌 (将“AI 股/算力相关股票”改为来源支持的“科技股”下跌，删去算力相关说法。)"
+ ],
+ "items": [
+  {
+   "title": "Qwen4 小模型开源，3B 激活就能跑长任务",
+   "summary": "阿里 Qwen 团队发布开放权重的 Qwen4-35B-A3B：总参数约 560 亿，每个 token 只激活约 30 亿，采用 Apache 2.0 许可，上下文长度约 100 万 token。它在 OpenRouter 上输入每百万 token 0.06 美元、输出 0.36 美元，定位是写代码、工具型智能体和长时间知识工作。第三方评测给它的智能指数为 25，低于 Qwen3.8-Flash-Next 的 28。",
+   "take": "社区反应很热，近千分：不少人意外 3B 激活就能接近更大模型，量化版本和本地推理工具发布当天就已就绪；也有人指出它和 27B、Flash-Next 仍有差距，实际速度取决于量化精度和硬件。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Qwen4-35B-A3B",
+     "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "238 条评论",
+     "url": "https://news.ycombinator.com/item?id=50755448"
+    },
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Qwen: Qwen4 35B A3B",
+     "url": "https://openrouter.ai/qwen/qwen4-35b-a3b"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Alibaba’s Qwen4-35B-A3B is open weights under Apache 2.0",
+     "url": "https://news.sulat.com/2026/12/04/qwen4-35b-a3b/"
+    }
+   ]
+  },
+  {
+   "title": "谷歌砍 Google AI Ultra 订阅用量四成",
+   "summary": "据 Android Authority 报道，谷歌似乎在没有公开说明的情况下，把 Google AI Ultra 订阅的 Gemini 用量上限下调了约 40%，部分订阅用户在社区表达不满。对按月支付最高档费用的用户来说，同样的钱能用的次数明显变少。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "androidauthority.com",
+     "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
+     "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/"
+    }
+   ]
+  },
+  {
+   "title": "谷歌搜索 AI 模式换上 Gemini 4 Neon",
+   "summary": "据 9to5Google 报道，Gemini 4 Neon 现在已可用于 Google 搜索的 AI 模式，用户在搜索里进行对话式提问时，会由这个新模型来生成回答。这意味着搜索中的 AI 回答换成了谷歌较新的一代模型。另据一项持续 12 小时的长时程智能体测试，Gemini 4 Neon 以 77.7% 的得分在 24 个模型中排第一。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Gemini 4 Neon now available for AI Mode in Google Search",
+     "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Antinuous’s MisalignmentBench scores coding agents after 12 hours alone",
+     "url": "https://news.sulat.com/2026/12/05/misalignmentbench/"
+    }
+   ]
+  },
+  {
+   "title": "Chrome 自动浏览下放到 AI Plus 档",
+   "summary": "据 Android Authority 报道，Chrome 的自动浏览功能正扩展到价格更低的 Google AI Plus 订阅，但报道称并非所有 AI Plus 用户都能用上。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "androidauthority.com",
+     "title": "Chrome’s auto browse feature is coming to the cheaper AI Plus tier",
+     "url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 网页版改版，聊天记录能分类归档",
+   "summary": "Anthropic 正在网页版 Claude 上线新版界面（测试版），加入置顶项、自定义分区、更短的最近对话列表，以及集中存放 artifact 和旧对话的 Library。对经常使用 Claude 的用户来说，长期积累的对话和产出更容易找回与整理。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "Anthropic rolling out a new look for Claude on the web",
+     "url": "https://www.testingcatalog.com/anthropic-rolling-out-a-new-look-for-claude-on-the-web/"
+    }
+   ]
+  },
+  {
+   "title": "Grok 接入苹果健康，能按运动数据回答问题",
+   "summary": "据 9to5Mac 报道，Grok Bot 在最新更新中加入 Apple Health 整合，iPhone 用户授权后，它的 AI 智能体可以读取健康与健身数据并据此回答问题。日常运动和身体数据因此可以直接拿来问 AI，但需要用户主动授权读取。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Grok Bot adding Apple Health integration in latest update",
+     "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 收入不及内部目标，科技股应声下跌",
+   "summary": "多家媒体报道 OpenAI 未达到内部收入目标，并把增长放缓与 GPT-6.2 发布后的表现联系在一起，消息带动科技股下跌。另一边，ADWEEK 报道 ChatGPT 广告业务已达约 30 亿美元年化流水，广告正成为订阅之外的一条收入线。对普通用户来说，ChatGPT 内出现广告的场景可能会继续增加。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "OpenAI’s revenue growth rate is reportedly stagnating after GPT-6.2’s disappointing debut - Fortune",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUU1uaWlwZXdnc3VKcHJNYUczczlNWkVYVUo4RlFqUXdFT0FBdHB6YkFIRnFmeDFoaXdGVkZ3dUh3U2hXYktJOHhDSDhvV0kwQ0x0djJJV0ZwMzVWMWo0a0VveHR2UUJ5Ym1yNkF5ZDBjeEdlSlhvd1h6OGZNOXVOQVRoQQ?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "ChatGPT Ads Hit a $3B Run Rate as OpenAI's Growth Stalls - ADWEEK",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPak1XdHFkenZWZ2RTRTJSd2Y1bGFkYmhWbzhCN2xaYlA2SEdMQlRLUk9yNEdEampBWnFwcFJWRDhHdXZRZUs5eW8tTzRBUllyWldvM1dWTmJ5dVNvWWQ0QWZqck13MEpNSHl1bW0ySEhGQl9RRjZjWkNaQXFjU2lkaHl4UUF0TWFfRFpvMA?oc=5"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "145 条评论",
+     "url": "https://news.ycombinator.com/item?id=50760716"
+    }
+   ]
+  }
+ ]
+}
