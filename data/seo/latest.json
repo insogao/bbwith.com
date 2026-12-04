@@ -1,20 +1,20 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "errors": {},
  "google": {
   "errors": {},
   "total_7d": {
    "keys": [],
-   "clicks": 5,
-   "impressions": 791,
-   "ctr": 0.0063,
-   "position": 6.6
+   "clicks": 0,
+   "impressions": 350,
+   "ctr": 0,
+   "position": 6.1
   },
   "total_28d": {
    "keys": [],
    "clicks": 18,
-   "impressions": 1831,
-   "ctr": 0.0098,
+   "impressions": 1861,
+   "ctr": 0.0097,
    "position": 6.5
   },
   "queries_28d": [
@@ -601,9 +601,9 @@
      "https://bbwith.com/ai-pricing/copilot/"
     ],
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 2
+    "position": 6
    },
    {
     "keys": [
@@ -646,7 +646,7 @@
      "https://bbwith.com/ai-pricing/kling/"
     ],
     "clicks": 0,
-    "impressions": 145,
+    "impressions": 157,
     "ctr": 0,
     "position": 4.8
    },
@@ -718,18 +718,18 @@
      "https://bbwith.com/channels/"
     ],
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 11,
     "ctr": 0,
-    "position": 5.6
+    "position": 6.2
    },
    {
     "keys": [
      "https://bbwith.com/chatgpt/deals/"
     ],
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 5,
     "ctr": 0,
-    "position": 2
+    "position": 4.6
    },
    {
     "keys": [
@@ -889,9 +889,9 @@
      "https://bbwith.com/gift-cards/apple/us/"
     ],
     "clicks": 0,
-    "impressions": 96,
+    "impressions": 107,
     "ctr": 0,
-    "position": 4.6
+    "position": 4.8
    },
    {
     "keys": [
@@ -1675,7 +1675,7 @@
    },
    "https://bbwith.com/x/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -1685,7 +1685,7 @@
    "https://bbwith.com/perplexity/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T08:29:24Z",
+    "lastCrawlTime": "2026-11-21T21:50:54Z",
     "googleCanonical": "https://bbwith.com/perplexity/",
     "userCanonical": "https://bbwith.com/perplexity/",
     "robotsTxtState": "ALLOWED",
@@ -1784,7 +1784,7 @@
    "https://bbwith.com/google-ai/ultra/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-01T15:04:47Z",
+    "lastCrawlTime": "2026-12-03T14:28:17Z",
     "googleCanonical": "https://bbwith.com/google-ai/ultra/",
     "userCanonical": "https://bbwith.com/google-ai/ultra/",
     "robotsTxtState": "ALLOWED",
@@ -1945,7 +1945,7 @@
    },
    "https://bbwith.com/daily/2026-11-26/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -1954,7 +1954,7 @@
    },
    "https://bbwith.com/daily/2026-11-27/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -1963,7 +1963,7 @@
    },
    "https://bbwith.com/daily/2026-11-28/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2015,6 +2015,15 @@
     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
    },
+   "https://bbwith.com/daily/2026-12-04/": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "lastCrawlTime": null,
+    "googleCanonical": null,
+    "userCanonical": null,
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
    "https://bbwith.com/deals/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
@@ -2027,7 +2036,7 @@
    "https://bbwith.com/merchant/join/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T09:57:24Z",
+    "lastCrawlTime": "2026-11-23T12:19:12Z",
     "googleCanonical": "https://bbwith.com/merchant/join/",
     "userCanonical": "https://bbwith.com/merchant/join/",
     "robotsTxtState": "ALLOWED",
@@ -2036,7 +2045,7 @@
    "https://bbwith.com/deals/google-ai-black-friday-2026/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-01T20:11:52Z",
+    "lastCrawlTime": "2026-12-03T15:43:17Z",
     "googleCanonical": "https://bbwith.com/deals/google-ai-black-friday-2026/",
     "userCanonical": "https://bbwith.com/deals/google-ai-black-friday-2026/",
     "robotsTxtState": "ALLOWED",
@@ -2089,7 +2098,7 @@
    },
    "https://bbwith.com/gift-cards/apple/id/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2233,7 +2242,7 @@
    },
    "https://bbwith.com/news/2026-12-02/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2241,6 +2250,15 @@
     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
    },
    "https://bbwith.com/news/2026-12-03/": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "lastCrawlTime": null,
+    "googleCanonical": null,
+    "userCanonical": null,
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   "https://bbwith.com/news/2026-12-04/": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
@@ -2306,7 +2324,7 @@
    "https://bbwith.com/ai-pricing/gemini/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T10:48:04Z",
+    "lastCrawlTime": "2026-11-21T18:36:28Z",
     "googleCanonical": "https://bbwith.com/ai-pricing/gemini/",
     "userCanonical": "https://bbwith.com/ai-pricing/gemini/",
     "robotsTxtState": "ALLOWED",
@@ -2339,15 +2357,6 @@
     "robotsTxtState": "ALLOWED",
     "pageFetchState": "SUCCESSFUL"
    },
-   "https://bbwith.com/ai-pricing/manus/": {
-    "verdict": "PASS",
-    "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T10:23:35Z",
-    "googleCanonical": "https://bbwith.com/ai-pricing/manus/",
-    "userCanonical": "https://bbwith.com/ai-pricing/manus/",
-    "robotsTxtState": "ALLOWED",
-    "pageFetchState": "SUCCESSFUL"
-   },
    "https://bbwith.com/ai-pricing/notion/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
@@ -2369,7 +2378,7 @@
    "https://bbwith.com/ai-pricing/suno/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T10:23:14Z",
+    "lastCrawlTime": "2026-11-21T21:51:35Z",
     "googleCanonical": "https://bbwith.com/ai-pricing/suno/",
     "userCanonical": "https://bbwith.com/ai-pricing/suno/",
     "robotsTxtState": "ALLOWED",
@@ -2439,7 +2448,7 @@
     "pageFetchState": "SUCCESSFUL"
    }
   },
-  "indexed": 69
+  "indexed": 68
  },
  "bing": {
   "GetRankAndTrafficStats": [
@@ -2502,6 +2511,12 @@
     "Clicks": 0,
     "Date": "/Date(1795996800000)/",
     "Impressions": 3
+   },
+   {
+    "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+    "Clicks": 0,
+    "Date": "/Date(1796083200000)/",
+    "Impressions": 5
    }
   ],
   "GetQueryStats": [
@@ -2562,11 +2577,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
+    "AvgImpressionPosition": 7,
     "Clicks": 1,
     "Date": "/Date(1795737600000)/",
     "Impressions": 2,
-    "Query": "google黑色星期五活动还在吗"
+    "Query": "谷歌 ai pro 黑五优惠 2026"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2580,20 +2595,20 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 7,
+    "AvgImpressionPosition": 8,
     "Clicks": 1,
     "Date": "/Date(1795737600000)/",
     "Impressions": 2,
-    "Query": "谷歌 ai pro 黑五优惠 2026"
+    "Query": "google黑色星期五活动还在吗"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
+    "AvgImpressionPosition": 6,
     "Clicks": 1,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google ai plan 黑五 页面"
+    "Query": "oogle ai 方案低至 5 折。订阅精选方案，获享黑色星期五最强特惠"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2625,38 +2640,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 6,
-    "Clicks": 1,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "oogle ai 方案低至 5 折。订阅精选方案，获享黑色星期五最强特惠"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 8,
     "Clicks": 1,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google ai 黑五 off"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 1,
-    "Clicks": 1,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "谷歌黑五gemini订阅"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 3,
-    "Clicks": 1,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "google ai plus 黑五 加拿大优惠"
+    "Query": "google ai plan 黑五 页面"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2670,11 +2658,29 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
-    "Clicks": 0,
+    "AvgImpressionPosition": 3,
+    "Clicks": 1,
     "Date": "/Date(1795737600000)/",
-    "Impressions": 7,
-    "Query": "google 黑色星期五"
+    "Impressions": 1,
+    "Query": "google ai plus 黑五 加拿大优惠"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 1,
+    "Clicks": 1,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "谷歌黑五gemini订阅"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 1,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "google ai 黑五 off"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2684,6 +2690,15 @@
     "Date": "/Date(1795737600000)/",
     "Impressions": 7,
     "Query": "google one black friday deal"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 7,
+    "Query": "google 黑色星期五"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2706,20 +2721,20 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 4,
-    "Query": "google黑五"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 10,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 4,
     "Query": "google one 黑五优惠"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 4,
+    "Query": "google黑五"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2733,15 +2748,6 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 5,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 3,
-    "Query": "google ai 黑五"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 8,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
@@ -2751,11 +2757,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
+    "AvgImpressionPosition": 5,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 3,
-    "Query": "google ai plus黑色星期五"
+    "Query": "google ai 黑五"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2769,29 +2775,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 9,
+    "AvgImpressionPosition": 8,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
-    "Impressions": 2,
-    "Query": "google ai黑色星期五最强特惠"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 9,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 2,
-    "Query": "黑5google订阅"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 10,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 2,
-    "Query": "黑色星期五谷歌"
+    "Impressions": 3,
+    "Query": "google ai plus黑色星期五"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2823,6 +2811,24 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
+    "AvgImpressionPosition": 9,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 2,
+    "Query": "黑5google订阅"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 9,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 2,
+    "Query": "google ai黑色星期五最强特惠"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
     "AvgImpressionPosition": 7,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
@@ -2835,44 +2841,17 @@
     "AvgImpressionPosition": 10,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "gemini黑色星期五截止时间"
+    "Impressions": 2,
+    "Query": "黑色星期五谷歌"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
+    "AvgImpressionPosition": 6,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "黑五 googleai"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 4,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "黑色星期五googleai会员"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 9,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "黑五谷歌充值"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "黑五 五折 pro"
+    "Query": "google ai 订阅 黑色星期五 官网"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2881,25 +2860,7 @@
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google ai pro  黑色星期五又会"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 7,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "谷歌黑色星期五会员"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 7,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "谷歌黑五优惠官网"
+    "Query": "google黑色星期五优惠日区"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2926,7 +2887,16 @@
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google 账号 黑五"
+    "Query": "google ai ultra black friday 2026 黑五 优惠 折扣"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "黑五 五折 pro"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2940,29 +2910,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 9,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "google ai ultra black friday 2026 黑五 优惠 折扣"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 7,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google ai plus 黑色星期五折扣"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 19,
-    "Clicks": 0,
-    "Date": "/Date(1795737600000)/",
-    "Impressions": 1,
-    "Query": "黑色星期五 google"
+    "Query": "google ai pro black friday"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2976,6 +2928,24 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
+    "AvgImpressionPosition": 7,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "google ai plus 黑色星期五折扣"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 10,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "gemini黑色星期五截止时间"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
     "AvgImpressionPosition": 8,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
@@ -2985,20 +2955,20 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 7,
+    "AvgImpressionPosition": 9,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google ai pro black friday"
+    "Query": "黑五谷歌充值"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 6,
+    "AvgImpressionPosition": 9,
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google ai 订阅 黑色星期五 官网"
+    "Query": "google 账号 黑五"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3007,7 +2977,7 @@
     "Clicks": 0,
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
-    "Query": "google黑色星期五优惠日区"
+    "Query": "谷歌黑五优惠官网"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3017,6 +2987,51 @@
     "Date": "/Date(1795737600000)/",
     "Impressions": 1,
     "Query": "googleai 黑色星期五"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 4,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "黑色星期五googleai会员"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "黑五 googleai"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 7,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "google ai pro  黑色星期五又会"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 7,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "谷歌黑色星期五会员"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 19,
+    "Clicks": 0,
+    "Date": "/Date(1795737600000)/",
+    "Impressions": 1,
+    "Query": "黑色星期五 google"
    }
   ],
   "GetPageStats": [
@@ -3234,24 +3249,26 @@
   "GetUrlSubmissionQuota": {
    "__type": "UrlSubmissionQuota:#Microsoft.Bing.Webmaster.Api",
    "DailyQuota": 100,
-   "MonthlyQuota": 2900
+   "MonthlyQuota": 2800
   }
  },
  "cloudflare": {
   "daily": [
    {
     "date": "2026-12-03",
-    "requests": 256,
-    "pageViews": 131,
-    "uniques": 120,
+    "requests": 4613,
+    "pageViews": 1831,
+    "uniques": 2065,
     "status": {
-     "200": 181,
-     "301": 3,
-     "302": 29,
-     "304": 1,
-     "308": 38,
-     "404": 3,
-     "405": 1
+     "200": 3186,
+     "301": 65,
+     "302": 655,
+     "304": 11,
+     "308": 52,
+     "403": 3,
+     "404": 615,
+     "405": 16,
+     "499": 10
     }
    },
    {
@@ -3306,23 +3323,6 @@
     }
    },
    {
-    "date": "2026-11-26",
-    "requests": 4301,
-    "pageViews": 1451,
-    "uniques": 1704,
-    "status": {
-     "200": 2253,
-     "301": 242,
-     "302": 607,
-     "304": 1,
-     "308": 40,
-     "403": 19,
-     "404": 1125,
-     "405": 6,
-     "499": 8
-    }
-   },
-   {
     "date": "2026-12-01",
     "requests": 3276,
     "pageViews": 1435,
@@ -3338,6 +3338,20 @@
      "404": 546,
      "405": 15,
      "499": 5
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "requests": 368,
+    "pageViews": 187,
+    "uniques": 122,
+    "status": {
+     "200": 333,
+     "301": 1,
+     "302": 25,
+     "308": 1,
+     "404": 7,
+     "499": 1
     }
    },
    {
@@ -3376,25 +3390,25 @@
   ],
   "errors_who_24h": [],
   "status_24h": {
-   "200": 2423,
-   "302": 703,
-   "301": 56,
-   "308": 52,
-   "404": 44,
-   "405": 19,
-   "499": 6,
-   "403": 5,
-   "304": 4
+   "200": 3227,
+   "302": 637,
+   "404": 600,
+   "301": 63,
+   "405": 15,
+   "308": 13,
+   "499": 11,
+   "304": 9,
+   "403": 3
   },
   "errors_24h": [],
   "crawlers_24h": {
-   "ChatGPT-User": 136,
-   "OAI-SearchBot": 38,
-   "bingbot": 29
+   "ChatGPT-User": 180,
+   "bingbot": 63,
+   "OAI-SearchBot": 41
   }
  },
  "site_search_gaps": {
-  "since": "2026-11-06",
+  "since": "2026-11-07",
   "gaps": []
  }
 }
