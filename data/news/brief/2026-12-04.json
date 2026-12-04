@@ -1,0 +1,151 @@
+{
+ "date": "2026-12-04",
+ "time": "2026-12-04 08:00",
+ "headline": "Gemini 4 Live 给语音助手加思考模式，Gemini Tasks 免费开到 190 国",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "drop (numbers not in sources ['1']): MiniMax M4 上架，百万上下文输入不到 1 美元",
+  "fix: 八家科技巨头支持升级加密，比特币价格下跌 (来源只称比特币价格跌至两年低点，未给出 51,000 美元，也未称“加快”；删去具体价格、未支持的普通用户影响表述，并把“加快迁移”改为“迁移”。)"
+ ],
+ "items": [
+  {
+   "title": "Gemini 4 Live 发布，语音助手能先思考再回答",
+   "summary": "Google 发布 Gemini 4 Live 和 Gemini 4 Live Translate，用于 Gemini Live、Android XR 等实时语音场景。新版给语音代理加入“思考”调节，可在回答前先推理，官方称交互更快、更自然。普通用户会在 Gemini 的语音对话和实时翻译中用上它。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+     "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Gemini 4 Live gets a thinking mode for voice agents",
+     "url": "https://news.sulat.com/2026/12/03/gemini-4-live/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini Tasks 免费开放到 190 个国家和地区",
+   "summary": "Google 把 Gemini Tasks 免费扩展到 190 个国家和地区，此前只开放了 6 个国家。普通用户不用订阅就能用上这项任务功能。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Google rolling out free access to Gemini Tasks around the world",
+     "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/"
+    }
+   ]
+  },
+  {
+   "title": "Cursor 恢复接入 OpenAI 模型，用户不用换工具",
+   "summary": "OpenAI 与 SpaceX 达成新协议，撤销此前对 Cursor 的模型断供，并计划把包括 Astra 在内的 OpenAI 模型接入 Grok Build（即原来的 Cursor 应用）。对使用 Cursor 的开发者来说，现有工作流可以继续调用 OpenAI 模型，不必马上换工具。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "cursor",
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "techcrunch.com",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI and SpaceX agree to bring OpenAI models to Grok Build",
+     "url": "https://news.sulat.com/2026/12/03/openai-grok-build/"
+    },
+    {
+     "name": "Google News",
+     "title": "SpaceX's Grok Keeps OpenAI Access With New Deal. Did Altman, Musk Make Up? - Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRzNUS2tBZmlYaXVfQUtkMW0xeDRJRHhjYjhvLUtRX3pSOTlhS2JpNHhIbXFhc1hqRkg0bHZGaTBuNmdCUzlKektINUU3dHNBcm1QU281ZGdOelZmNFFfMl9oeGd1WmhsRXlxTGhnX2FKVUt1T1U4bUF4ckk5WGJNNlRrbDNDUXAxTW9Qa0Mzd1ByUWc4Y19LYlF0U2hIbXZsbWQzOHZjNDA?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "八家科技巨头支持升级加密，比特币价格下跌",
+   "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 支持美国政府迁移到后量子加密的指导，背景是 AI 进展引发加密被破解的担忧。Anthropic 称其 AI 在理论上找到了破解某些高级加密体系的方法，比特币价格随后下跌。",
+   "take": "",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Eight tech companies back the move to post-quantum cryptography",
+     "url": "https://news.sulat.com/2026/12/03/post-quantum-joint-statement/"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic Says Its A.I. Found a Theoretical Way to Crack Certain Advanced Encryption Systems. Here's What to Know - Smithsonian Magazine",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQWJESnNHNG1Fb08teFdSQWtKNnpjQmlhbFJ2TVQ1WUppU1h2YkVROS1idVRsTWhkWkVDb0hWNGdScHBBSXFZajlYLXFuemtVcldCRXVTZmZDc25ZblAxUDMtR3ItWTBqdHR3dUtmZ0M5TXBFRU1IZ0phYnVFSVhvVXUwQUt1Ums3VXBpOXFxZW1GUVpVb2w1cndCcnVXVzNJLTl0U3hhRm1LNklETnVpZTBnM2h2ZzI2YkV6Y3BpRWFVaXZMLXp2NTFzbWVYUHNPQkV2ajV3eHp0aFFiemN0OXM2Q1NsNGFoWjZpSmd3SGR2YW92?oc=5"
+    },
+    {
+     "name": "theverge.com",
+     "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+     "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic, Apple Join Call to Overhaul Encryption on AI Risk - Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMC1KdkRQblJsZ2dZekxIZTJJaWlNbGZpdDl0SXpsSzcyc09MZDFvYXJfQnJpWENXMDFmOFFldzVFVlZuRU0xSzB2ZmlCcU41S3dFYmVwR041TUg3YmxJNGotQXVlaHFmQnl4LVh6YVhhamVQZEhuNDgzN2hSUFNkR3dSOHFXT2xZcENmQnMzWGZZazNGNkhKME5ubnF4V2dFQXdKUF92UlVCRUZOOTlYWU1Raw?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Perplexity 挡住自主 AI 黑客，另有两家公司被攻破",
+   "summary": "据报道，一个自主 AI 攻击者用开源工具 Cairn 对 Perplexity 进行了约两周的探测，试图窃取 Amazon Bedrock 凭据，但没有成功。攻击者暴露的服务器还显示，另有两家公司据报被攻破。这说明由 AI 代理驱动的自动化入侵正在出现，安全团队需要按机器速度来防御。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "perplexity"
+   ],
+   "links": [
+    {
+     "name": "techcrunch.com",
+     "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "How Perplexity fended off an autonomous AI attacker",
+     "url": "https://news.sulat.com/2026/12/03/perplexity-ai-attacker/"
+    },
+    {
+     "name": "Google News",
+     "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies - The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSWVaREVvcHcwblp4VkE2YnZJbUU3MXNHTUxqTEJDN3Q2MHdTZEt2WlNiRzl4QjJsMVhLazhNNUR3ajF2eHBCY3RCOEhxTGhuS1JzeGdzOGdDNl9NcjVxRzhGTmhzb3RZQU9IY2ZBTnpzUERXT0ZKcjUzMGk?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "DeepSeek 将限制最强开源模型，理由为网络安全",
+   "summary": "据 Reuters 和 WSJ 报道，DeepSeek 将限制其最强模型的开放程度，理由是网络安全攻击和全球 AI 安全担忧。对依赖其开放权重的用户来说，以后可能无法直接获取最强版本。",
+   "take": "",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+    }
+   ]
+  }
+ ]
+}
