@@ -1,10 +1,10 @@
 {
  "date": "2026-12-05",
- "time": "2026-12-05T00:40+08:00",
+ "time": "2026-12-05T04:37+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.673478,
- "listings_seen": 395,
+ "listings_seen": 397,
  "mode": "sample",
  "plans": {
   "claude/max-5x": {
@@ -394,10 +394,10 @@
     "no_guarantee": 0
    },
    "account-long": {
-    "count": 2,
+    "count": 3,
     "min": 1045.0,
     "p25": 1045.0,
-    "median": 1122.5,
+    "median": 1045.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -516,10 +516,10 @@
   },
   "chatgpt/team": {
    "seat": {
-    "count": 12,
+    "count": 11,
     "min": 30.0,
     "p25": 45.0,
-    "median": 85.0,
+    "median": 90.0,
     "sales": 0,
     "trimmed": 5,
     "no_guarantee": 0
@@ -554,7 +554,7 @@
      "us-ios": {
       "count": 5,
       "min": 570.0,
-      "p25": 578.9,
+      "p25": 578.0,
       "median": 595.0,
       "sales": 0,
       "trimmed": 0
