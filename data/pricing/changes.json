@@ -1743,5 +1743,89 @@
   "kind": "promo",
   "title": "图像4.0生成6折",
   "detail": "Kling Image 4.0 - 8K 生成享40%折扣。"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro 限时送 $40",
+  "detail": "订阅 Pro 获赠 $40 Computer 积分"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max 限时送 $350",
+  "detail": "订阅 Max 获赠 $350 Computer 积分"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion用量7折",
+  "detail": "Copilot Fusion 使用量享30%折扣。"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter首月特价",
+  "detail": "首月1美元，之后每月6美元"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator首月5折",
+  "detail": "首月11美元，之后每月22美元"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创免费12个月",
+  "detail": "免费12个月，含3300万字符，用于构建、发布和测试"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "Seedance升级优惠",
+  "detail": "最高5折，另享最长180天无限生成"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首3个月35%折扣",
+  "detail": "Standard $6.5/月、Pro $24/月、Premier $135/月、Ultra+ $402/月；一次性优惠，可随时取消；之后按原价月付。"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0 8K享6折",
+  "detail": "Kling Image 4.0 - 8K 生成 40% Off，适用于Standard及以上付费方案。"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "杜比视界试用+62%折扣",
+  "detail": "限时 2 次免费试用，生成享 62% Off；适用于 Premier、Ultra+ 订阅用户。"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级+10%",
+  "detail": "输入推荐码升级可加 10%。"
+ },
+ {
+  "t": "2026-12-05 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费积分领取",
+  "detail": "登录可领取限时免费灵感积分，仅限 Kling AI 平台。"
  }
 ]
