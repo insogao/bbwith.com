@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-06",
+ "time": "2026-12-06 07:59",
+ "headline": "OpenAI 等发现加密弱点，2027 年升级",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 92,
+ "fact_check": [
+  "fix: OpenAI 和 Anthropic 发现加密弱点 (删去来源中没有的“测试未发布模型”“目前不构成直接威胁”“对普通用户眼下无需行动”等说法，并删去“提前”；迁移时间按 Bloomberg 标题改为“2027 年 6 月前”。另删去点评中“应默认模型终会被绕过、靠模型外审批”一句，因为这句出自另一条新闻的评论，本条来源里没有。)"
+ ],
+ "items": [
+  {
+   "title": "OpenAI 和 Anthropic 发现加密弱点",
+   "summary": "OpenAI 和 Anthropic 发布联合声明称，两家分别发现互联网加密技术存在弱点。声明说这些弱点来自底层数学、一直存在；两家将在 2027 年 6 月前完成抗量子加密迁移。",
+   "take": "Hacker News 评论对联合声明的时机和披露方式多有质疑，认为说法含糊、像营销。",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "605 条评论",
+     "url": "https://news.ycombinator.com/item?id=50775641"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "3 条评论",
+     "url": "https://news.ycombinator.com/item?id=50775658"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027 - Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGkxQnJhblpGQUFJTVpNSUh2ZDJFZ0lyOThvSmJmanlMcXRoR043dncxQmRMVnFUU21aQjl0amZ3am9BbkVzY1NDRkc2M2ItZmVFMVVRVVNVTmVZbF9ZSEVQTWdRNW1TeE9lWDk0aFFCcnJmNWFVNzNhWHMxcW5YQWFfRjRERG9EYkh2UmgzazBQU2NMem5aQzFIVGUwZmZmbzQ3a1RKbjljbUM4UFlDMmMyYw?oc=5"
+    },
+    {
+     "name": "theverge.com",
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    }
+   ]
+  },
+  {
+   "title": "Gemini Ultra 限额被砍四成，用户不满",
+   "summary": "有用户发现 Google 悄悄下调了 Gemini AI Ultra 订阅的用量上限，据报道降幅约 40%。Google 目前没有给出公开解释；对已订阅 Ultra 的用户来说，可用额度明显减少。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "androidauthority.com",
+     "title": "Google AI Ultra users cry foul over 40% cut to usage limits",
+     "url": "https://www.androidauthority.com/gemini-ai-ultra-usage-reduction-3743159/"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 测试下一代 Claude 模型",
+   "summary": "据报道，测试者发现 Anthropic 出现了新的 Opus Next 和 Sonnet Next 测试版本，内部图表中一个模型得分 186.3，高于 Fable 5.2 的 179.4。对 Claude 用户来说，这可能意味着下一代模型正在测试中；目前还没有正式发布。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "Anthropic tests new Opus Next and Sonnet Next checkpoints",
+     "url": "https://www.testingcatalog.com/anthropic-tests-new-opus-next-and-sonnet-next-checkpoints/"
+    }
+   ]
+  },
+  {
+   "title": "MiniCPM5 15B 数学达奥数金牌，手机能跑",
+   "summary": "国产开源模型 MiniCPM5-15B-A2.5B 发布，据称数学能力达到奥数金牌水平，并且可以在手机上运行。对普通用户来说，这意味着不依赖云端也能在本地跑较强的数学推理模型。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "qbitai.com",
+     "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+     "url": "https://www.qbitai.com/2026/12/515458.html"
+    }
+   ]
+  },
+  {
+   "title": "Claude 仍会被旧越狱手法绕过，安全性受质疑",
+   "summary": "IEEE Spectrum 报道称，有研究者用 7 种旧越狱方法让大模型给出危险内容，Claude 仍会中招。报道借此质疑 Anthropic 的安全承诺；对普通用户来说，模型内置的拒绝机制并不能完全挡住恶意诱导。",
+   "take": "Hacker News 评论分歧明显：有人觉得这类技术无法完全控制，应该把安全放在模型之外的审批和权限上；也有人批评 Anthropic 言行不一，安全形象受损。",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Claude still falls for old jailbreak exploits",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "236 条评论",
+     "url": "https://news.ycombinator.com/item?id=50764475"
+    }
+   ]
+  },
+  {
+   "title": "Grok 向开发者送每月 200 美元 Ultra 会员",
+   "summary": "Grok 推出 Builders 计划，被接受的开发者和开源维护者可获得每月 200 美元的 Ultra 会员、早期访问和直接反馈渠道。对符合条件的开发者来说，这等于免费用上 Ultra 订阅；计划未说明赠送持续多久。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Grok for Builders gives accepted developers an Ultra plan",
+     "url": "https://news.sulat.com/2026/12/05/grok-for-builders/"
+    }
+   ]
+  },
+  {
+   "title": "Mistral 推出 Vibe，专攻大型代码库编程",
+   "summary": "Mistral 发布编程代理 Vibe，主打在大型代码库中工作。它给开发者提供了 Claude 之外的另一个编程代理选择；具体使用限制在公开页面上写得并不清楚。",
+   "take": "Hacker News 评论普遍困惑它和现有编程代理的区别，认为产品页讲得太绕；也有人愿意试用，作为 Claude 的替代。",
+   "kind": "product",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "111 条评论",
+     "url": "https://news.ycombinator.com/item?id=50774578"
+    }
+   ]
+  }
+ ]
+}
