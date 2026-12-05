@@ -1,10 +1,10 @@
 {
  "date": "2026-12-05",
- "time": "2026-12-05T08:55+08:00",
+ "time": "2026-12-05T12:34+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.68063,
- "listings_seen": 397,
+ "listings_seen": 393,
  "mode": "sample",
  "plans": {
   "claude/max-5x": {
@@ -184,7 +184,7 @@
   "chatgpt/plus": {
    "topup": {
     "count": 19,
-    "min": 106.0,
+    "min": 105.0,
     "p25": 110.0,
     "median": 121.0,
     "sales": 0,
@@ -192,7 +192,7 @@
     "routes": {
      "ph": {
       "count": 8,
-      "min": 106.0,
+      "min": 105.0,
       "p25": 109.0,
       "median": 117.0,
       "sales": 0,
@@ -232,7 +232,7 @@
     "p25": 55.0,
     "median": 60.0,
     "sales": 0,
-    "trimmed": 2,
+    "trimmed": 1,
     "no_guarantee": 0
    },
    "promo": {
@@ -432,10 +432,10 @@
   },
   "google-ai/pro": {
    "promo": {
-    "count": 2,
+    "count": 3,
     "min": 25.0,
     "p25": 25.0,
-    "median": 82.5,
+    "median": 75.88,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 1
@@ -465,6 +465,15 @@
       "trimmed": 0
      }
     },
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 1,
+    "min": 76.0,
+    "p25": 76.0,
+    "median": 76.0,
+    "sales": 0,
+    "trimmed": 0,
     "no_guarantee": 0
    }
   },
@@ -587,19 +596,19 @@
     "no_guarantee": 0
    },
    "promo": {
-    "count": 5,
-    "min": 590.0,
-    "p25": 608.0,
-    "median": 620.0,
+    "count": 6,
+    "min": 585.0,
+    "p25": 590.0,
+    "median": 614.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
    },
    "account-long": {
-    "count": 2,
+    "count": 3,
     "min": 608.0,
     "p25": 608.0,
-    "median": 644.0,
+    "median": 608.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -663,17 +672,17 @@
   },
   "google-ai/ultra": {
    "topup": {
-    "count": 6,
-    "min": 420.0,
-    "p25": 470.0,
-    "median": 735.0,
+    "count": 4,
+    "min": 470.0,
+    "p25": 710.0,
+    "median": 740.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "us-ios": {
-      "count": 3,
-      "min": 420.0,
-      "p25": 420.0,
+      "count": 1,
+      "min": 710.0,
+      "p25": 710.0,
       "median": 710.0,
       "sales": 0,
       "trimmed": 0
@@ -690,10 +699,10 @@
     "no_guarantee": 0
    },
    "seat": {
-    "count": 3,
+    "count": 2,
     "min": 199.0,
     "p25": 199.0,
-    "median": 279.0,
+    "median": 539.5,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
