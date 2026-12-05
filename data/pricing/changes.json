@@ -1827,5 +1827,82 @@
   "kind": "promo",
   "title": "限时免费积分领取",
   "detail": "登录可领取限时免费灵感积分，仅限 Kling AI 平台。"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro 限时赠积分",
+  "detail": "订阅获 $40 Computer 积分"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max 限时赠积分",
+  "detail": "订阅获 $350 Computer 积分"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion使用费7折",
+  "detail": "减免30%，截止12月31日"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月 1 美元",
+  "detail": "次月起每月 6 美元。"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月 5 折",
+  "detail": "首月 11 美元，之后每月 22 美元。"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创项目 12 个月免费",
+  "detail": "含 3300 万字符，用于构建、上线和测试。"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "升级最高享5折",
+  "detail": "Seedance 2.5 Draft 上线，升级可享最长 180 天无限生成。"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月30%折扣",
+  "detail": "首月价：Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99；仅限首次购买一次"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级优惠",
+  "detail": "输入推荐码可加 10%"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费领积分",
+  "detail": "登录个人工作区可领取灵感积分，仅限 Kling AI 平台"
+ },
+ {
+  "t": "2026-12-06 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "4K生成限时优惠",
+  "detail": "Dolby Vision 享 2 次免费试用，生成费用 62% 折扣"
  }
 ]
