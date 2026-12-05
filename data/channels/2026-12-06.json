@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "time": "2026-12-06T00:33+08:00",
+ "time": "2026-12-06T04:35+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.68063,
@@ -236,10 +236,10 @@
     "no_guarantee": 0
    },
    "promo": {
-    "count": 15,
+    "count": 16,
     "min": 57.0,
-    "p25": 66.0,
-    "median": 95.0,
+    "p25": 68.0,
+    "median": 97.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -359,18 +359,18 @@
   },
   "chatgpt/pro-200": {
    "topup": {
-    "count": 24,
+    "count": 23,
     "min": 955.0,
     "p25": 1000.0,
-    "median": 1059.0,
+    "median": 1068.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "other": {
-      "count": 12,
+      "count": 11,
       "min": 959.99,
       "p25": 991.9,
-      "median": 1045.0,
+      "median": 1050.0,
       "sales": 0,
       "trimmed": 0
      },
