@@ -1904,5 +1904,93 @@
   "kind": "promo",
   "title": "4K生成限时优惠",
   "detail": "Dolby Vision 享 2 次免费试用，生成费用 62% 折扣"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro 赠 $40 积分",
+  "detail": "限时赠送价值 $40 的 Computer 积分。"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max 赠 $350 积分",
+  "detail": "限时赠送价值 $350 的 Computer 积分。"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion用量限时折扣",
+  "detail": "Copilot Fusion 使用费减免30%，截止12月31日。"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter首月仅1美元",
+  "detail": "首月 $1，之后 $6/月"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator首月5折",
+  "detail": "首月 $11，之后 $22/月"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "Seedance2.5升级礼",
+  "detail": "最高享50%折扣，另赠最长180天无限生成"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "输入推荐码升级",
+  "detail": "升级可额外获得10%"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "杜比视界限时62%折扣",
+  "detail": "含2次免费试用，可体验专业4K画质"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "Kling图像4.0六折",
+  "detail": "适用于Kling Image 4.0-8K模型使用"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费积分",
+  "detail": "登录个人工作区领取，仅限Kling AI平台"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "manus",
+  "kind": "price",
+  "plan": "Pro",
+  "period": "month",
+  "from": "19 USD",
+  "to": "20 USD"
+ },
+ {
+  "t": "2026-12-07 06:43",
+  "id": "manus",
+  "kind": "price",
+  "plan": "Max",
+  "period": "month",
+  "from": "199 USD",
+  "to": "200 USD"
  }
 ]
