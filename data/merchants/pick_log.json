@@ -703,5 +703,19 @@
     "reason": "同档最低价 G96072538 约 214.85 元，本商品约 678.48 元且质保条款未明显更强，价格竞争力不足。"
    }
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-06",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
