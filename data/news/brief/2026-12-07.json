@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-07",
+ "time": "2026-12-07 07:59",
+ "headline": "Gemini 4 Neon 走红，Qwen4 会计题追平 Claude，成本仅 1/167",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 89,
+ "fact_check": [
+  "fix: Google Antigravity 重置 Gemini 额度，周活已破 500 (标题补上“万”；删去来源未说明的“编程工具”和“写代码”表述。)",
+  "fix: OpenAI 与 Anthropic 发现加密弱点，迁移定在 2027 年上半年 (删去来源未支持的“提前”和“一直存在”，将迁移时间改为来源所述 2027 年上半年。)"
+ ],
+ "items": [
+  {
+   "title": "Gemini 4 Neon 受追捧，缓存长上下文一轮约 0.0075 美元",
+   "summary": "据 9to5Google 和 The Information 报道，Gemini 4 Neon 上线后反响不错，Google 借此重新回到与 Anthropic、OpenAI 正面竞争的位置。有开发者实测，命中缓存的 5 万 token 上下文一轮约合 0.0075 美元，并整理了哪些改动会让缓存失效。对常用 API 跑长文档或多轮对话的人来说，重复上下文的开销会小很多。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats - 9to5Google",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZGl6clZESUtMOGlRT083WEUtYi1iSk8wdWdNY1Z1R3d0Q3FhZ09nMWdPd3Q1Z2oycHM4cTloTWRScmZyeUh3OUVjUk9kRkt5ZE1iaEVucFdYZmt2X1J0UjdKcjJtUHNPYWtObWkzb29NTlhuN0VwT0lHNF9CdlhUZ3JkQjdXSTBoODMyUHlsNlFLdGNlNUdpVVM1XzBFS1dTOEpBOHFnQjlKYmJPeGc?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Google’s New AI Models Are Powering Its Return as a Rival to Anthropic and OpenAI - The Information",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMVB3RUt1WDZJNm9MR1lXdFA5UTZFdTFwSFBSZnVRZ1loQTZwdnNRYUpFenk3QmJQR2RKem5sUDZGUWlCWHZiUFJzR3VyQnRtOGdHWUM5OThxaC1iTk5XRkpLOXh5TUNZckUwNXZ4NWV3LUpNZzViZHRELVk4Rk51TUo4SFEwRlB3Q19lUld1d1hEcVAzdks2OTVsUFhuelBNRVE?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Prompt caching on Gemini 4 Neon",
+     "url": "https://news.sulat.com/2026/12/06/gemini-prompt-caching/"
+    }
+   ]
+  },
+  {
+   "title": "阿里 Qwen4 做会计题追平 Claude，成本只有 1/167",
+   "summary": "据 TIKR 报道，阿里 Qwen4 在会计类任务上的成绩与 Claude Sonnet 5.5 相当，而成本只有后者的 1/167，报道认为这会给 Anthropic 的定价带来压力。对需要批量处理财务报表、表格数据的用户来说，便宜的模型已经能顶上。需要留意的是，这只是单项任务上的对比。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic - TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1hjdXJGQ1RJeWVTZXZ3YnlWblN0MU5FeEdTSjI4SmZwY0p2U0llMm0tLTBGT3FVc2Y1c1hmNHpoWjIzSG1sTjFGOEwwb1dWQng2OTAzZ1A5QVplNGZGQXRZN0dJVUpkdzMwZHo2ZUxWY2RmVGo4ZjNXem02Qng3cW1pLW1UOXZGOF9sT0dZc2tZbVluMThQVFQ2T2QtQzR0cDlQNC1WSnp4OXd0cC1Ec2JnM3RYeV9uTDhBQWdRa0ZQNEF3?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 因安全顾虑推迟新 Claude，用户需再等",
+   "summary": "据 Mashable 报道，Anthropic 以安全方面的顾虑为由，推迟了下一代 Claude 模型的发布。对已经订阅 Claude 的用户来说，短期内可用的仍是现有版本，模型升级要往后等。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Grok 4.8 或于 12 月 9 日发布，将承接多数 Grok Bot 请求",
+   "summary": "一则 Grok 4.8 的预告里藏着一个模糊的数字 9，被解读为 12 月 9 日发布；马斯克称这个模型会承担 Grok Bot 的大部分请求。目前官方模型页面上还没有 Grok 4.8，公开信息主要来自马斯克的发帖和这份预告，关注的人可以先记住这个时间点。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "Grok 4.8 teaser hints at December 9 release date",
+     "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "What SpaceXSI has said about Grok 4.8",
+     "url": "https://news.sulat.com/2026/12/07/grok-4-8/"
+    }
+   ]
+  },
+  {
+   "title": "Google Antigravity 重置 Gemini 额度，周活已破 500",
+   "summary": "Google 在周末宣布，Antigravity 的周活跃用户达到 500 万，同时重置了 Gemini 的使用额度，并升级了远程代理功能。对使用它的用户来说，额度回来了，可以继续跑耗时较长的任务。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+     "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 广告年化 30 亿美元，其实只按一天算出",
+   "summary": "OpenAI 首席财务官 Sarah Friar 在 Axios 的活动上表示，ChatGPT 广告年化收入达到 30 亿美元，而这一数字是按网络星期一单日业绩折算出来的。对普通用户来说，广告已是 ChatGPT 的常规组成部分，这块收入也被当作正式业务对外汇报。",
+   "take": "社区看法有分歧：有人认为单日数据若有代表性就没问题，也有人质疑用一天折算全年会夸大；还有评论指出她本人已说明这只是单日表现、短期不会稳定，标题化的呈现容易误导。",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+     "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "191 条评论",
+     "url": "https://news.ycombinator.com/item?id=50784182"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI CFO Sarah Friar says ChatGPT ads annualised a US$3 billion run rate",
+     "url": "https://news.sulat.com/2026/12/06/sarah-friar-axios-interview/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "How ChatGPT ads work, and what advertisers are saying about them",
+     "url": "https://news.sulat.com/2026/12/06/chatgpt-ads-explained/"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 与 Anthropic 发现加密弱点，迁移定在 2027 年上半年",
+   "summary": "两家公司发表联合声明，称其尚未发布的模型各自发现了保护互联网的部分加密算法存在弱点，这些弱点来自底层数学。双方都强调这对公众不构成即时威胁，并把自家的加密迁移安排在 2027 年上半年。据路透社报道，美国 NSA 也在讨论是否限制这类 AI 加密研究。",
+   "take": "",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI and Anthropic say their models found weaknesses in internet cryptography",
+     "url": "https://news.sulat.com/2026/12/06/openai-anthropic-cryptography/"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+     "name": "Google News",
+     "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters - The Block",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNE5WYW1fVEZjaHN4dGFSX3NiSUdsVWdJNGhhLVgxdUdVenMyRWZpT29yUXFEZHN6VXJVX2pjVlFkaHd4X2Q1RldOM2loQUlKWFQ3RGtaQnhhWGk0ODNoUDdPaktpeG92b3hlaFJPeXJkWjNkZlpkS3JudzFhOHdtcHZIV05wVHYyb3lNNzN2blNlbmMydGxaZXlqRFRTSmc0Y3VuelpmVmlBeFdoVW9YM09CVHhRRUtwSHlJWU8xc0RRSzh0aWRGYzQyMk1Xd3lVT2EzRHpsUnlpVGRYWXZNTl9lSVh5QnJUTmdWNGlHbVIzd1dxUnh5Wm8yUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "YouTube 停发纯 AI 音乐的订阅分成，但没下架",
+   "summary": "YouTube 表示，完全由 AI 生成的音乐不再参与订阅收入分成，但并没有下架这类内容，也没有一刀切取消变现。Tidal、Deezer 等平台此前已把大部分纯 AI 音乐移出分成池。对上传 AI 音乐的创作者来说，播放量不再直接换来收入。",
+   "take": "",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "techcrunch.com",
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "YouTube is demonetizing AI music",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    }
+   ]
+  }
+ ]
+}
