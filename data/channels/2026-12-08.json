@@ -1,10 +1,10 @@
 {
  "date": "2026-12-08",
- "time": "2026-12-08T00:39+08:00",
+ "time": "2026-12-08T04:36+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.674023,
- "listings_seen": 389,
+ "listings_seen": 388,
  "mode": "sample",
  "plans": {
   "chatgpt/pro-500": {
@@ -236,19 +236,19 @@
     "no_guarantee": 0
    },
    "account-short": {
-    "count": 8,
+    "count": 7,
     "min": 18.88,
-    "p25": 28.0,
+    "p25": 19.9,
     "median": 55.0,
     "sales": 0,
-    "trimmed": 2,
+    "trimmed": 1,
     "no_guarantee": 0
    },
    "promo": {
-    "count": 13,
+    "count": 14,
     "min": 57.0,
     "p25": 68.0,
-    "median": 95.0,
+    "median": 97.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -441,12 +441,12 @@
   },
   "google-ai/pro": {
    "promo": {
-    "count": 4,
-    "min": 25.0,
-    "p25": 51.88,
-    "median": 70.94,
+    "count": 6,
+    "min": 14.0,
+    "p25": 25.0,
+    "median": 45.94,
     "sales": 0,
-    "trimmed": 1,
+    "trimmed": 0,
     "no_guarantee": 0
    },
    "topup": {
@@ -481,15 +481,6 @@
     "min": 88.0,
     "p25": 88.0,
     "median": 88.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
-   },
-   "account-short": {
-    "count": 1,
-    "min": 51.0,
-    "p25": 51.0,
-    "median": 51.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -554,7 +545,7 @@
    "seat": {
     "count": 11,
     "min": 30.0,
-    "p25": 45.0,
+    "p25": 35.0,
     "median": 90.0,
     "sales": 0,
     "trimmed": 5,
