@@ -1,7 +1,7 @@
 ---
 slug: subscribe-with-gift-card
-title: 用 App Store 礼品卡订阅 ChatGPT Plus、Claude Pro、Gemini：iPhone 完整教程
-description: 低价区 Apple ID 准备好后，怎么买礼品卡、怎么兑换、在 App 里订阅、怎么续费和取消。附各地区礼品卡溢价和用礼品卡订阅的实付价格。
+title: 用苹果礼品卡订阅 ChatGPT、Claude、Gemini 会员：买卡、兑换、续费教程（附各区实付价）
+description: 苹果（App Store）礼品卡买哪个区、怎么兑换，兑换后在 ChatGPT / Claude / Gemini App 里订阅、自动续费和取消的步骤，附各地区礼品卡溢价和用礼品卡订阅的实付价格。
 updated: 2026-11-21
 faq:
   - q: 礼品卡余额不够一个月订阅费怎么办？

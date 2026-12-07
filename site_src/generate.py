@@ -139,6 +139,10 @@ def _content_hash(html):
     t = re.sub(r"<script>window\.FX=.*?</script>", "", t, flags=re.S)
     t = re.sub(r"\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)?", "", t)
     t = re.sub(r'"date(Modified|Published)":\s*"[^"]*"', "", t)
+    # these two also moved every day on pages whose text did not change (/about/, /guides/ ...):
+    # the build-date meta tag and the FX feed's own RFC 2822 timestamp quoted on /about/
+    t = re.sub(r'<meta property="article:(modified|published)_time" content="[^"]*">', "", t)
+    t = re.sub(r"[A-Z][a-z]{2}, \d{2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} [+-]\d{4}", "", t)
     return hashlib.sha1(t.encode()).hexdigest()[:16]
 
 
@@ -611,6 +615,7 @@ def build_product_page(product, plans_rows, day):
 <div class="bar"><h2>各档位最便宜地区</h2>{cur_select()}</div>
 <div class="tablewrap"><table class="prices"><thead><tr><th>档位</th><th>美区标价</th><th>最便宜的 3 个地区（<span class=mh>USD</span>）</th><th>地区数</th></tr></thead>
 <tbody>{''.join(rows_html)}</tbody></table></div>
+{official_link(product, None)}
 {product_channels(product)}
 <p class="src"><a href="/about/">方法说明</a> · <a href="/data/">数据下载</a></p>
 """
@@ -1490,8 +1495,8 @@ def build_guides(day, cur):
         urls.append(path)
     items = "".join(f'<li><a href="/guides/{g["slug"]}/"><b>{e(g["title"])}</b></a><br><small>{e(g["description"])}</small></li>' for g in GUIDES)
     cr_html, cr_ld = crumbs([("首页", "/"), ("教程", "/guides/")])
-    write("/guides/", page("AI 会员低价订阅教程：低价区 Apple ID、礼品卡充值、风险须知 · 比比价",
-                           "低价区 Apple ID 注册、礼品卡购买和兑换、App 内订阅 ChatGPT / Claude / Gemini 的完整教程，文中价格每天更新。",
+    write("/guides/", page("低价区 Apple ID 注册、苹果换区、礼品卡订阅 AI 会员教程 · 比比价",
+                           "土耳其、印尼、菲律宾等低价区 Apple ID 怎么注册和换区，苹果礼品卡怎么买、怎么兑换，怎么在 App 里订阅 ChatGPT / Claude / Gemini，以及锁区、余额、封号等风险。",
                            "/guides/", f'{cr_html}<h1>教程</h1><p class="lead">怎么用低价区订阅 AI 会员：从注册账号、买礼品卡到订阅和避坑。文中的价格每天更新。</p><ul class="list">{items}</ul>',
                            [cr_ld], day["date"]))
     return ["/guides/"] + urls
@@ -2218,7 +2223,7 @@ def gift_note_for_plan(rows, day):
                        f'标价 {e(r["display"])}，用礼品卡实付约 <b>{money(net)}</b>（卡价比汇率 {ppct(b["prem"])}）</li>')
     if not out:
         return ""
-    return f'<h2>用礼品卡订阅要花多少</h2><p class="hint">跨区订阅通常用当地 App Store 礼品卡付款。礼品卡售价一般略高于面值，下面已按最划算的面额算上这部分溢价。</p><ul class="list">{"".join(out)}</ul>'
+    return f'<h2>用礼品卡订阅要花多少</h2><p class="hint">跨区订阅通常用当地 App Store 礼品卡付款。礼品卡售价一般略高于面值，下面已按最划算的面额算上这部分溢价。买卡、兑换、在 App 里订阅的步骤见<a href="/guides/subscribe-with-gift-card/">礼品卡订阅教程</a>。</p><ul class="list">{"".join(out)}</ul>'
 
 
 def build_gift(day, cur):

@@ -9,6 +9,29 @@
   - 为什么：依据的数据（曝光、点击率、排名、索引状态，取自 data/seo/<date>.json）
   - 改前基线：28 天点击 X、曝光 Y、平均排名 Z
 
+## 2026-12-07
+- 页面：全站 sitemap（/about/、/guides/、各教程页等正文不变的页）
+  - 改了什么：技术修复。`_content_hash` 再去掉两样每天都变、但不是正文的东西：`<meta property="article:modified_time">`（等于构建日期）和 /about/ 里汇率接口的 RFC 2822 时间戳（如「Sun, 06 Dec 2026 00:02:31 +0000」）。改前：data/lastmod.json 里 105 条全部是 2026-12-07，sitemap 101 条里 69 条 lastmod=今天、17 条=昨天 → 改后：/about/、/guides/、/guides/* 等正文没变的页 lastmod 不再每天跳（用前一天数据构建对比验证）；带价格、按日汇率折算的页面仍按真实变化更新
+  - 为什么：上次（11-25）只去掉了 window.FX，lastmod 仍天天等于今天，Google 会不信任 sitemap 的 lastmod
+  - 改前基线：/about/ 28 天点击 0、曝光 0、平均排名 —；/guides/ 点击 0、曝光 44、平均排名 4.0
+- 页面：/guides/subscribe-with-gift-card/
+  - 改了什么：标题 / 描述。改前「用 App Store 礼品卡订阅 ChatGPT Plus、Claude Pro、Gemini：iPhone 完整教程」→ 改后「用苹果礼品卡订阅 ChatGPT、Claude、Gemini 会员：买卡、兑换、续费教程（附各区实付价）」；描述改为先说「买哪个区、怎么兑换」，再说订阅、自动续费、取消和各区实付价
+  - 为什么：28 天曝光 108、点击 2，点击率 1.9%，平均排名 5.8（同排名正常 3%–5%）。data/keywords 里用户的叫法是「苹果礼品卡」（「苹果礼品卡买claude」「chatgpt 苹果礼品卡」「gemini用苹果礼品卡订阅」「claude ios礼品卡自动续」），不是「App Store 礼品卡」；页面本身有各区实付价，旧标题没说
+  - 改前基线：28 天点击 2、曝光 108、平均排名 5.8
+- 页面：/guides/
+  - 改了什么：标题 / 描述。改前「AI 会员低价订阅教程：低价区 Apple ID、礼品卡充值、风险须知」→ 改后「低价区 Apple ID 注册、苹果换区、礼品卡订阅 AI 会员教程」；描述点名土耳其 / 印尼 / 菲律宾区、换区、礼品卡购买兑换和锁区 / 封号风险（都是下面三篇教程已有的内容）
+  - 为什么：28 天曝光 44、点击 0、平均排名 4.0（同排名正常 5% 以上）。联想词里「苹果换区」系列 12 个、「土区 / 土耳其 apple id 注册」系列 10 余个，旧标题没出现这些说法
+  - 改前基线：28 天点击 0、曝光 44、平均排名 4.0
+- 页面：/chatgpt/、/claude/、/google-ai/、/grok/、/perplexity/、/cursor/（产品总页）
+  - 改了什么：内链。档位表后加一句链到对应官网价格页 /ai-pricing/<pid>/（x 没有官网价格页，不加）。上周只在档位页加了，产品总页没有
+  - 为什么：/ai-pricing/gemini/ 28 天曝光 81，「gemini会员」「gemini 会员」「google gemini会员」排在 31–43 位，站内入链只有 3 条；/ai-pricing/cursor/ 仍是「已发现 - 尚未编入」，入链 4 条
+  - 改前基线：/ai-pricing/gemini/ 28 天点击 2、曝光 81、平均排名 18.2；/ai-pricing/cursor/ 点击 0、曝光 0、未编入
+- 页面：各档位页（/chatgpt/plus/、/claude/pro/、/google-ai/pro/ 等 20 个有「用礼品卡订阅要花多少」区块的页）
+  - 改了什么：内链。该区块说明后加「买卡、兑换、在 App 里订阅的步骤见礼品卡订阅教程」，链到 /guides/subscribe-with-gift-card/（改前教程页站内入链 8 条，档位页一条都没有）
+  - 为什么：「chatgpt plus 苹果礼品卡充值」「claude礼品卡渠道」「gemini用苹果礼品卡订阅」等词落在档位页 / 礼品卡页，档位页只给价格不给步骤
+  - 改前基线：/guides/subscribe-with-gift-card/ 28 天点击 2、曝光 108、平均排名 5.8
+- 复查：过去 4 周改过的页面，改前 28 天点击都 < 20（最高 3），不触发改回规则；上周改的 kling / 美区礼品卡页曝光 +69 / +38，点击仍为 0，Google 数据晚两天，下周再看
+
 ## 2026-11-30
 - 页面：/deals/google-ai-black-friday-2026/
   - 改了什么：标题 / 描述（活动进行中才生效，结束后自动回到原标题）。改前「Google AI Plus / Pro 黑五最高 5 折（订阅会员抢先）（2026年11月20日）」→ 改后「Google AI Pro / Plus 黑五最高 5 折：11 月 27 日起非订阅用户也能买，怎么参加」；描述改成先说谁能参加、怎么进、预计何时结束（事实都取自 data/deals 该活动文件的 eligibility / how / end）
