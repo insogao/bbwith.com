@@ -1992,5 +1992,82 @@
   "period": "month",
   "from": "199 USD",
   "to": "200 USD"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro限时赠积分",
+  "detail": "赠送40美元Computer积分，限时活动"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max限时赠积分",
+  "detail": "赠送350美元Computer积分，限时活动"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion 用量 7 折",
+  "detail": "Copilot Fusion 用量减免 30%"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter首月1美元",
+  "detail": "截止 2026-12-15；次月起每月 6 美元"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创企业免费12个月",
+  "detail": "含 3300 万字符，用于构建、发布和测试"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "HappyWan 最高5折",
+  "detail": "升级另赠最长 180 天无限生成。"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月 30% 折扣",
+  "detail": "Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99；仅限首次购买一次，月付可随时取消"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像 8K 折扣",
+  "detail": "Kling Image 4.0 - 8K 可享 40% 折扣"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "4K 生成限时优惠",
+  "detail": "Dolby Vision 生成限时 62% 折扣，含 2 次免费试用"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码优惠",
+  "detail": "输入推荐码可升级 +10%"
+ },
+ {
+  "t": "2026-12-08 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时赠送额度",
+  "detail": "登录个人工作区领取免费 Credits；Bonus Inspiration Credits 仅限 Kling AI 平台"
  }
 ]
