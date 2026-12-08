@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-09",
+ "time": "2026-12-09 07:59",
+ "headline": "Nano Banana 3 上线 Gemini，修图更精确",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: Copilot Fusion 发布，编码成本仅三分之一 (删去来源未支持的 GitHub 发布、自动调度/基准相近表现表述，以及 take 中无人支持的正面看法。)",
+  "fix: Anthropic 禁止用 Claude 破解常用加密 (删去 take 中没有来源支持的“也有人认为对高风险用途需要约束”。)"
+ ],
+ "items": [
+  {
+   "title": "Nano Banana 3 上线 Gemini，修图更精确",
+   "summary": "Google 发布 Nano Banana 3 图像生成与编辑模型，并接入 Gemini App，带来风格包和更精确的编辑控制；Gemini Notebook 也能把笔记转成漫画。对普通用户来说，在 Gemini 里改图、生成漫画会更可控。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Google: Nano Banana 3",
+     "url": "https://openrouter.ai/google/gemini-nano-banana-3"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+     "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
+    },
+    {
+     "name": "blog.google",
+     "title": "Create comics with Gemini Notebook.",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
+    },
+    {
+     "name": "blog.google",
+     "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    }
+   ]
+  },
+  {
+   "title": "Meta 发布 Muse Ember 1.1，编码更强",
+   "summary": "Meta 发布 Muse Ember 1.1，称其在编码和 AI 代理任务上表现更好、成本更低，并在 12 月 15 日前免费开放。对用户来说，可以在限期内免费试用这个新模型做编码和代理任务。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15",
+     "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/"
+    }
+   ]
+  },
+  {
+   "title": "Copilot Fusion 发布，编码成本仅三分之一",
+   "summary": "Copilot Fusion 是一个编排器，成本约为 Opus 5.5 Max 的三分之一。对 Copilot 用户来说，可能更省钱，但实际调用哪个模型并不透明。",
+   "take": "HN 评论主要质疑编排过程不透明、结果不稳定，认为手动选模型更可靠。",
+   "kind": "product",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Copilot Fusion",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "93 条评论",
+     "url": "https://news.ycombinator.com/item?id=50811663"
+    }
+   ]
+  },
+  {
+   "title": "谷歌 AI Ultra 用户需手动领 Gemini 额度",
+   "summary": "据报道，Google AI Ultra 会员包含每月 Gemini API 额度，但需要手动领取；每年 1,200 美元的额度仅适用于 Ultra 20x 档，且要先完成 5 美元预付费。对 Ultra 用户来说，不主动领取的话，这部分额度不会自动到账。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Google AI Ultra’s monthly Gemini API credits",
+     "url": "https://news.sulat.com/2026/12/08/google-ai-plan-api-credits/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 的 Dots 可用邮件接任务",
+   "summary": "OpenAI 给每个 ChatGPT Dots 代理分配 dotmail.com 邮箱地址，用户可以发邮件派任务、转发邮件线程或抄送，不必连接自己的收件箱。该功能先在 Pro 和 Business 档推出，方便这些用户把 AI 助手接入邮件工作流。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up - 9to5Mac",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjdoLXFXVnJZOW1SSXdRckNzRUxjb3Q0NU51ZXlkOEpna2VnbVltM09yM1ljS0hjQkpvRVM5ME1oSWVKc08tR1ZnRFJqWVVJZlVMM2NIc1RzbXdBRE1keEs2UVZPdS1uQzNnWGpBZGZYaGEzWV9KdWNhekZXZlpNUnE0aDliWkpjYUdqTWloVW9JUUxjRFRyeXYyVGFIeW0zOTh6MkV3UlFrN29YUVF1N1NR?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI gives each ChatGPT dot its own email address",
+     "url": "https://news.sulat.com/2026/12/09/openai-dotmail/"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 禁止用 Claude 破解常用加密",
+   "summary": "Anthropic 更新使用政策，禁止用 Claude 开发新的或改进的破解广泛使用加密技术的方法；学习、教学和正常使用加密不受影响。对普通用户来说，日常加密使用不受影响，但涉及密码学攻击研究的使用会被限制。",
+   "take": "HN 讨论担心限制密码学研究弊大于利。",
+   "kind": "industry",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "38 条评论",
+     "url": "https://news.ycombinator.com/item?id=50813672"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Anthropic’s Usage Policy now covers attacks on cryptography",
+     "url": "https://news.sulat.com/2026/12/09/anthropic-usage-policy-cryptography/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    }
+   ]
+  },
+  {
+   "title": "OpenRouter 报告：企业 AI 用量升、支出反降",
+   "summary": "OpenRouter 发布 2026 年 AI 状态报告，称 57% 的企业在 11 月使用的 token 比 6 月多，但近三分之一的企业支出下降；报告还提到 token 总量达到 3.1 千万亿。对普通用户来说，这反映模型调用量在增加、单位成本在下降。",
+   "take": "HN 评论一方面认可报告的数据和可读性，另一方面认为它只覆盖 API 用户，订阅用户被低估，样本有偏差。",
+   "kind": "pricing",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "State of AI, 2026",
+     "url": "https://openrouter.ai/state-of-ai/2026"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "106 条评论",
+     "url": "https://news.ycombinator.com/item?id=50810899"
+    }
+   ]
+  },
+  {
+   "title": "纽约时报起诉 SpaceX AI，指 Grok 侵权",
+   "summary": "纽约时报起诉 SpaceX 的 AI 部门，称 Grok 未经授权使用其受版权保护的作品进行训练，并寻求阻止其继续实时抓取新闻。此前纽约时报已对 OpenAI、微软和 Perplexity 提起类似诉讼，Grok 的新闻内容来源可能因此受限。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "New York Times sues SpaceX to stop Grok from stealing news in real time - Ars Technica",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTVzZFdCSGN4bTBJb09nWlVOTC1UUjhhckNITl9SZlRzTmRlQ0c5WUtHU0RHTGFRaWZFbDhyc3I0LWw0SFpKREE5eGdjWXZzaFdnQTR3S3B6d2FEY2xILVZWOTAtZGUtYXQ1MjNlejJHREpsMUtRb0wyYjZ4WHY3UjVydUw2NGZjTkZjc0RSUjRydG93YkoxSDRoNEN2TDhOc2xoT2xlcWZFaVZCNGo5OVZTbV9CekVvT1NpeDBoRzg?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "NYT sues SpaceX AI unit, alleging Grok copyright infringement - Axios",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SbXFtS0JfTnFCZGZpTlFzMFNyaEIyQXBvbEJ3c1hwS2taN09QaUVEYUY1MWlaNHQtUHlMNHpxYnZhVEZNcWg2OFJfZ1lSbUZ6Yzk0R0pZY2I4T3RyX1hBWUhVbjkwRUV1MjJUYlowVTF1NzVmNnVWcWp0RQ?oc=5"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+     "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    }
+   ]
+  }
+ ]
+}
