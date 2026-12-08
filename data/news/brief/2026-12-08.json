@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-08",
+ "time": "2026-12-08 08:06",
+ "headline": "Claude Code 用用户 token 写反馈报告，讨论帖超 570 分",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 101,
+ "fact_check": [
+  "fix: Claude Code 会用你的 token 写反馈报告，社区不满 (删去来源未明确的“今年”“付费”“不知情”，并把被更正的“只有反馈流程触发”改为来源中的自动触发说明。)",
+  "fix: Anthropic 因安全顾虑推迟下一代 Claude 模型 (删去来源未提及的发布时间未知和用户继续用现有版本等推断。)",
+  "fix: 部分 Codex 用户被切到未公布模型，疑似 GPT-6.3 Astra (标题把“疑似”写成确定，并删去来源未说明的官方未发布/说明表述。)",
+  "fix: Google 招人做 Gemini 聊天广告，按对话猜你想买什么 (删去来源未提到的对话界面推广形式和上线范围。)",
+  "fix: ChatGPT 手机端改版被吐槽，OpenAI 重新考虑部分设计 (标题的“改回去”改为来源所说的重新考虑部分设计，并删去界面还会再调整的推断。)",
+  "fix: 英伟达、微软、OpenAI 结盟，让 AI 智能体跨平台互通 (删去来源未明确的“互相调用”、用户体验和落地时间等推断。)",
+  "fix: AI 模型找出加密弱点，美国 NSA 考虑限制相关研究 (删去来源未提及的“自家模型”“互联网常用加密方案”和标准更换耗时等背景推断。)"
+ ],
+ "items": [
+  {
+   "title": "Claude Code 会用你的 token 写反馈报告，社区不满",
+   "summary": "有开发者发现，新版 Claude Code 在反馈流程中会自动调用工具，把对话内容整理成提交给 Anthropic 的 bug 报告，耗掉的是用户自己的 token 额度。有评论查到文档称，这项能力 8 月就已加入，并在若干情况下自动触发。对用 Claude Code 写代码的用户来说，额度可能被用掉。",
+   "take": "讨论以批评为主，认为这等于未经同意占用用户额度，也有人追问能否关闭；有评论最初以为只有走反馈流程才触发，但随后根据文档更正为还会在若干情况下自动触发。",
+   "kind": "pricing",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+     "url": "https://twitter.com/game00dev/status/2129709935953076495"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "162 条评论",
+     "url": "https://news.ycombinator.com/item?id=50788769"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 因安全顾虑推迟下一代 Claude 模型",
+   "summary": "据报道，Anthropic 以安全方面的顾虑为由，推迟了下一代 Claude 模型的发布。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Citing safety concerns, Anthropic delays its next Claude model - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "部分 Codex 用户被切到未公布模型，疑似 GPT-6.3 Astra",
+   "summary": "有测试者称，OpenAI 正把部分原本跑 GPT-6.2 Astra 的 Codex 用户转到另一个未公布的模型上，猜测可能是 GPT-6.3 Astra，看起来更快、更轻。对 Codex 用户来说，写代码时背后的模型可能已经悄悄换了。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "OpenAI routes some Codex users to GPT 6.3 Astra",
+     "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/"
+    }
+   ]
+  },
+  {
+   "title": "Google 招人做 Gemini 聊天广告，按对话猜你想买什么",
+   "summary": "招聘信息显示，Google 正招人构建 Gemini 广告，思路是利用多条聊天消息中的线索判断用户可能想买什么。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "So, About Those Gemini Ads: Google Is Hiring to Build Them - ADWEEK",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OUmZ6ODFNT1VwYmhWWVBSX3FGWnpUUFNRX2h6akZjNl84WkRZLTBHNURUei1IY2MyX1JibnR5Q0JxNmE3Q214MUJqOWJjeEZYLVpNSjJybHpPalZSaDJqUUlGYTVYd3Y0ZGNZSXp6Q1Q?oc=5"
+    },
+    {
+     "name": "androidauthority.com",
+     "title": "Google Gemini job listing details plans for ads based on chat context",
+     "url": "https://www.androidauthority.com/google-job-listing-gemini-app-ads-3743703/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 手机端改版被吐槽，OpenAI 重新考虑部分设计",
+   "summary": "OpenAI 对 ChatGPT 手机端界面做了改版，但导航和自定义上的改动引来不少抱怨，据报道官方已在重新考虑部分设计。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "androidauthority.com",
+     "title": "ChatGPT’s new mobile UI draws complaints over navigation, customization, and more",
+     "url": "https://www.androidauthority.com/chatgpt-mobile-redesign-user-complaints-3743460/"
+    }
+   ]
+  },
+  {
+   "title": "英伟达、微软、OpenAI 结盟，让 AI 智能体跨平台互通",
+   "summary": "多家公司宣布共同采用新的和现有的智能体互联规范，目标是让不同平台上的 AI agent 能互相连接。目前只是各方表态采用。",
+   "take": "",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Nvidia, OpenAI, Microsoft Unite to Make AI Agents More Useful - Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0NCZXJ1RkNxNDQtcXpVVFVqdXVSS1NXSUlXdVViX0J1X0h3VG0yUnQ2NFhwbkN4Y05rUkJRRTVOelB1MjVLQjByMmI5R0k5b3NGUzcyM192NGJtRFV3eFh2U1JJdzhYajBWZW9oejVpcUtvc1JPZmZ3OW5IZ1A4Vk1nNWpyU2UwdTk1UDlSVFVjZlc4TUkxOHFqZjBhWm9UOG5hNHlZNFZGdkJxaHNJ?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+    },
+    {
+     "name": "theverge.com",
+     "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    }
+   ]
+  },
+  {
+   "title": "AI 模型找出加密弱点，美国 NSA 考虑限制相关研究",
+   "summary": "据多家媒体报道，OpenAI 和 Anthropic 确认 AI 发现的密码学弱点，浏览器厂商已开始减少对 P-256 的依赖；路透同时报道，美国 NSA 正在讨论限制 AI 参与的密码学研究。",
+   "take": "讨论中很多人认为限制研究挡不住别国团队，只会削弱本国优势；也有人猜测 NSA 的举动说明它已掌握更严重的弱点。",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "487 条评论",
+     "url": "https://news.ycombinator.com/item?id=50787397"
+    },
+    {
+     "name": "Google News",
+     "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "OpenAI, Anthropic Confirm AI-Discovered Cryptographic Weaknesses - MeriTalk",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ1Z3eVZvRmVFOEQ0YjdxRDVfcWNVa01Pa3RRa0t0cGg5dWp6VTNfaS1mTVN5N0ZLNWlyVm9oTGM5bGFrX09qX2laRnlHejFpaldfTnFXcUZCOGwzWVZOS0Q2dkJjTmpuc01iRmQ3OUw4MzEySW1xNS1ySFNCZkp4Mm16VWNNXzhzZ05tM2dPeVRnWE12dFpKdERUUW0zXzg?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 - SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHJkS2k4YmlQZDhZUDRfZnItYjJxNk1nNEduTEtxTnB4ekJaTER5Z2dhVmdQVGtTb09Ja0ZfZVZ2dGVKTXpZREV1cVUtY2JOZHpnaGp4NFVlZHJIaVFJa3RHOWlTX2JkdHRPdnFJV2Z3NWh3VTZXSnhDbGxqaHJ4QmRfSHE5cU02MHhuRkVHOGNBYmotTUMzd0xkb1NLLWw4SkJJeDIxSzZ2Y0HSAbABQVVfeXFMTVpMNDhKV1hCOWNLdnZyQ3EzVU16UG9HRi1VSGVSblotY3llY3ptOEN5NWJIcy0wQjBuU0hIMS1OU0hXSllQR2JBXzZXVXpBWHpFdnhNbXRjRVlyQ2p6b0MxcTcwdGUtaTNMaXRwRlNSQ09ZMk1rNjhIZzhrZHRfZ0VxR3FRdmhScmdobUtOdnJVSVJ3anROMF9JTnpxOHE1ajBFZDVGQlN2YlozOUZXOVY?oc=5"
+    }
+   ]
+  }
+ ]
+}
