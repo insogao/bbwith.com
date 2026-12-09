@@ -950,5 +950,12 @@
    }
   ],
   "dropped": []
+ },
+ {
+  "date": "2026-12-09",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
