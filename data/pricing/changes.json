@@ -2132,5 +2132,93 @@
   "kind": "promo",
   "title": "积分领取活动",
   "detail": "可领取限时免费灵感积分，仅限 Kling AI 平台；需登录领取。"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月特价",
+  "detail": "首月 $1，之后每月 $6"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月 5 折",
+  "detail": "首月 $11，之后每月 $22"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创企业免费 12 个月",
+  "detail": "含 3300 万字符，用于构建、发布和测试"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "会员升级5折赠图视频",
+  "detail": "符合条件升级享50%折扣，另赠最多100张NB3 8K图片和20条Seedance视频。"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "高阶方案限时赠生成",
+  "detail": "Pro 和 Ultimate 方案限时免费赠送 Seedance 2.5 Flash 生成。"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月7折",
+  "detail": "标准$6.99、Pro$25.99、Premier$144.99、Ultra+$432.99首月，限首次购买一次"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级+10%",
+  "detail": "输入推荐码升级可获 +10%"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "杜比视界62%折扣",
+  "detail": "2次免费试用，生成享62%折扣，限时"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0最高67%折扣",
+  "detail": "Kling图像4.0生成最高享67%折扣"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费积分",
+  "detail": "可领取限时免费积分，并享订阅者专属权益"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "manus",
+  "kind": "price",
+  "plan": "Pro",
+  "period": "month",
+  "from": "19 USD",
+  "to": "20 USD"
+ },
+ {
+  "t": "2026-12-10 06:43",
+  "id": "manus",
+  "kind": "price",
+  "plan": "Max",
+  "period": "month",
+  "from": "199 USD",
+  "to": "200 USD"
  }
 ]
