@@ -1,26 +1,26 @@
 {
  "date": "2026-12-09",
- "time": "2026-12-09T00:41+08:00",
+ "time": "2026-12-09T08:57+08:00",
  "source": "16688",
  "currency": "CNY",
- "usd_cny": 6.679703,
- "listings_seen": 387,
+ "usd_cny": 6.684937,
+ "listings_seen": 385,
  "mode": "sample",
  "plans": {
   "chatgpt/pro-500": {
    "topup": {
-    "count": 23,
-    "min": 2880.0,
-    "p25": 3020.0,
-    "median": 3100.0,
+    "count": 22,
+    "min": 2900.0,
+    "p25": 3050.0,
+    "median": 3125.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "other": {
-      "count": 12,
-      "min": 2880.0,
+      "count": 11,
+      "min": 2900.0,
       "p25": 2998.88,
-      "median": 3099.99,
+      "median": 3100.0,
       "sales": 0,
       "trimmed": 0
      },
@@ -192,18 +192,18 @@
   },
   "chatgpt/plus": {
    "topup": {
-    "count": 18,
-    "min": 106.0,
-    "p25": 110.0,
+    "count": 17,
+    "min": 107.0,
+    "p25": 115.0,
     "median": 120.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "ph": {
-      "count": 8,
-      "min": 106.0,
+      "count": 7,
+      "min": 107.0,
       "p25": 109.0,
-      "median": 117.0,
+      "median": 119.0,
       "sales": 0,
       "trimmed": 0
      },
@@ -237,11 +237,11 @@
    },
    "account-short": {
     "count": 6,
-    "min": 20.9,
+    "min": 19.9,
     "p25": 30.0,
     "median": 55.0,
     "sales": 0,
-    "trimmed": 2,
+    "trimmed": 1,
     "no_guarantee": 0
    },
    "promo": {
@@ -475,15 +475,6 @@
      }
     },
     "no_guarantee": 0
-   },
-   "account-short": {
-    "count": 1,
-    "min": 51.0,
-    "p25": 51.0,
-    "median": 51.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 0
    }
   },
   "chatgpt/go": {
@@ -554,18 +545,18 @@
     "no_guarantee": 0
    },
    "topup": {
-    "count": 21,
+    "count": 20,
     "min": 570.0,
-    "p25": 618.88,
+    "p25": 620.0,
     "median": 640.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "other": {
-      "count": 6,
+      "count": 5,
       "min": 600.0,
-      "p25": 610.0,
-      "median": 623.94,
+      "p25": 618.88,
+      "median": 629.0,
       "sales": 0,
       "trimmed": 0
      },
