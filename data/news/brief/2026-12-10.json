@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-10",
+ "time": "2026-12-10 07:59",
+ "headline": "Kimi 新模型网安测试追平 Claude 旗舰",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: Anthropic 禁止 Claude 破解加密 (删除点评中「用『保姆国家』来形容」这一在来源评论里找不到依据的说法，其余保留。)"
+ ],
+ "items": [
+  {
+   "title": "Kimi 新模型网安测试追平 Claude 旗舰",
+   "summary": "英国 AI 安全研究所公布的测试结果称，Kimi K3.1 Pro 在其新建的网络安全评测靶场里表现与 Claude Mythos 5 相当。对用户来说，这意味着开放模型在攻防类任务上已接近闭源前沿水平，可选的模型更多了。",
+   "take": "社区对这类基准普遍存疑：有人认为闭源模型随时可能被削弱或替换，难以公平对比；也有人试跑后很快遇到循环输出。另有评论认为这正说明前沿能力已外溢到开放模型。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "95 条评论",
+     "url": "https://news.ycombinator.com/item?id=50826435"
+    }
+   ]
+  },
+  {
+   "title": "Ultra 会员能在第三方工具用 Gemini 4",
+   "summary": "谷歌开启试点，AI Ultra 订阅用户可以在 Amp、Vercel 的 fx、OpenCode、OpenClaw 等符合条件的第三方编程工具和 agent 里直接调用 Gemini 4。这部分请求走单独的月度额度，相当于把订阅里的模型能力延伸到日常编码工具上。目前仍是试点，可用工具名单有限。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "blog.google",
+     "title": "Try your Google AI Ultra plan in eligible coding agents",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
+     "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Amp adds Google AI Ultra sign-in",
+     "url": "https://news.sulat.com/2026/12/10/amp-google-ai-ultra/"
+    }
+   ]
+  },
+  {
+   "title": "谷歌 Gemini 上线迷你 AI 同事帮你干活",
+   "summary": "谷歌把面向企业的 Gemini agent 扩展出一批「minis」：个人版挂在你的账号下，团队版有独立账号，可在同一个输入框里回答问题、处理知识工作和生成代码。它会随 Gemini agent 一起向 Workspace 等企业场景铺开，目前主要面向公司客户。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYlAtY19TdmplLW1CU3ZhYXpta2Q2RmNRZ2dOTW9pRDg4VGozb0tHWTB0c29DRXBFd3dlQlBIYUJPUGlqWGVGcWVKY1g2NzdiYV9sODVYOUxJeDBybmNsYVpBYm1rTjd6TU9WeE50aC1BekZKWTBfZGxNU29ULUVHMUFjOGNOb1pLYS16cWJmZVh1Q0psNlJIaGtLQlpmVElvOHVCSHVTd19uMUZMMlNVZW9VRDJxYTUxZW9UXzA0RTQ5NVYy?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google adds minis to its Gemini agent",
+     "url": "https://news.sulat.com/2026/12/10/gemini-minis/"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
+     "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+    },
+    {
+     "name": "blog.google",
+     "title": "Bringing the Gemini agent to businesses everywhere",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 禁止 Claude 破解加密",
+   "summary": "Anthropic 更新使用政策，禁止用 Claude 开发新的破解广泛使用加密的方法，学习、教学和正常使用仍然允许。此前已有密码学研究者公开批评这类限制会妨碍正当的安全研究。",
+   "take": "HN 上不少评论认为限制会连带卡住正当安全研究；也有人支持，主张这类能力应先限于受信任的机构使用。",
+   "kind": "industry",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Anthropic’s Usage Policy now covers attacks on cryptography",
+     "url": "https://news.sulat.com/2026/12/09/anthropic-usage-policy-cryptography/"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic to stop users from developing new or improved code-breaking methods - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "193 条评论",
+     "url": "https://news.ycombinator.com/item?id=50813672"
+    }
+   ]
+  },
+  {
+   "title": "Claude 团队版可浏览并复制同事的作品",
+   "summary": "Claude 新增 Explore 页面，同事可以在这里找到共享的作品（artifacts），点一下就能复制一份改成自己的。该功能对 Team 套餐默认开启，Enterprise 需要管理员手动打开。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Claude’s new Explore page lets coworkers copy each other’s artifacts",
+     "url": "https://news.sulat.com/2026/12/10/claude-explore/"
+    },
+    {
+     "name": "Google News",
+     "title": "Claude’s new explore page will let you find artifacts created by your colleagues - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWUtpYzY5LUJOT3cyTU1nR1BiQXM0OVd4VkdNN0ZtV2hmTDliME5jYnFTODMzTjdoNjU4cG8wcjEtR0thbnl6dGF6aFNiWHB2SS05cVk3SVQ0Qy1HTW1WbjBPcE5HeEFwUDNUM0ZkOU9HeVFLUlRvU29tTFdRZlAyTWVGR0QxMlU0VFJaSTVySmd4UGZ5LWJjVk9SMjFseS1ra3RvU1ZZXy1Qd3l6ZUFQNnpDRHM?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic launches Explore for sharing Claude creations, claim your username - 9to5Mac",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 助手有了自己的邮箱，可发邮件派活",
+   "summary": "OpenAI 给 ChatGPT 的 Dots 分配了 dotmail.com 的邮箱地址，用户可以直接发邮件布置任务、转发邮件或把它抄送进对话，不用把个人邮箱接入 ChatGPT。该功能先向 Pro 和 Business 用户开放。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up",
+     "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI gives each ChatGPT dot its own email address",
+     "url": "https://news.sulat.com/2026/12/09/openai-dotmail/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 是美国今年下载最多的免费应用",
+   "summary": "苹果年度榜单显示，ChatGPT 是美国今年下载量最高的免费 iPhone 应用，Gemini 排在第二，其后是 TikTok、WhatsApp 等。这说明聊天助手已经进入主流用户的日常使用。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "chatgpt",
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "techcrunch.com",
+     "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
+    },
+    {
+     "name": "Google News",
+     "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ2NITkMweGwzQUVuSnJaVzBRRnZJdUVBUkVuSnNqMm13NEZvSDl1ZFFsVE5yYjJaalgtR3NZX3g0Z2hQbnRQWDRFMVpiRi01LV9xLTB0MmtnTmJZLVpyMlgwRVZyX0hxREpCZXJfdEVmX3BBNDVGRnpQZFQwaWhPRFFXTy1xSUxZT2ZaT29yVjVVX3VFQ2N1bHU1N190cG9FV0RyaktzMHQ?oc=5"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "Apple reveals this year’s most downloaded apps for iPhone and iPad",
+     "url": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/"
+    }
+   ]
+  }
+ ]
+}
