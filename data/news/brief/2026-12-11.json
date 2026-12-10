@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-11",
+ "time": "2026-12-11 07:59",
+ "headline": "Kimi K3.1 Pro 安全测试追平 Claude",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: Kimi K3.1 Pro 安全测试追平 Claude (来源只提到 AISI，未展开为“英国 AI 安全研究院”，已删去该扩写。)",
+  "fix: Gemini 发布 Transcribe 1 和 Live 1 转录模型 (来源未提供价格、Hacker News/AI Studio 估算、API 调用和社区评论，已删除这些无依据内容。)",
+  "fix: Gemini Notebook 升级，称幻觉减少 93% (删除来源未明确的“只使用自己上传的资料”，保留来源支持的关闭联网搜索。)",
+  "fix: 美国众议院提新草案，开放权重模型或需实名核验 (来源说的是 open-weight 和 Chinese model labs，已将“开源模型”“海外实验室”改为对应表述。)"
+ ],
+ "items": [
+  {
+   "title": "Kimi K3.1 Pro 安全测试追平 Claude",
+   "summary": "AISI 在新设的网络安全测试环境中称，Kimi K3.1 Pro 的表现与 Claude Mythos 5 相当。如果这个结论成立，说明前沿的高风险能力正在从少数闭源实验室扩散出去。这是新设的评测项目，测试成绩能否转化为实际产品能力还需要继续观察。",
+   "take": "社区对基准本身比较谨慎：有人认为闭源模型可能被随时调整，很难公平对比；也有人觉得这至少说明开放模型已经追得很近，并提到实际试用时遇到过输出循环的问题。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "153 条评论",
+     "url": "https://news.ycombinator.com/item?id=50826435"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 发布 Transcribe 1 和 Live 1 转录模型",
+   "summary": "Google 发布 Gemini Transcribe 1 和 Live 1 两个转录模型，主打更高的识别准确率、面向语音助手的实时流式转写、最长 8 小时的批量转录，以及可加载 1000 个术语的偏置词表。",
+   "take": "评论认为价格是主要门槛：自建 Whisper 或 Parakeet 便宜一个数量级，除非确实需要更高准确率；也有人关心能否导出带时间码的字幕，以及订阅套餐能不能直接用。",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Gemini Transcribe 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "218 条评论",
+     "url": "https://news.ycombinator.com/item?id=50841026"
+    },
+    {
+     "name": "Google News",
+     "title": "Accurate, robust transcription for real-world audio - blog.google",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSi1XdERaeC15cDhCMFVJUUtnYkQyR044SVhHMUNlb05wQlJVUC1USkczLUljVmhkZGZzMTdiLWR3eHFfQ2FkcmhieWc5cUcweHBtVTNYOHRoTE40TFM5Sk1kSWpPbW9wcnJzdkpHSHlJWTk1c1d2X0NNTGVNaE92akJkSmo1NURsYUltNUkyNFRCSUE3VVJN?oc=5"
+    },
+    {
+     "name": "blog.google",
+     "title": "Accurate, robust transcription for real-world audio",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    }
+   ]
+  },
+  {
+   "title": "Claude Duet 取消排队，150 多国会员可用",
+   "summary": "Anthropic 宣布 Claude Duet 结束研究预览，取消等待名单，并向 150 多个国家开放，Pro、Max、Ultra 和 Team 订阅用户都可以直接使用。Duet 是面向工作的主动式 agent，此前需要排队申请，现在已订阅的用户不必再额外申请。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Claude Duet drops waitlist, expands to more than 150 countries - 9to5Mac",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHhGZVJvRDd5VEpQMl9aa0kwN0xpZ2NtczBqQlUxM1luLURMX1F1OGVQWXlobWpPdm5ZcWtCVmtfQ0UyRE5Kckd6eWk4R3NTeTU2cWxsQUhqSktjcm5YOUlwdXNNUVhCOEJoZldqWDN6WVNCRlNCVDdTQmtGQWJSRmNRY3d1QmM0LUswSm9lNTlOTFVIcGVhYQ?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist - SiliconANGLE",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+     "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
+    }
+   ]
+  },
+  {
+   "title": "AI Ultra 会员可在第三方编程工具用 Gemini 4",
+   "summary": "Google 启动试点，允许 Google AI Ultra 订阅用户在 Amp、Vercel 的 fx、OpenCode、OpenClaw、Hermes Agent、omp、Pi 等第三方编程工具和 agent 里直接使用 Gemini 4，调用计入自己的套餐。据报道，这类调用有单独的月度额度。对 Ultra 用户来说，这笔订阅的价值不再只限于 Google 自家工具。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Google AI Ultra plan in eligible coding agents",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "102 条评论",
+     "url": "https://news.ycombinator.com/item?id=50830140"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
+     "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/"
+    },
+    {
+     "name": "blog.google",
+     "title": "Try your Google AI Ultra plan in eligible coding agents",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Amp adds Google AI Ultra sign-in",
+     "url": "https://news.sulat.com/2026/12/10/amp-google-ai-ultra/"
+    }
+   ]
+  },
+  {
+   "title": "Qwen 发布 SVG 模型，一个文件装下图文视频",
+   "summary": "阿里 Qwen 团队发布 Qwen-SVG，用单个 SVG 文件同时承载图片、动效、文字和语音，并公开了报告和示例文件，有人实际解码并编辑过这些文件。对做设计和前端的人来说，这可能成为一种新的素材打包与交付方式。",
+   "take": "Hacker News 上评价偏正面，认为生成效果不错，也有人说连官方示例都还不够完美；不少人希望 Firefox 和 WebKit 尽快补齐 SVG 支持。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Qwen-SVG",
+     "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "87 条评论",
+     "url": "https://news.ycombinator.com/item?id=50837516"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Qwen-SVG puts images, video, text and audio in one SVG file",
+     "url": "https://news.sulat.com/2026/12/11/qwen-svg/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini Notebook 升级，称幻觉减少 93%",
+   "summary": "Google 更新 Gemini Notebook，引入 Gemini 4 模型，称复杂研究场景下的回答更准、更快，据 Ars Technica 报道幻觉减少了 93%。同时还新增开关，可以彻底关闭联网搜索。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Gemini Notebook upgrade promises 93% fewer hallucinations - Ars Technica",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkNsanVZclZfZGkzRmFfb2RGMFpiaHZZd2FZNV9iU0M2UkE2RGlZRHhVQW93Z1ZkUlUyWXZlMV9YV3FVN2p0YUZVeFRyVUduMkVGTzhUanpITDBQbkpyZlktazlCYUJXdF9yOHNIUGJkTWk1LXF2aDBydDV1LTNqTzd4dU5ybjNsRlQ1ZkJUYW1EVEgtNVI4?oc=5"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Gemini Notebook getting Gemini 4 upgrade, toggle to fully disable web search",
+     "url": "https://9to5google.com/2026/12/09/gemini-4-notebook/"
+    },
+    {
+     "name": "blog.google",
+     "title": "Raising the bar on quality in Gemini Notebook",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 上线 Explore，同事的作品可一键复制",
+   "summary": "Anthropic 在 Claude 里新增 Explore 页面，团队可以在这里找到同事分享的 artifacts（仪表盘、计算器、任务追踪表等），点一下就能复制成自己的一份。Team 套餐默认开启，Enterprise 需要管理员手动打开。Ultra 订阅用户还能抢注永久 @用户名，并在公开主页分享作品。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Anthropic announces Explore, a Claude artifacts app store",
+     "url": "https://claude.com/resources/articles/explore-artifacts"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "116 条评论",
+     "url": "https://news.ycombinator.com/item?id=50829443"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Claude adds usernames and public profile pages, starting on Ultra",
+     "url": "https://news.sulat.com/2026/12/10/claude-profiles/"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
+     "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Claude’s new Explore page lets coworkers copy each other’s artifacts",
+     "url": "https://news.sulat.com/2026/12/10/claude-explore/"
+    }
+   ]
+  },
+  {
+   "title": "美国众议院提新草案，开放权重模型或需实名核验",
+   "summary": "美国众议院出现针对 AI 的立法草案，其中要求对前沿模型建立联邦层面监管，并对开放权重模型提出 KYC 身份核验和限制权重发布的要求，多个条目指向同一批提案。目前仍在提案阶段，对普通用户没有即时影响，但一旦通过会改变开放权重模型的获取和自建部署方式。",
+   "take": "Hacker News 上批评居多，认为对「人工智能」的定义过宽会波及普通软件，还可能压制美国开放权重模型、把优势让给中国模型实验室。",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+     "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "330 条评论",
+     "url": "https://news.ycombinator.com/item?id=50833479"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+     "url": "https://twitter.com/superalesha/status/2130956967006908910"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "149 条评论",
+     "url": "https://news.ycombinator.com/item?id=50842509"
+    }
+   ]
+  }
+ ]
+}
