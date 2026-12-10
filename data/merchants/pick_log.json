@@ -957,5 +957,18 @@
   "full": true,
   "picked": [],
   "dropped": []
+ },
+ {
+  "date": "2026-12-10",
+  "removed_gone": [
+   "G75387439"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
