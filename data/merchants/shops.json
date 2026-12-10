@@ -1,5 +1,5 @@
 {
- "time": "2026-12-10T16:38+00:00",
+ "time": "2026-12-10T20:40+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
@@ -397,7 +397,7 @@
    "plan": "grok/supergrok",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：Remote end closed connection without response",
+   "why": "连续读取失败：HTTP Error 405: Method Not Allowed",
    "shop": "AI即刻智联-代理马∶ok12",
    "title": "【旧版本】Gro-k-Super  30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票"
   },
@@ -700,7 +700,7 @@
    "plan": "chatgpt/pro-100",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：Remote end closed connection without response",
+   "why": "连续读取失败：HTTP Error 405: Method Not Allowed",
    "shop": "AI充值",
    "title": "【美区IOS】自动发货现货GP（T） Pro 5X，100美金 官方IOS充值现货全自动发货（可覆盖） 质保30天 可以开发票🔥🔥🔥（直充自己的号）"
   },
@@ -804,7 +804,7 @@
    "plan": "google-ai/pro",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：Remote end closed connection without response",
+   "why": "连续读取失败：HTTP Error 405: Method Not Allowed",
    "shop": "山姆AI（源头直供，诚招代理）",
    "title": "【正规实付】独享Gemini Pro月卡代充 质保订阅30天 Google one 反重力Antigravity 优质"
   },
