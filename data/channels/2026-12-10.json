@@ -1,9 +1,9 @@
 {
  "date": "2026-12-10",
- "time": "2026-12-10T04:39+08:00",
+ "time": "2026-12-10T09:05+08:00",
  "source": "16688",
  "currency": "CNY",
- "usd_cny": 6.684937,
+ "usd_cny": 6.68555,
  "listings_seen": 387,
  "mode": "sample",
  "plans": {
@@ -670,12 +670,12 @@
     "no_guarantee": 0
    },
    "account-short": {
-    "count": 3,
-    "min": 42.0,
-    "p25": 42.0,
-    "median": 55.0,
+    "count": 1,
+    "min": 780.0,
+    "p25": 780.0,
+    "median": 780.0,
     "sales": 0,
-    "trimmed": 0,
+    "trimmed": 1,
     "no_guarantee": 0
    },
    "account-long": {
