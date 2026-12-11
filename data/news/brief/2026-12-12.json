@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-12",
+ "time": "2026-12-12 07:59",
+ "headline": "GPT-6.3 Astra 发布，跑分仅差 Claude 1 分、成本约四分之一",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: OpenAI 发布 GPT-6.3 Astra，原生看懂音视频 (删去来源未支持的 24 小时持久模式、API 同价和 OpenRouter 价格，并收紧音视频可用表述；按 HN 评论改写语音音色说法。)",
+  "fix: 美国两项草案拟限制开源模型，KYC 检查、发布或被禁 (将“下载需实名”改为来源标题中的 KYC 检查，删去来源未明确支持的“Anthropic CEO/支持 TRACE Act”断言和无来源的后果推断。)"
+ ],
+ "items": [
+  {
+   "title": "OpenAI 发布 GPT-6.3 Astra，原生看懂音视频",
+   "summary": "OpenAI 发布新旗舰 GPT-6.3 Astra，称其首次原生理解音频和视频，不必先用工具把动作和声音拆成静态图像和文字。第三方评测显示其得分比 Claude Fable 5.2 低 1 分，但单任务成本约为后者的四分之一。",
+   "take": "HN 讨论中有人觉得只是 6.2 的小幅提升，也有人称赞演示里的 Neon 效果，还有人表示不喜欢语音音色。",
+   "kind": "model",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "551 条评论",
+     "url": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+     "name": "openai.com",
+     "title": "Introducing GPT‑6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+     "name": "Hacker News",
+     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "57 条评论",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    },
+    {
+     "name": "theverge.com",
+     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+   ]
+  },
+  {
+   "title": "Claude Duet 取消等候名单，Pro 等付费会员在 150 多国可用",
+   "summary": "Anthropic 将 Claude Duet 从研究预览转为正式开放，取消等候名单，并扩展到 150 多个国家。Pro、Max、Ultra 和 Team 订阅用户可以直接使用这个面向工作的主动型 AI agent。此前需要排队申请，现在符合条件的会员打开就能用。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Claude Duet drops waitlist, expands to more than 150 countries",
+     "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
+    },
+    {
+     "name": "androidauthority.com",
+     "title": "Now’s your chance to put Claude Duet to work for you, with no more waitlist",
+     "url": "https://www.androidauthority.com/claude-duet-waitlist-3745442/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Claude Duet is now in New Zealand",
+     "url": "https://news.sulat.com/2026/12/11/claude-duet-new-zealand/"
+    }
+   ]
+  },
+  {
+   "title": "美国两项草案拟限制开源模型，KYC 检查、发布或被禁",
+   "summary": "据报道，美国众议院两项法案拟对开放权重模型实施 KYC 检查，并限制模型权重发布；另有文章讨论 Dario Amodei 是否想借 TRACE Act 打压开源模型。",
+   "take": "HN 讨论多认为这是大厂借监管打压竞争，也有人指出类似提案常在委员会阶段搁置，实际影响仍需观察。",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "868 条评论",
+     "url": "https://news.ycombinator.com/item?id=50852005"
+    },
+    {
+     "name": "Hacker News",
+     "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+     "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "476 条评论",
+     "url": "https://news.ycombinator.com/item?id=50847856"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+     "url": "https://twitter.com/superalesha/status/2130956967006908910"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "195 条评论",
+     "url": "https://news.ycombinator.com/item?id=50842509"
+    }
+   ]
+  },
+  {
+   "title": "Chrome 里的 Gemini 会自动套用保存的技能，还能对话新建",
+   "summary": "Google 更新 Chrome 中的 Gemini 技能：用户可以通过对话创建技能、给技能添加参考文件，并让 Gemini 在合适场景自动套用已保存的技能。常用 Chrome 的用户可以把重复操作交给技能执行，减少每次重新输入提示词。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "blog.google",
+     "title": "Get more done in Chrome with 3 updates to skills",
+     "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 应用内置两款转写模型，录音可直接转文字",
+   "summary": "Google 推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款音频转写模型，直接集成在 Gemini 应用内，官方称准确率更高。用户不用另装转写工具，就能在 Gemini 里把录音转成文字。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "theverge.com",
+     "title": "Google’s new Gemini transcription models are built right into the app",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    }
+   ]
+  },
+  {
+   "title": "苹果 HomeView 更新，屏幕上能直接和 ChatGPT、Claude 聊天",
+   "summary": "苹果向 HomeView 智能屏推送 27.3 更新，首次加入第三方 AI 聊天应用，包括 ChatGPT、Claude、Gemini 等，同时新增 Soundscapes 应用并修复 Siri 相关问题。已购用户不用拿手机，就能在屏幕上直接调用这些助手。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt",
+    "claude",
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
+     "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "Apple releases HomeView 27.3 update with these new features",
+     "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/"
+    }
+   ]
+  },
+  {
+   "title": "美国运通把 Amex Offers 搬进 ChatGPT，可边聊边找优惠",
+   "summary": "美国运通宣布，符合条件的美国持卡人可以在 ChatGPT 内发现并加入 Amex Offers 优惠。用户能在对话中查看和领取商户优惠，把找优惠的步骤放进 ChatGPT。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "American Express® Launches Amex Offers® Plugin in ChatGPT - American Express",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDlDR3VIakJNaWI1ZXRFekktQ2NTQkQybDFtb1k4ak4xWVAyaW5HSWZWOHZZb05CUlpxS2hMOWVEbUN4TkgwaWZmTXRudEZWTFVsV1hCRGxFUHFtcnVDOWNHU3dONVFNY0t1dDZyTk15R0c4aEdLX0MtVEktS1NUNUpIakhPQ1RCaTVUamM1SE9oS0ZvNl9qQmtGQ2V1UEJ6REFj?oc=5"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "Amex’s new ChatGPT integration could help you find savings before you buy",
+     "url": "https://9to5mac.com/2026/12/11/amex-offers-chatgpt-integration/"
+    }
+   ]
+  }
+ ]
+}
