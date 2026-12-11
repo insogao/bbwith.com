@@ -970,5 +970,33 @@
   "full": true,
   "picked": [],
   "dropped": []
+ },
+ {
+  "date": "2026-12-11",
+  "plan": "chatgpt/pro-100",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G36580884",
+    "shop": "大个儿---欢迎分销--对接：97dg",
+    "total": 596.22,
+    "reason": "596.22元接近最低价，标题为Pro100 5X/100$月卡且30天质保，店铺1.3万+付款并有保证金，条款较清楚。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-11",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-11",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
