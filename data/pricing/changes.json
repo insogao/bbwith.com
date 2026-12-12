@@ -1,70 +1,5 @@
 [
  {
-  "t": "2026-11-23 06:42",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "首月 $1",
-  "detail": "首月仅 $1；Starter 之后 $6/月"
- },
- {
-  "t": "2026-11-23 06:42",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "黑五最高 55% 折扣",
-  "detail": "ElevenLabs Black Friday pricing，最高 55% off"
- },
- {
-  "t": "2026-11-23 06:42",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Startup Grants Program",
-  "detail": "免费 12 个月，33M 字符，有效期 12 个月"
- },
- {
-  "t": "2026-11-23 06:42",
-  "id": "lovart",
-  "kind": "promo",
-  "title": "Seedance 2.5 Flash 限时升级优惠",
-  "detail": "升级会员限时5折，另赠最多20次免费生成"
- },
- {
-  "t": "2026-11-24 06:43",
-  "id": "gemini",
-  "kind": "price",
-  "plan": "Google AI Ultra",
-  "period": "month",
-  "from": "199.99 USD",
-  "to": "99.99 USD"
- },
- {
-  "t": "2026-11-24 06:43",
-  "id": "gemini",
-  "kind": "promo",
-  "title": "黑五会员抢先优惠最高 5 折",
-  "detail": "指定 Google AI 方案最高省 50%，条款适用。"
- },
- {
-  "t": "2026-11-24 06:43",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "限时赠送 $40 Computer credits",
-  "detail": "Pro 方案限时赠送 $40 Computer credits"
- },
- {
-  "t": "2026-11-24 06:43",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "限时赠送 $450 Computer credits",
-  "detail": "Max 方案限时赠送 $450 Computer credits"
- },
- {
-  "t": "2026-11-24 06:43",
-  "id": "copilot",
-  "kind": "promo",
-  "title": "Copilot Fusion 使用 30% off",
-  "detail": "Copilot Fusion usage 30% off until Nov 30th."
- },
- {
   "t": "2026-11-24 06:43",
   "id": "suno",
   "kind": "price",
@@ -2218,5 +2153,68 @@
   "kind": "promo",
   "title": "推荐码升级加赠10%",
   "detail": "输入有效推荐码后升级生效。"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro限时积分礼",
+  "detail": "赠送 $40 Computer 额度"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max限时积分礼",
+  "detail": "赠送 $350 Computer 额度"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion用量限时优惠",
+  "detail": "Copilot Fusion 使用费用减免 30%。"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "首月仅1美元",
+  "detail": "Starter 首月 $1，之后每月 $6"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "会员升级5折优惠",
+  "detail": "符合条件的升级享5折，另赠最多100张NB3 8K图和20条Sd视频。"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "限时赠Sd 2.5生成",
+  "detail": "Pro和Ultimate用户可免费获得Seedance 2.5 Flash生成额度。"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "付费方案首月7折",
+  "detail": "Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99；仅限首次购买一次，月付可随时取消。"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "4K生成限时62%折扣",
+  "detail": "可免费试用2次，限时体验专业4K视觉效果。"
+ },
+ {
+  "t": "2026-12-13 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级加10%",
+  "detail": "输入有效推荐码后升级，额外提升。"
  }
 ]
