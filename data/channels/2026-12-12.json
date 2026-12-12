@@ -1,10 +1,10 @@
 {
  "date": "2026-12-12",
- "time": "2026-12-12T04:33+08:00",
+ "time": "2026-12-12T09:02+08:00",
  "source": "16688",
  "currency": "CNY",
- "usd_cny": 6.688236,
- "listings_seen": 379,
+ "usd_cny": 6.692041,
+ "listings_seen": 374,
  "mode": "sample",
  "plans": {
   "chatgpt/pro-500": {
@@ -227,10 +227,10 @@
     "no_guarantee": 0
    },
    "account-long": {
-    "count": 13,
+    "count": 12,
     "min": 50.0,
     "p25": 61.0,
-    "median": 75.0,
+    "median": 78.5,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -245,10 +245,10 @@
     "no_guarantee": 0
    },
    "promo": {
-    "count": 13,
+    "count": 14,
     "min": 57.0,
     "p25": 66.0,
-    "median": 95.0,
+    "median": 97.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -441,18 +441,18 @@
   },
   "chatgpt/go": {
    "topup": {
-    "count": 20,
+    "count": 19,
     "min": 27.6,
     "p25": 30.0,
-    "median": 33.45,
+    "median": 33.9,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "other": {
-      "count": 10,
+      "count": 9,
       "min": 27.6,
-      "p25": 27.69,
-      "median": 34.5,
+      "p25": 28.89,
+      "median": 36.0,
       "sales": 0,
       "trimmed": 0
      },
@@ -533,6 +533,15 @@
     "trimmed": 0,
     "no_guarantee": 0
    },
+   "seat": {
+    "count": 1,
+    "min": 92.0,
+    "p25": 92.0,
+    "median": 92.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
    "account-long": {
     "count": 1,
     "min": 137.88,
@@ -563,10 +572,10 @@
   },
   "chatgpt/pro-100": {
    "account-short": {
-    "count": 3,
+    "count": 2,
     "min": 600.0,
     "p25": 600.0,
-    "median": 640.0,
+    "median": 700.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -632,10 +641,10 @@
     "no_guarantee": 0
    },
    "promo": {
-    "count": 6,
-    "min": 580.0,
-    "p25": 590.0,
-    "median": 614.0,
+    "count": 5,
+    "min": 590.0,
+    "p25": 608.0,
+    "median": 620.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
