@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-14",
+ "time": "2026-12-14 07:59",
+ "headline": "GPT-6.3 Astra 上线，视频和 3D 建模最受好评",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 77,
+ "fact_check": [
+  "fix: OpenAI 新模型 Astra 上线，视频和 3D 做得更好 (删去来源未提及的“三倍用量长期有效”，并将“官方称”改为来源中的 qbitai 报道。)",
+  "fix: Claude 把 Ultra 套餐改成 Pro 的 10 倍用量 (删去来源未提及的“定价页显示”和“额度比以前收紧”，并去掉未支持的 Claude Code 使用场景。)",
+  "fix: Gemini API 涨价一倍，开发者调用成本上升 (将来源未支持的“调用量上升”改为来源标题中的 AI 辅助写代码成本上升。)",
+  "fix: OpenAI 连发 12 篇数学论文，称证明扩展黎曼猜想 (删去来源未支持的 21 页 π/e 证明、Lean 验证和 HN 点评，并把黎曼猜想改为来源中的扩展黎曼猜想。)",
+  "fix: Gemini 笔记应用换新模型，谷歌称幻觉少 93% (删去来源未支持的“强制只依据上传来源”，并去掉未说明的长文档整理场景。)"
+ ],
+ "items": [
+  {
+   "title": "OpenAI 新模型 Astra 上线，视频和 3D 做得更好",
+   "summary": "OpenAI 发布 GPT-6.3 Astra，据 qbitai 报道，它支持原生音视频，也能 24 小时持续思考。开放约两天后，已有反馈称它最突出的是制作 2D/3D 动画和建模；Perplexity 也已接入，称其在 WANDR 基准上得分 84.6%、每个任务成本 3.13 美元，面向 Max 和 Enterprise Max 订阅。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5"
+    },
+    {
+     "name": "qbitai.com",
+     "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+     "url": "https://www.qbitai.com/2026/12/516739.html"
+    },
+    {
+     "name": "simonwillison.net",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Perplexity adds GPT-6.3 Astra",
+     "url": "https://news.sulat.com/2026/12/13/perplexity-gpt-6-3-astra/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 把 Ultra 套餐改成 Pro 的 10 倍用量",
+   "summary": "有消息称，Claude Ultra 套餐现在的用量上限是 Pro 的 10 倍。对重度用户来说，是否继续留在最高档，需要重新算一算。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Claude Ultra Plan now only 10x Pro",
+     "url": "https://claude.com/pricing"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "73 条评论",
+     "url": "https://news.ycombinator.com/item?id=50869666"
+    }
+   ]
+  },
+  {
+   "title": "Gemini API 涨价一倍，开发者调用成本上升",
+   "summary": "据 Mashable 报道，谷歌把 Gemini API 的价格提高了一倍，直接使用 API 的开发者，以及把 Gemini 接入自己产品的团队，账单会随之变高。背景是 AI 辅助写代码的成本上升。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Google doubles Gemini API rates as AI-assisted coding costs surge - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTNsSGV4TFJfQXNWanZ6QThTYlBmOHlwbFRzSmpGYW1mT182WWljekhjRWp1LVp5QV9wZ2pFUXBUMG5ub1NOLWlreDI4YnVXckFVbW1RZDBzdWVPVm5PenYzeGtZZ09sLVdONnVsMHVWckN2U1JPaDN2OVhESUxWNUd2RnE4MVI3VjFybkJOakoxV2lYeVE?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "谷歌让 Ultra 会员用 Gemini 4 驱动外部编程工具",
+   "summary": "谷歌以试点形式把 Gemini 4 开放给外部写代码的 agent，并在 Ultra 订阅里划出一份单独的额度池。据 SemiAnalysis 测算，这部分约相当于每月 100～200 美元的 Gemini 4 Neon 用量。对已经订阅 Ultra 的开发者，等于多出一份可以交给第三方编程工具消耗的额度。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Google Opens Gemini 4 to Outside Coding Agents in Ultra Pilot - The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNamVjMmU3Uk5vTFIwMTU1WVdnelVvbWVEWlcydXhmRjc4STlvR2hmS3RxZzBXajdZLWh3WTZjZGFHUUNNNDlZV0RFNFU5TkxKUVkwNnFKR1U4TTBCWTduS01VVlNPZllUdDFfYzR0OFFyQ204NjhYNm10dTlveDhFYng4ZzZWM3BSUjk5Z0FMUHJMRkF0V0RPZmlUVQ?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google AI Ultra’s pool for outside coding agents",
+     "url": "https://news.sulat.com/2026/12/13/google-ai-ultra-pilot-pool/"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 连发 12 篇数学论文，称证明扩展黎曼猜想",
+   "summary": "OpenAI 在公开数学仓库挂出 12 篇手稿，其中包括一篇声称证明扩展黎曼猜想的 145 页论文，以及关于 abc 与 Schanuel 猜想的论文。有来源称数学家已验证，也有数学家对证明提出强烈质疑。",
+   "take": "Hacker News 上有人认为用 AI 推进悬置多年的难题是好事，但更关心验证要花多久、对普通人有什么用；也有人调侃周末被一连串数学论文刷屏，觉得这些标题对非数学专业的人越来越像天书。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "qbitai.com",
+     "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+     "url": "https://www.qbitai.com/2026/12/516751.html"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI posts a paper on the extended Riemann hypothesis",
+     "url": "https://news.sulat.com/2026/12/13/openai-math-repository/"
+    },
+    {
+     "name": "Google News",
+     "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" - The Decoder",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenVXQV9UV2c0UzJmZllLY0QwM21YdE5PM0FuQTRSRUFIMUc1Q2lZT09GSktnek1GY3UzbkYtOGlvcnFnRHh0bk5LRFRSdWFuS3ZNN3lOay1haUlZTm1QNTJzeWZBLTIzSmZMOGl3UEM3Z3kyUnhVa3pfbm12bE9Ea0Q0OEtVM29DM085eHR3OVY5OHNjNUhZeG1ZQ05xNmpKODJDQlREOENJbXRiMDJVNUlubWVsRmRsdHpiUExuZHpLM3lHdHY4MmpLM0gtR3dkMGxmM2RTZngzQQ?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1pMNGpQVnE5OC1qczNCeG9CWjl5cVg5emVzb2p3cFFRT0xrODNTNnZEZEd5QlBkNXhmTUo3UFhzT2lzOFZrNHA2dkxLaTM0UjB2YXN1RDBtNlh6dU41TEhSLTY1ZjlNNkdna0toYzMtMGhlYnREWUhodnJoN0ZFVXBoS082TTR4dkpVa3d3SmNHeTN3bWpUSWQ5RjQweE1OOEk5OA?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Claude 桌面版把聊天和写代码合成一个入口",
+   "summary": "有测试发现，Claude 桌面应用出现了 Beta 选项，把 Chat 和 Code 合并进同一个输入框，支持本地、云端和 SSH 三种运行模式。对用 Claude Code 的用户来说，之后可以少在聊天界面和编程界面之间来回切换；OpenAI 此前也做过类似的整合。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "Anthropic prepares to merge Chat and Code in Claude",
+     "url": "https://www.testingcatalog.com/anthropic-prepares-to-merge-chat-and-code-in-claude/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 笔记应用换新模型，谷歌称幻觉少 93%",
+   "summary": "谷歌把 Gemini Notebook 的对话模型升级到 Gemini 4，官方称回答中胡编乱造的内容减少 93%，复杂问题响应快 33%，并新增了可关闭网页搜索的开关。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "Gemini Notebook gets Gemini 4 with 93% fewer hallucinations",
+     "url": "https://www.testingcatalog.com/gemini-notebook-gets-gemini-4-with-93-fewer-hallucinations/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini Live 改版，可以边说话边打字",
+   "summary": "谷歌在 Gemini App 里改版 Gemini Live，换了新图标和模型，现在说话和打字可以同时进行、实时混合。对习惯语音对话的用户来说，说到不清楚的地方可以直接打字补上，不用中断对话重来。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Gemini Live redesign now lets you talk and type in real time",
+     "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+    }
+   ]
+  }
+ ]
+}
