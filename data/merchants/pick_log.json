@@ -1018,5 +1018,25 @@
   "full": true,
   "picked": [],
   "dropped": []
+ },
+ {
+  "date": "2026-12-13",
+  "removed_gone": [
+   "G49196764"
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-13",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
