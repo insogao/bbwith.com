@@ -1,81 +1,5 @@
 [
  {
-  "t": "2026-11-24 06:43",
-  "id": "manus",
-  "kind": "promo",
-  "title": "黑五最高 33% 折扣",
-  "detail": "Pro 25% OFF（首年 $900，次年 $1,000/年）；Max 33% OFF（首年 $1,600，次年 $2,000/年）"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "gemini",
-  "kind": "price",
-  "plan": "Google AI Ultra",
-  "period": "month",
-  "from": "199.99 USD",
-  "to": "99.99 USD"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "gemini",
-  "kind": "promo",
-  "title": "黑五会员抢先优惠",
-  "detail": "指定 Google AI 方案最高省 50%，条款适用。"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "grok",
-  "kind": "promo",
-  "title": "Black Friday: Pay for 1 month, get 1 free",
-  "detail": "Premium：$30 用 2 个月（折合 $15/月），之后 $30/月"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "+$40 free Computer credits",
-  "detail": "限时赠送 $40 Computer credits"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "+$450 free Computer credits",
-  "detail": "限时赠送 $450 Computer credits"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "copilot",
-  "kind": "promo",
-  "title": "Copilot Fusion 用量 30% off",
-  "detail": "Copilot Fusion 用量 30% off，截止 Dec 31"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "suno",
-  "kind": "promo",
-  "title": "Black Friday Sale：年付额外30% off",
-  "detail": "年付方案额外30%折扣；首年 Pro $67.20、Premier $201.60、Platinum $840"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "elevenlabs",
-  "kind": "price",
-  "plan": "Creator",
-  "period": "year",
-  "from": "219.96 USD",
-  "to": "220 USD"
- },
- {
-  "t": "2026-11-25 06:42",
-  "id": "elevenlabs",
-  "kind": "price",
-  "plan": "Scale",
-  "period": "year",
-  "from": "2990.04 USD",
-  "to": "2990 USD"
- },
- {
   "t": "2026-11-25 06:42",
   "id": "elevenlabs",
   "kind": "promo",
@@ -2202,5 +2126,75 @@
   "kind": "promo",
   "title": "限时积分赠送",
   "detail": "可领取免费灵感积分，仅限 Kling AI 平台"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion 用量限时优惠",
+  "detail": "Copilot Fusion 用量享 30% 折扣，截至 12 月 31 日。"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月 $1",
+  "detail": "之后按 $6/月计费"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月 5 折",
+  "detail": "首月 $11，之后 $22/月"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创公司 12 个月免费",
+  "detail": "含 3300 万字符，用于构建、发布和测试"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "升级五折赠礼",
+  "detail": "符合条件的升级另赠最多 100 张 NB3 8K 图片和 20 个 Seedance 2.5 Flash 视频。"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "限时赠送视频生成",
+  "detail": "Pro 和 Ultimate 方案可免费使用 Seedance 2.5 Flash 生成。"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月 7 折限时优惠",
+  "detail": "Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99；首次购买仅一次，月付可随时取消"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码额外加赠",
+  "detail": "输入推荐码升级可额外获得 +10%"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "模型生成折扣",
+  "detail": "Kling 4.5 Preview 最高减 50%，Kling Image 4.0 最高减 67%，Dolby Vision 减 62%"
+ },
+ {
+  "t": "2026-12-15 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "登录领限时礼包",
+  "detail": "可领取免费灵感积分，仅限 Kling AI 平台，并享订阅用户专属权益"
  }
 ]
