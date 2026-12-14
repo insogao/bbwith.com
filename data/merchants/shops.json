@@ -1,5 +1,5 @@
 {
- "time": "2026-12-13T20:37+00:00",
+ "time": "2026-12-14T01:07+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
@@ -31,7 +31,9 @@
    "url": "https://www.16688.com.cn/goods/G25034038",
    "checked": "2026-12-13T20:37+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00"
+   "since": "2026-12-03T02:15+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-13T20:37 的数据"
   },
   {
    "goods_no": "G42288503",
@@ -44,11 +46,11 @@
    "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码",
    "price": 106.5,
    "total": 109.48,
-   "stock": 93,
+   "stock": 88,
    "manual": false,
    "in_stock": true,
-   "sales": "7238人付款",
-   "shop_sales": "6783人付款",
+   "sales": "7243人付款",
+   "shop_sales": "6788人付款",
    "months": 1,
    "deposit": 200,
    "region": "中国陕西",
@@ -60,7 +62,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G42288503",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -75,11 +77,11 @@
    "title": "【菲区卡充】G-T-P Plus20刀 官方直充 月卡 【质保订阅30天】",
    "price": 105.99,
    "total": 108.96,
-   "stock": 89,
+   "stock": 80,
    "manual": false,
    "in_stock": true,
-   "sales": "9965人付款",
-   "shop_sales": "8899人付款",
+   "sales": "9974人付款",
+   "shop_sales": "8907人付款",
    "months": 2,
    "deposit": 0,
    "region": "中国湖南",
@@ -92,7 +94,7 @@
     "封号不赔"
    ],
    "url": "https://www.16688.com.cn/goods/G76222918",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -107,11 +109,11 @@
    "title": "【🔥🔥🔥可续费，开票快】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单（1号1卡1付）24小时全自动充值",
    "price": 959.99,
    "total": 986.87,
-   "stock": 104,
+   "stock": 102,
    "manual": false,
    "in_stock": true,
-   "sales": "1569人付款",
-   "shop_sales": "1958人付款",
+   "sales": "1571人付款",
+   "shop_sales": "1960人付款",
    "months": 3,
    "deposit": 0,
    "region": "中国福建",
@@ -121,7 +123,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G95368608",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -150,7 +152,7 @@
    "warranty": "售后同步官方",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G39683201",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -169,7 +171,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "140人付款",
-   "shop_sales": "1459人付款",
+   "shop_sales": "1460人付款",
    "months": 1,
    "deposit": 1000,
    "region": "中国山东",
@@ -181,7 +183,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G38317450",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -200,7 +202,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "2975人付款",
-   "shop_sales": "3595人付款",
+   "shop_sales": "3599人付款",
    "months": 3,
    "deposit": 6999,
    "region": "中国山东",
@@ -210,7 +212,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G13829858",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-11T20:33+00:00"
   },
@@ -229,7 +231,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "52人付款",
-   "shop_sales": "1459人付款",
+   "shop_sales": "1460人付款",
    "months": 1,
    "deposit": 1000,
    "region": "中国山东",
@@ -241,7 +243,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G55178911",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -256,10 +258,10 @@
    "title": "【Go会员官方直冲】（质保一个月订阅）带官方发票账单 充值个人账号---24小时全自动充值",
    "price": 27.6,
    "total": 28.37,
-   "stock": 5,
+   "stock": 4,
    "manual": false,
    "in_stock": true,
-   "sales": "865人付款",
+   "sales": "866人付款",
    "shop_sales": "1.3万+付款",
    "months": 3,
    "deposit": 1500,
@@ -270,7 +272,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G46449601",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -301,7 +303,7 @@
     "可能不到账"
    ],
    "url": "https://www.16688.com.cn/goods/G19014535",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-05T12:42+00:00"
   },
@@ -335,7 +337,7 @@
     "新注册账号不建议充"
    ],
    "url": "https://www.16688.com.cn/goods/G96586931",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -377,7 +379,7 @@
     "新注册账号不建议充"
    ],
    "url": "https://www.16688.com.cn/goods/G41075696",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -396,7 +398,7 @@
    "manual": true,
    "in_stock": true,
    "sales": "1人付款",
-   "shop_sales": "1042人付款",
+   "shop_sales": "1043人付款",
    "months": 1,
    "deposit": 2000,
    "region": "中国浙江",
@@ -406,7 +408,7 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G87336868",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -425,7 +427,7 @@
    "manual": true,
    "in_stock": true,
    "sales": "1人付款",
-   "shop_sales": "1042人付款",
+   "shop_sales": "1043人付款",
    "months": 1,
    "deposit": 2000,
    "region": "中国浙江",
@@ -435,7 +437,7 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G92514094",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -466,7 +468,7 @@
     "可能要过 KYC 身份验证"
    ],
    "url": "https://www.16688.com.cn/goods/G15797626",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-03T02:15+00:00"
   },
@@ -485,7 +487,7 @@
    "manual": true,
    "in_stock": true,
    "sales": "",
-   "shop_sales": "2632人付款",
+   "shop_sales": "2633人付款",
    "months": 2,
    "deposit": 1050,
    "region": "中国天津",
@@ -498,7 +500,7 @@
     "封号不赔"
    ],
    "url": "https://www.16688.com.cn/goods/G13392123",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-04T01:59+00:00"
   },
@@ -513,11 +515,11 @@
    "title": "【开票快】🔥🔥🔥GP,T Codex Plus充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【未使用卡密支持销毁售后】",
    "price": 118.5,
    "total": 121.82,
-   "stock": 422,
+   "stock": 418,
    "manual": false,
    "in_stock": true,
-   "sales": "2688人付款",
-   "shop_sales": "1435人付款",
+   "sales": "2692人付款",
+   "shop_sales": "1437人付款",
    "months": 2,
    "deposit": 7117,
    "region": "中国山东",
@@ -529,7 +531,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G82002994",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -544,7 +546,7 @@
    "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
    "price": 105.83,
    "total": 108.79,
-   "stock": 264,
+   "stock": 243,
    "manual": false,
    "in_stock": true,
    "sales": "1.1万+付款",
@@ -559,7 +561,7 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G33640262",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -590,7 +592,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G48143491",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -605,10 +607,10 @@
    "title": "🔥🔥🔥PRO 5X官方充值月卡(质保一个月) ---全自动发货-充值个人账号-(24小时全自动充值)",
    "price": 582,
    "total": 598.3,
-   "stock": 16,
+   "stock": 13,
    "manual": false,
    "in_stock": true,
-   "sales": "343人付款",
+   "sales": "346人付款",
    "shop_sales": "3.5万+付款",
    "months": 3,
    "deposit": 5000,
@@ -620,20 +622,39 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G33746589",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-12T08:42+00:00"
   },
   {
    "goods_no": "G70554833",
+   "ok": true,
    "plan": "chatgpt/pro-100",
    "type": "topup",
-   "ok": false,
-   "missing": 2,
-   "why": "商品已下架",
-   "gone_since": "2026-12-13T16:41+00:00",
+   "added": "2026-12-07",
+   "shop_no": "S361816",
    "shop": "AI充值",
-   "title": "【美区IOS】自动发货现货GP（T） Pro 5X，100美金 官方IOS充值现货全自动发货（可覆盖） 质保30天 秒开发票🔥🔥🔥（直充自己的号）"
+   "title": "【美区IOS】自动发货现货GP（T） Pro 5X，100美金 官方IOS充值现货全自动发货（可覆盖） 质保30天 秒开发票🔥🔥🔥（直充自己的号）",
+   "price": 600,
+   "total": 616.8,
+   "stock": 39,
+   "manual": false,
+   "in_stock": true,
+   "sales": "3443人付款",
+   "shop_sales": "3877人付款",
+   "months": 3,
+   "deposit": 0,
+   "region": "中国云南",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G70554833",
+   "checked": "2026-12-14T01:07+00:00",
+   "missing": 0,
+   "since": "2026-12-14T01:07+00:00"
   },
   {
    "goods_no": "G47328742",
@@ -650,7 +671,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "157人付款",
-   "shop_sales": "1435人付款",
+   "shop_sales": "1437人付款",
    "months": 2,
    "deposit": 7117,
    "region": "中国山东",
@@ -662,7 +683,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G47328742",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -691,7 +712,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G46006870",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -720,7 +741,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G62963966",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -739,7 +760,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "2237人付款",
-   "shop_sales": "2594人付款",
+   "shop_sales": "2595人付款",
    "months": 3,
    "deposit": 1000,
    "region": "中国浙江",
@@ -752,7 +773,7 @@
     "可能不到账"
    ],
    "url": "https://www.16688.com.cn/goods/G98350308",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-11T08:44+00:00"
   },
@@ -781,7 +802,7 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G47687155",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -813,7 +834,7 @@
     "封号不赔"
    ],
    "url": "https://www.16688.com.cn/goods/G67501810",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-07T02:00+00:00"
   },
@@ -844,7 +865,7 @@
     "掉订阅不负责"
    ],
    "url": "https://www.16688.com.cn/goods/G52440773",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-08T01:49+00:00"
   },
@@ -875,7 +896,7 @@
     "掉订阅不负责"
    ],
    "url": "https://www.16688.com.cn/goods/G63766096",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-08T01:49+00:00"
   },
@@ -894,7 +915,7 @@
    "manual": true,
    "in_stock": true,
    "sales": "1人付款",
-   "shop_sales": "2632人付款",
+   "shop_sales": "2633人付款",
    "months": 2,
    "deposit": 1050,
    "region": "中国天津",
@@ -907,7 +928,7 @@
     "封号不赔"
    ],
    "url": "https://www.16688.com.cn/goods/G31165904",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-08T01:49+00:00"
   },
@@ -940,7 +961,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G98437758",
-   "checked": "2026-12-13T20:37+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
    "since": "2026-12-08T01:49+00:00"
   },
@@ -955,10 +976,10 @@
    "title": "Pro100 5X 100$ 官方充值月卡(质保一个月) -正规卡冲非ios-充值个人账号-(24小时全自动充值)-可开票 -可自助升级高等级套餐",
    "price": 585,
    "total": 601.38,
-   "stock": 3,
+   "stock": 5,
    "manual": false,
    "in_stock": true,
-   "sales": "1742人付款",
+   "sales": "1750人付款",
    "shop_sales": "1.3万+付款",
    "months": 3,
    "deposit": 1500,
@@ -969,11 +990,9 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G36580884",
-   "checked": "2026-12-13T16:41+00:00",
+   "checked": "2026-12-14T01:07+00:00",
    "missing": 0,
-   "since": "2026-12-11T01:52+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-13T16:41 的数据"
+   "since": "2026-12-11T01:52+00:00"
   }
  ]
 }
