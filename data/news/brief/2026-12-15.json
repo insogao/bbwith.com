@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-15",
+ "time": "2026-12-15 07:59",
+ "headline": "DeepSeek 新 Flash 测评超 GPT-6.2",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: DeepSeek 新 Flash 编程测评领先 (删去无来源支持的“长任务和并行工具调用更稳、报错更少”及“第三方报价远低于官方端点”说法，并将使用者反馈改回评论原文所指的 V4.1 1017。)",
+  "fix: Gemini 上线免费智能体，会主动发消息 (将“不愿把数据交给它”改为来源评论可支持的“不愿使用它”。)"
+ ],
+ "items": [
+  {
+   "title": "DeepSeek 新 Flash 编程测评领先",
+   "summary": "DeepSeek 发布 V4.1 Flash 1214，面向编程智能体和电脑操作，支持并行工具调用，上下文为 100 万 token；OpenRouter 标价输入每百万 token 0.10 美元、输出 0.40 美元，权重已公开。有报道称它的编程基准成绩超过 GPT-6.2 Sol 和 Claude Opus 5.5，价格却很低。",
+   "take": "Hacker News 上有评论者称，自 DeepSeek Flash V4.1 1017 发布以来一直在用，体验很好；也有人追问是否采用了新的蒸馏来源。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "DeepSeek-v4.1-Flash-1214",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "779 条评论",
+     "url": "https://news.ycombinator.com/item?id=50889013"
+    },
+    {
+     "name": "Hacker News",
+     "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "18 条评论",
+     "url": "https://news.ycombinator.com/item?id=50888693"
+    },
+    {
+     "name": "Google News",
+     "title": "DeepSeek’s cheapest AI model just beat GPT-6.2 Sol and Claude Opus 5.5 on a coding benchmark - The New Stack",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6VFRWMTRnbGFfdjVZR3J6WU5MWkFVTnI3M05zcVphOTRzeFhRNlRiZUk3WHRUaDRWTU54c1Q5Wnp3ZDdfM2NxdzExaVVoQnJabzM3LXo1Y1FBNnRPemRyRjRRSQ?oc=5"
+    },
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "DeepSeek: DeepSeek V4.1 Flash 1214",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+    }
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra 三倍额度将永久保留",
+   "summary": "据 Tibo Sottiaux 表示，GPT-6.3 Astra 的三倍用量额度将是永久性的，不会只是阶段性安排。常用这一模型的用户可继续按三倍额度使用。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Tibo says the 3x on GPT-6.3 Astra is permanent",
+     "url": "https://news.sulat.com/2026/12/14/gpt-6-3-astra-usage/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 上线免费智能体，会主动发消息",
+   "summary": "Google 在 Gemini App 中上线新的 Gemini agent，采用连续对话，并会主动给用户发消息，先在美国、加拿大、澳大利亚和韩国免费提供。Gemini Live 同时在全球免费获得主动型智能体能力。",
+   "take": "Hacker News 上有人试用后认为它很懂用户需求、适合普通人；也有人明确表示不愿使用它，并追问能否彻底删除会话，欧洲用户则发现页面会跳回普通 Gemini 页。",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "198 条评论",
+     "url": "https://news.ycombinator.com/item?id=50893169"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google adds a proactive Gemini agent to the Gemini app",
+     "url": "https://news.sulat.com/2026/12/15/gemini-app-agent/"
+    },
+    {
+     "name": "blog.google",
+     "title": "Meet the new Gemini agent, built to stay steps ahead",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+     "name": "blog.google",
+     "title": "The biggest upgrade to Gemini Live yet",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 能语音操控 Mac，快 10 倍",
+   "summary": "OpenAI 在 ChatGPT 的 Mac 版推出 Skydive，它可以实时查看屏幕，并按语音或文字指令操作电脑，用户还能在它执行时继续引导。OpenAI 称它比此前的电脑操作方式快 10 倍以上，先面向 Pro 和 Business Premium 用户开放。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI launches Skydive for ChatGPT on Mac",
+     "url": "https://news.sulat.com/2026/12/15/openai-skydive/"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+     "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+    },
+    {
+     "name": "openai.com",
+     "title": "Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 能按描述生成手机桌面小组件",
+   "summary": "Anthropic 为 Claude 增加了生成桌面小组件的功能：用户描述想要的内容或样式，Claude 就能做出 iPhone、iPad 主屏幕小组件。Android 主屏幕也可以通过 Claude 生成小组件。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Claude has a clever new trick for your iPhone Home Screen",
+     "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/"
+    },
+    {
+     "name": "androidauthority.com",
+     "title": "Claude can now make widgets for your Android home screen",
+     "url": "https://www.androidauthority.com/claude-widget-generator-3746353/"
+    }
+   ]
+  },
+  {
+   "title": "Vite 漏洞正窃取 Claude Code 凭证",
+   "summary": "有攻击活动利用 Vite 开发服务器的严重漏洞植入恶意程序，读取 Claude Code、Codex、Antigravity 和 Gemini CLI 的登录凭据。修复版本从 11 月 10 日起已经发布，使用这些工具的用户应确认开发环境已更新。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "chatgpt",
+    "claude",
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Attackers are using a Vite bug to steal Claude Code and Codex logins",
+     "url": "https://news.sulat.com/2026/12/14/vite-dev-server-exploit/"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI API 停用 gpt-5 与 o3",
+   "summary": "OpenAI 已在 12 月 11 日关闭 API 中的 gpt-5、o3 及它们的 pro 版本，并给出了替代模型。仍在使用这些旧模型 ID 的应用需要切换，否则请求会失败。",
+   "take": "",
+   "kind": "product",
+   "products": [],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI retires gpt-5 and o3 in its API",
+     "url": "https://news.sulat.com/2026/12/14/openai-model-retirements/"
+    }
+   ]
+  }
+ ]
+}
