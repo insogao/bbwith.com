@@ -41,6 +41,33 @@ def load_days():
     return [json.load(open(f, encoding="utf8")) for f in files]
 
 
+CARRY_DAYS = 7  # how far back a plan missing from today's file may be taken from
+CARRIED = {}  # "product/plan" -> date of the file its prices were taken from, when not today
+
+
+def with_recent_plans(days):
+    """Today's file, plus any plan the App Store read missed today but had within CARRY_DAYS.
+    Some mornings a whole product drops out of the read (X since 12-11, ChatGPT on 12-08); its
+    pages then vanished for the day and every link and indexed URL to them answered 404.
+    Local App Store prices rarely move, so the last read local prices stand in, at today's FX."""
+    day = days[-1]
+    out = dict(day, p=dict(day["p"]), disp=dict(day["disp"]))
+    today = dt.date.fromisoformat(day["date"])
+    for old in reversed(days[:-1]):
+        if (today - dt.date.fromisoformat(old["date"])).days > CARRY_DAYS:
+            break
+        for key, per_cc in old["p"].items():
+            if key in out["p"]:
+                continue
+            keep = {cc: v for cc, v in per_cc.items()
+                    if cc in day["cur"] and day["cur"][cc] in day["fx"] and cc in old["disp"].get(key, {})}
+            if keep:
+                out["p"][key] = keep
+                out["disp"][key] = {cc: old["disp"][key][cc] for cc in keep}
+                CARRIED[key] = old["date"]
+    return out
+
+
 def rows_of(day):
     """Expand a compact daily file into rows."""
     out = {}
@@ -131,7 +158,10 @@ def url_plan(product, plan):
 PAGE_HASH = {}  # path -> hash of the page text without clocks, build stamps and asset versions
 
 
-def _content_hash(html):
+PAGE_HASH_LEGACY = {}  # hash under the rules before 2026-12-14, so that change does not bump every lastmod once
+
+
+def _content_hash(html, legacy=False):
     t = re.sub(r"\?v=[0-9a-f]+", "", html)
     t = re.sub(r'data-t="[^"]*"', "", t)
     # the daily FX map sits in every page's head for the currency switch; it moves every day and is
@@ -143,12 +173,20 @@ def _content_hash(html):
     # the build-date meta tag and the FX feed's own RFC 2822 timestamp quoted on /about/
     t = re.sub(r'<meta property="article:(modified|published)_time" content="[^"]*">', "", t)
     t = re.sub(r"[A-Z][a-z]{2}, \d{2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} [+-]\d{4}", "", t)
+    if legacy:
+        return hashlib.sha1(t.encode()).hexdigest()[:16]
+    # and these two (2026-12-14): the nav's live deal-count badge, which sits on every page and
+    # changes whenever a deal starts or ends, and the "（今日 2026年12月14日）" build date in guide
+    # bylines; both kept /about/, /guides/ ... jumping to today with no change to their text
+    t = re.sub(r'<i class="badge" title="正在进行的优惠"[^>]*>\d+</i>', "", t)
+    t = re.sub(r"今日 \d{4}年\d{1,2}月\d{1,2}日", "", t)
     return hashlib.sha1(t.encode()).hexdigest()[:16]
 
 
 def write(path, content):
     if path.endswith("/"):
         PAGE_HASH[path] = _content_hash(content)
+        PAGE_HASH_LEGACY[path] = _content_hash(content, legacy=True)
     full = os.path.join(DIST, path.lstrip("/"))
     if full.endswith("/"):
         full += "index.html"
@@ -338,7 +376,7 @@ def summary_sentence(product, plan, rows, day):
     us = next((r for r in rows if r["cc"] == "us"), None)
     lo, hi = rows[0], rows[-1]
     med = statistics.median(r["usd"] for r in rows)
-    s = (f"截至{zh_date(day['date'])}，{name} 在 {len(rows)} 个 App Store 地区可以查到月付标价。"
+    s = (f"截至{zh_date(CARRIED.get(f'{product}/{plan}', day['date']))}，{name} 在 {len(rows)} 个 App Store 地区可以查到月付标价。"
          f"最便宜的是{cname(lo['cc'])}（{ldisp(lo)}，约 {usd(lo['usd'])}"
          + (f"，比美区{'低' if lo['vs_us'] < 0 else '高'} {abs(lo['vs_us']) * 100:.0f}%" if lo["vs_us"] is not None and abs(lo["vs_us"]) >= 0.005 else "") + "），"
          f"最贵的是{cname(hi['cc'])}（{ldisp(hi)}，约 {usd(hi['usd'])}）")
@@ -532,7 +570,7 @@ def official_link(product, plan):
 def build_plan_page(product, plan, rows, prev_rows, day, all_plans):
     name = full_name(product, plan)
     path = url_plan(product, plan)
-    date = day["date"]
+    date = CARRIED.get(f"{product}/{plan}", day["date"])  # the day these prices were read
     us = next((r for r in rows if r["cc"] == "us"), None)
     lo = rows[0]
     title = f"{name} 哪个地区最便宜？{len(rows)} 个 App Store 地区价格对比（{zh_date(date)}）"
@@ -595,6 +633,9 @@ def build_plan_page(product, plan, rows, prev_rows, day, all_plans):
 
 def build_product_page(product, plans_rows, day):
     path = f"/{product}/"
+    read = [CARRIED[f"{p}/{pl}"] for (p, pl), _ in plans_rows if f"{p}/{pl}" in CARRIED]
+    if read:  # every date on the page is the day its prices were read
+        day = dict(day, date=min(read))
     info = PRODUCTS[product]
     cr_html, cr_ld = crumbs([("首页", "/"), (info["name"], path)])
     rows_html = []
@@ -2304,6 +2345,10 @@ def build_gift(day, cur):
             title = (f"美区 Apple 礼品卡哪里买最便宜？{'支付宝可买，' if ali else ''}{len(shops_here)} 家平台报价对比（{zh_date(GIFT['date'])}）")
             desc = ((f"美区 App Store 礼品卡今日最低：{SHOPS[b['shop']]['name']} {face_text(b)} 售 {usd(b['usd'])}（比面值{pct(b['prem'])}）。" if b else "")
                     + (f"支持支付宝：{'、'.join(ali)}。" if ali else "") + "附用美区礼品卡订阅 ChatGPT、Claude、Gemini 的实付价格。")
+        if cc == "tr":  # seo 2026-12-14: same pattern as 美区; searchers type 土区 apple 礼品卡 / 土区apple id充值
+            title = (f"土区 Apple 礼品卡哪里买最便宜？{'支付宝可买，' if ali else ''}{len(shops_here)} 家平台报价对比（{zh_date(GIFT['date'])}）")
+            desc = ((f"土耳其区 App Store 礼品卡今日最低：{SHOPS[b['shop']]['name']} {face_text(b)} 售 {usd(b['usd'])}（比面值{pct(b['prem'])}）。" if b else "")
+                    + (f"支持支付宝：{'、'.join(ali)}。" if ali else "") + "附土区 Apple ID 充值后订阅 ChatGPT、Claude、Gemini 的实付价格。")
         ld = [cr_ld, {"@context": "https://schema.org", "@type": "FAQPage",
                       "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]
         write(path, page(title, desc, path, body, ld, GIFT["date"]))
@@ -2381,7 +2426,7 @@ def real_lastmod(today):
         if not h:
             return m.group(0)
         prev = seen.get(path)
-        date = prev[1] if prev and prev[0] == h else today
+        date = prev[1] if prev and prev[0] in (h, PAGE_HASH_LEGACY.get(path)) else today
         if path.startswith("/daily/20") or path.startswith("/news/20"):
             date = min(date, old) if old else date  # a dated issue keeps its own date unless it was rebuilt with changes
         seen[path] = [h, date]
@@ -2410,7 +2455,7 @@ def main():
     if os.path.exists(DIST):
         shutil.rmtree(DIST)
     days = load_days()
-    day = days[-1]
+    day = with_recent_plans(days)
     FX.update({"USD": 1.0, "CNY": day["usd_cny"]})
     FX.update({c: day["fx"][c] for c, _ in FX_CHOICES if c in day["fx"]})
     cur = rows_of(day)

@@ -9,6 +9,21 @@
   - 为什么：依据的数据（曝光、点击率、排名、索引状态，取自 data/seo/<date>.json）
   - 改前基线：28 天点击 X、曝光 Y、平均排名 Z
 
+## 2026-12-14
+- 页面：/x/、/x/premium-basic/、/x/premium/、/x/premium-plus/（以及以后任何当天没读到价格的档位页、产品页）
+  - 改了什么：技术修复。`site_src/generate.py` 新增 `with_recent_plans`：某个档位当天的 App Store 价格没读到时，用 7 天内最近一次读到的本地标价（按当日汇率折算）继续生成页面，页面上的「更新于 / 截至」和标题日期写那次读到的日期。改前：data/daily 里整款产品隔几天就缺一天（12-05 缺 X、12-06 缺 Perplexity、12-08 缺 ChatGPT、12-10 缺 Perplexity、12-11 起一直缺 X），缺的那天这些页面直接不生成，sitemap 里也消失 → 改后：页面一直在，站内 76 条指向 /x/ 档位页的链接不再 404（构建后全站内链检查 0 个断链）
+  - 为什么：Cloudflare 每天 404 从 12-07 的 90 次涨到 12-08 起每天 1848–2342 次；/x/premium/ 原本「已提交并编入索引」，本周 inspection 已查不到（不在 sitemap 里）；/ai-pricing/、/ai-pricing/cursor/、/gift-cards/apple/id/ 从「已发现」退回「Google 不知道这个网址」
+  - 改前基线：/x/premium/ 28 天点击 0、曝光 13、平均排名 5.5；/x/premium-basic/ 点击 2、曝光 7、平均排名 6.6；/x/premium-plus/ 点击 0、曝光 5、平均排名 6.0
+- 页面：全站 sitemap（/about/、/guides/、/merchant/join/ 等正文不变的页）
+  - 改了什么：技术修复。`_content_hash` 再去掉两样：导航栏「优惠 N」角标（每页都有，优惠一开一关就变）和教程署名行里的「（今日 2026年12月14日）」。同时认旧算法的哈希，换算法这天不会把所有 lastmod 一次性跳到今天。改前：用 12-13 和 12-14 的数据分别构建，/about/、/guides/、/merchant/join/ 正文只差这两处，lastmod 仍天天变（data/lastmod.json 119 条里 87 条 = 今天）→ 改后：这些页的 lastmod 只在正文真变时才动；带价格的页仍按真实变化更新
+  - 为什么：上周的修复后 lastmod 还是天天等于今天，Google 会不信任 sitemap 的 lastmod
+  - 改前基线：/about/ 28 天点击 0、曝光 2、平均排名 2.5；/guides/ 点击 0、曝光 44、平均排名 4.0
+- 页面：/gift-cards/apple/tr/
+  - 改了什么：标题 / 描述。改前「土耳其区 App Store 礼品卡哪里买最便宜？3 家平台报价对比（日期）」→ 改后「土区 Apple 礼品卡哪里买最便宜？支付宝可买，3 家平台报价对比（日期）」；描述改为「今日最低 … （比面值 …）。支持支付宝：…。附土区 Apple ID 充值后订阅 ChatGPT、Claude、Gemini 的实付价格」（支付宝一项按 PAY 表自动判断，没有支持的平台就不写）
+  - 为什么：28 天曝光 30、点击 0，平均排名 2.5（同排名正常 10% 以上）。联想词里用户说「土区apple礼品卡」「土区appleid礼品卡」「土区apple id充值」，旧标题是「土耳其区 App Store」。同样的改法 11-30 用在 /gift-cards/apple/us/ 后，必应全站点击从 12-05 前每天 0–6 涨到 12-09～12-11 每天 55–72，有记录的搜索词里点击最多的是「美区礼品卡」「苹果美区礼品卡」「apple礼品卡美国」
+  - 改前基线：28 天点击 0、曝光 30、平均排名 2.5
+- 复查：过去 4 周改过的页面，改前 28 天点击都 < 20（最高 3），不触发改回规则。Google 近 7 天全站只有 43 次曝光，11-30 / 12-07 改的页面改后曝光太少（kling +20、kimi +0、礼品卡教程 +0），还看不出效果
+
 ## 2026-12-07
 - 页面：全站 sitemap（/about/、/guides/、各教程页等正文不变的页）
   - 改了什么：技术修复。`_content_hash` 再去掉两样每天都变、但不是正文的东西：`<meta property="article:modified_time">`（等于构建日期）和 /about/ 里汇率接口的 RFC 2822 时间戳（如「Sun, 06 Dec 2026 00:02:31 +0000」）。改前：data/lastmod.json 里 105 条全部是 2026-12-07，sitemap 101 条里 69 条 lastmod=今天、17 条=昨天 → 改后：/about/、/guides/、/guides/* 等正文没变的页 lastmod 不再每天跳（用前一天数据构建对比验证）；带价格、按日汇率折算的页面仍按真实变化更新
