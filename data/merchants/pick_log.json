@@ -1207,5 +1207,32 @@
     "reason": "1829.84元偏高，且封号不赔、需KYC，价格和条款均不如现有及新选商品。"
    }
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "removed_gone": [
+   "G13829858"
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-15",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-15",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
