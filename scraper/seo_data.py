@@ -181,8 +181,8 @@ def _v():
     days = b.get("visitors") or []
     last7 = days[-7:]
     return {
-        "daily": days,  # day, visitors, new, returning, views
-        "last7": {k: sum(d.get(k) or 0 for d in last7) for k in ("visitors", "new", "returning", "views")},
+        "daily": days,  # day, visitors, new, back (returning), views
+        "last7": {k: sum(d.get(k) or 0 for d in last7) for k in ("visitors", "new", "back", "views")},
         "pages": [{k: r.get(k) for k in ("path", "n", "avg_ms", "t10", "t30", "t120", "tmore", "s50", "s100")} for r in (b.get("engage") or [])[:30]],
         "sections": (b.get("sections") or [])[:25],
         "referrers": (b.get("refs") or [])[:25],

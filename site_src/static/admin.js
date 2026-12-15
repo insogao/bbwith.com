@@ -45,13 +45,13 @@
   function secs(ms) { var s = Math.round(ms / 1000); return s < 60 ? s + " 秒" : Math.floor(s / 60) + " 分 " + (s % 60) + " 秒"; }
   function behaviour() {
     api("admin/behaviour", { admin: true }).then(function (j) {
-      var tot = j.visitors.reduce(function (a, d) { a.v += d.visitors; a.n += d.new; a.r += d.returning; a.p += d.views; return a; }, { v: 0, n: 0, r: 0, p: 0 });
+      var tot = j.visitors.reduce(function (a, d) { a.v += d.visitors; a.n += d.new; a.r += d.back; a.p += d.views; return a; }, { v: 0, n: 0, r: 0, p: 0 });
       document.getElementById("behaviour").innerHTML =
         "<h2>用户行为（近 " + j.days + " 天）</h2>" +
         '<p class="hint">统计从上线这个功能起才有数据。访客按浏览器区分（不用 Cookie）；同一人换浏览器或清缓存会算成新访客。' +
         "合计：访客·天 " + tot.v + "，其中回访 " + tot.r + "（" + pct(tot.r, tot.v) + "），人均浏览 " + (tot.v ? (tot.p / tot.v).toFixed(1) : "—") + " 页。</p>" +
         "<h3>每日访客</h3>" + table(j.visitors, [["日期", function (d) { return d.day; }], ["访客", function (d) { return d.visitors; }],
-          ["新访客", function (d) { return d.new; }], ["回访", function (d) { return d.returning; }], ["浏览", function (d) { return d.views; }],
+          ["新访客", function (d) { return d.new; }], ["回访", function (d) { return d.back; }], ["浏览", function (d) { return d.views; }],
           ["人均浏览", function (d) { return d.visitors ? (d.views / d.visitors).toFixed(1) : "—"; }]]) +
         "<h3>页面停留和滚动</h3>" + table(j.engage, [["页面", function (e) { return esc(e.path); }], ["次数", function (e) { return e.n; }],
           ["平均停留", function (e) { return secs(e.avg_ms); }],

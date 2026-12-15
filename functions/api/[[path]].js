@@ -137,7 +137,7 @@ const routes = {
     const since = new Date(Date.now() + 8 * 3600e3 - (days - 1) * 86400e3).toISOString().slice(0, 10);
     return json({
       days,
-      visitors: await q(`SELECT v.day, COUNT(*) AS visitors, SUM(f.first_day = v.day) AS new, SUM(f.first_day < v.day) AS returning,
+      visitors: await q(`SELECT v.day, COUNT(*) AS visitors, SUM(f.first_day = v.day) AS new, SUM(f.first_day < v.day) AS back,
           SUM(v.views) AS views FROM visits v JOIN visitors f ON f.vid = v.vid WHERE v.day >= ? GROUP BY v.day ORDER BY v.day`, since),
       engage: await q(`SELECT path, SUM(n) AS n, SUM(ms) / MAX(SUM(n), 1) AS avg_ms, SUM(t10) AS t10, SUM(t30) AS t30, SUM(t120) AS t120,
           SUM(tmore) AS tmore, SUM(s25) AS s25, SUM(s50) AS s50, SUM(s75) AS s75, SUM(s100) AS s100
