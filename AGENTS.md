@@ -6,7 +6,7 @@
 - 有改进建议，写进 **docs/SEO-NOTES.md**（追加到最上面，写日期、建议、依据的数据），提交这一个文件即可。云端任务每周一会读，决定做不做，并在周报里说明。
 
 ## 想看最新情况
-- data/seo/latest.json：每天 08:13（北京时间）更新。含 Google Search Console（7/28 天点击、曝光、排名、搜索词、页面、每个网址的收录状态）、必应、Cloudflare（流量、真实访客错误、爬虫）、站内没搜到的词。Google 数据本身晚两天。
+- data/seo/latest.json：每天 08:13（北京时间）更新。含站内真人访客（visitors：每天访客、新老访客、页面停留、点击板块、来源）、Google Search Console（7/28 天点击、曝光、排名、搜索词、页面、每个网址的收录状态）、必应、Cloudflare（流量、真实访客错误、爬虫）、站内没搜到的词。Google 数据本身晚两天。
 - data/seo/<日期>.json：每周一的快照，用来做周对比。
 - data/keywords/latest.json：每周一更新的 Google / 百度联想词。
 - docs/SEO-LOG.md：网站已经做过的 SEO 改动。

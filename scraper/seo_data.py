@@ -165,6 +165,26 @@ def _s():
     return json.load(urllib.request.urlopen(req, timeout=30))
 
 
+@section("visitors")
+def _v():
+    """Real visitors from the site's own counter (/api/ev → D1), aggregates only: the repo is public."""
+    tok = os.environ.get("ADMIN_TOKEN")
+    if not tok:
+        return {"skipped": "no ADMIN_TOKEN secret"}
+    req = urllib.request.Request(SITE + "api/admin/behaviour?days=28", headers={
+        "Authorization": "Bearer " + tok, "User-Agent": "Mozilla/5.0 (compatible; bbwith-seo-bot/1.0)"})
+    b = json.load(urllib.request.urlopen(req, timeout=30))
+    days = b.get("visitors") or []
+    last7 = days[-7:]
+    return {
+        "daily": days,  # day, visitors, new, returning, views
+        "last7": {k: sum(d.get(k) or 0 for d in last7) for k in ("visitors", "new", "returning", "views")},
+        "pages": [{k: r.get(k) for k in ("path", "n", "avg_ms", "t10", "t30", "t120", "tmore", "s50", "s100")} for r in (b.get("engage") or [])[:30]],
+        "sections": (b.get("sections") or [])[:25],
+        "referrers": (b.get("refs") or [])[:25],
+    }
+
+
 os.makedirs(OUT, exist_ok=True)
 # latest.json every day (read it any time for a status report); a dated snapshot on Mondays for week-over-week comparison
 for name in ([f"{TODAY.isoformat()}.json"] if TODAY.weekday() == 0 or "--snapshot" in __import__("sys").argv else []) + ["latest.json"]:
