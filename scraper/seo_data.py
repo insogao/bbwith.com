@@ -14,6 +14,7 @@ import os
 import re
 import urllib.parse
 import urllib.request
+import urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "seo")
@@ -173,7 +174,10 @@ def _v():
         return {"skipped": "no ADMIN_TOKEN secret"}
     req = urllib.request.Request(SITE + "api/admin/behaviour?days=28", headers={
         "Authorization": "Bearer " + tok, "User-Agent": "Mozilla/5.0 (compatible; bbwith-seo-bot/1.0)"})
-    b = json.load(urllib.request.urlopen(req, timeout=30))
+    try:
+        b = json.load(urllib.request.urlopen(req, timeout=30))
+    except urllib.error.HTTPError as ex:
+        raise RuntimeError(f"HTTP {ex.code}: {ex.read()[:300].decode('utf-8', 'replace')}")
     days = b.get("visitors") or []
     last7 = days[-7:]
     return {

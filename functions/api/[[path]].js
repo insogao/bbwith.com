@@ -289,6 +289,8 @@ export async function onRequest(ctx) {
   } catch (e) {
     if (e instanceof HttpError) return json({ error: e.message }, e.status);
     console.error(e);
+    // admin callers are already authenticated: give them the real error so failures can be diagnosed
+    if (path.startsWith("admin/")) return json({ error: String((e && e.message) || e).slice(0, 500) }, 500);
     return json({ error: "服务器出错了，请稍后再试" }, 500);
   }
 }
