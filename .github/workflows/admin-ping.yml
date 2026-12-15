@@ -1,0 +1,15 @@
+name: Admin API check
+on: workflow_dispatch
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call /api/admin/behaviour (prints status and the error, or just the section sizes)
+        env:
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
+        run: |
+          code=$(curl -s -o r.json -w '%{http_code}' -H "Authorization: Bearer $ADMIN_TOKEN" -A "bbwith-seo-bot/1.0" "https://bbwith.com/api/admin/behaviour?days=28")
+          echo "HTTP $code"
+          python3 -c "
+          import json; d=json.load(open('r.json'))
+          print(d.get('error') or {k: len(v) if isinstance(v, list) else v for k, v in d.items()})"
