@@ -1,86 +1,5 @@
 [
  {
-  "t": "2026-11-26 06:42",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Platinum",
-  "period": "year",
-  "from": "840 USD",
-  "to": "1200 USD"
- },
- {
-  "t": "2026-11-26 06:42",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Black Friday 最高 55% off",
-  "detail": "Creator 年付首年 $99（之后 $220/年）；Pro 年付首年 $445.50（之后 $990/年）"
- },
- {
-  "t": "2026-11-26 06:42",
-  "id": "lovart",
-  "kind": "promo",
-  "title": "Black Friday Early Access",
-  "detail": "会员方案最高 61% 折扣（页面倒计时 04:01:14:35）"
- },
- {
-  "t": "2026-11-26 06:42",
-  "id": "kling",
-  "kind": "promo",
-  "title": "Monthly 限时 35% Off",
-  "detail": "首3个月35% Off：Standard $6.5/月、Pro $24/月、Premier $135/月、Ultra+ $402/月；之后按续费价。"
- },
- {
-  "t": "2026-11-26 06:42",
-  "id": "kling",
-  "kind": "promo",
-  "title": "Yearly 限时 50% Off",
-  "detail": "Yearly 方案限时 50% Off（页面未列具体年付价格）。"
- },
- {
-  "t": "2026-11-26 06:42",
-  "id": "kling",
-  "kind": "promo",
-  "title": "限时免费 Credits",
-  "detail": "Claim limited-time free credits；需登录领取，含订阅者专属权益。"
- },
- {
-  "t": "2026-11-26 06:42",
-  "id": "manus",
-  "kind": "promo",
-  "title": "黑五最高 33% 折扣",
-  "detail": "Pro 25% OFF，首年$900；Max 33% OFF，首年$1,600；续费$1,000/年、$2,000/年"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "gemini",
-  "kind": "promo",
-  "title": "大学生免费 Pro 一年",
-  "detail": "College students get a free Pro plan for one year."
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "grok",
-  "kind": "promo",
-  "title": "Black Friday: Pay for 1 month, get 1 free",
-  "detail": "首 2 个月共 $30，之后 $30/月"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "copilot",
-  "kind": "promo",
-  "title": "Copilot Fusion 使用费 7 折",
-  "detail": "Copilot Fusion usage 30% off，截止 Dec 31"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Pro",
-  "period": "year",
-  "from": "96 USD",
-  "to": "67.2 USD"
- },
- {
   "t": "2026-11-26 14:18",
   "id": "suno",
   "kind": "price",
@@ -2192,5 +2111,82 @@
   "kind": "promo",
   "title": "限时免费点数",
   "detail": "登录可领取，另有订阅者专属权益"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro 限时加赠额度",
+  "detail": "赠送 $40 Computer credits"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max 限时加赠额度",
+  "detail": "赠送 $350 Computer credits"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion限时优惠",
+  "detail": "用量费用减 30%，截至 2026-12-31。"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter首月特价",
+  "detail": "首月仅$1，之后按$6/月续费"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator首月5折",
+  "detail": "首月$11，之后$22/月"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "会员升级限时优惠",
+  "detail": "符合条件享5折，并最多赠100张NB3 8K图片和20条Seedance视频。"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "高阶方案限时赠生成",
+  "detail": "Pro和Ultimate方案免费赠送Seedance 2.5 Flash生成次数。"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月7折限时优惠",
+  "detail": "Standard $6.99 起，Pro $25.99，Premier $144.99，Ultra+ $432.99；仅首次购买可用一次"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级+10%",
+  "detail": "输入推荐码可升级 +10%"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "模型生成最高减67%",
+  "detail": "Kling 4.5 Preview 最高减 50%，Kling Image 4.0 最高减 67%"
+ },
+ {
+  "t": "2026-12-17 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "杜比视界减62%",
+  "detail": "Premier 和 Ultra+ 提前使用并享 62% 折扣"
  }
 ]
