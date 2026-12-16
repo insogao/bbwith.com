@@ -1387,5 +1387,24 @@
    }
   ],
   "dropped": []
+ },
+ {
+  "date": "2026-12-16",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-16",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [],
+  "dropped": [
+   {
+    "goods_no": "G63766096",
+    "reason": "同为Super 15x月卡但价格更高且标注“掉订阅不负责”，有同价、条款更清楚的G47687155可替代。"
+   }
+  ]
  }
 ]

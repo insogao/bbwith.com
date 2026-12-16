@@ -256,15 +256,6 @@
    "reason": "Claude Pro 月付官方直充，实付174.76低于现有似梦同档190.18，支持自助免密充值且可开票，限制条件与不可退款情形写得较清楚。"
   },
   {
-   "goods_no": "G63766096",
-   "plan": "grok/supergrok",
-   "type": "topup",
-   "added": "2026-12-16",
-   "by": "ai",
-   "lead": "16688",
-   "reason": "明确为 Super 15x 月卡代充，质保订阅30天、店铺保证金高，价格比最低价高约13.6%仍在15%内。"
-  },
-  {
    "goods_no": "G12416427",
    "plan": "claude/max-5x",
    "type": "topup",
