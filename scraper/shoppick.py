@@ -1,7 +1,8 @@
 """Keep data/merchants/watch.json filled with good public shop products, chosen by the site's own LLM.
 
 The scaffold does the fetching and the hard rules; the model only chooses among checked candidates.
-  1. candidates: data/channels/candidates.json (cheapest 代充 listings per plan from the 4-hourly 16688 crawl,
+  1. candidates: PriceAI's public feed (Top 5 offers per product, 16688 product numbers only; see priceai_leads.py),
+     then data/channels/candidates.json (cheapest 代充 listings per plan from the 4-hourly 16688 crawl,
      titles that disclaim delivery or after-sales already removed)
   2. each candidate is read from 16688's public product page API (same calls as scraper/shopwatch.py):
      real price with fee, stock, shop age, deposit, buyers, and the fine print in the description
@@ -90,6 +91,15 @@ def detail(goods_no, plan):
 def main():
     force = "--force" in sys.argv
     cand = json.load(open(os.path.join(ROOT, "data", "channels", "candidates.json"))).get("plans", {})
+    try:  # fresh leads from PriceAI's public feed go first; the (possibly stale) 16688 crawl list follows
+        import priceai_leads
+        fresh = priceai_leads.leads()
+        print("priceai leads:", {k: len(v) for k, v in fresh.items()})
+        for plan, rows in fresh.items():
+            cand[plan] = rows + [r for r in cand.get(plan, []) if goods_no_of(r) not in {x["goods_no"] for x in rows}]
+    except Exception as ex:
+        print("priceai leads unavailable:", repr(ex)[:120])
+    lead_of = {goods_no_of(r): r.get("lead", "16688") for rows in cand.values() for r in rows}
     wp = os.path.join(DIR, "watch.json")
     watch = json.load(open(wp))
     shops = {r["goods_no"]: r for r in json.load(open(os.path.join(DIR, "shops.json"))).get("items", [])} \
@@ -157,7 +167,7 @@ def main():
             c = ok_ids.get(g)
             if room <= 0 or not c or c.get("shop_no") in seen_shops:
                 continue
-            watch["items"].append({"goods_no": g, "plan": plan, "type": "topup", "added": today.isoformat(), "by": "ai",
+            watch["items"].append({"goods_no": g, "plan": plan, "type": "topup", "added": today.isoformat(), "by": "ai", "lead": lead_of.get(g, "16688"),
                                    "reason": (p.get("reason") or "")[:80]})
             seen_shops.add(c.get("shop_no"))
             entry["picked"].append({"goods_no": g, "shop": c["shop"], "total": c["total"], "reason": (p.get("reason") or "")[:80]})
