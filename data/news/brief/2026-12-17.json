@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-17",
+ "time": "2026-12-17 07:58",
+ "headline": "DeepSeek Flash编码胜Sonnet5.5",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: DeepSeek新模型编码评测胜Sonnet5.5 (来源未提到 Requesty，删去该基准出处。)",
+  "fix: Gemini智能体在四国免费开放 (来源未说明它能提前多步规划、替用户执行任务，删去该描述。)",
+  "fix: ChatGPT可代你发邮件，Plus、Pro和Business可用 (来源仅列 Plus、Pro、Business 三档，标题不泛称 Plus 及以上。)"
+ ],
+ "items": [
+  {
+   "title": "DeepSeek新模型编码评测胜Sonnet5.5",
+   "summary": "据编码基准，DeepSeek 新 Flash 模型超过 Sonnet 5.5 和 GPT-6 Astra；BB Arena 测试中，DeepSeek V4.1 Flash-1214 在 100 个黑盒 Web/API 环境里解决 37 个，排在 Amazon Ergo 1.0 和 Claude Opus 5 之前，每次解决成本 1.08 美元。WSJ 报道称，这次升级同时用英伟达和华为芯片训练。对用户来说，这是编程和安全测试场景里值得关注的新选择，但第三方榜单仍需更多实测交叉验证。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "82 条评论",
+     "url": "https://news.ycombinator.com/item?id=50922254"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "DeepSeek V4.1 Flash leads the BB Arena cyber benchmark",
+     "url": "https://news.sulat.com/2026/12/16/deepseek-bb-arena/"
+    },
+    {
+     "name": "Google News",
+     "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Claude 发布 Opus 5.5，主力模型更新",
+   "summary": "据 Mashable 报道，Anthropic 推出 Claude Opus 5.5，报道关注其基准测试、定价和安全性。对 Claude 用户来说，这是高端主力模型的一次版本更新，实际能力提升和价格变化值得结合后续评测判断。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Anthropic launches Claude Opus 5.5: Benchmarks, pricing, safety - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR3kyT0JlSC1QNUhOT0RtQ0VZVzFRSF9IZVE1TlhmY3RMU012NENzcm9IVXdXM0NQMmZRVVRxV0d4QmgyUHBCWXRsQ1J3OGhCZ1JPUGhJOG1ZYTdXcTBLVG5PQ1NHUzB6WEVlZFl6U2tDcUdqVkYzSndmOGxlREwtd05Fb1VIUnZpT2d3bDhKWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Google发布Gemini 4 Argon新模型",
+   "summary": "据 Mashable 报道，Google 发布新一代前沿模型 Gemini 4 Argon，报道介绍了它的基准测试、试用方式和定价。对普通用户来说，这是又一款可以关注和尝试的 Gemini 新模型。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Google releases Gemini 4 Argon, its new frontier model: Benchmarks, how to try it, and pricing - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02ZGlQM0xOMUw2NkM5ZVBUb0UzeXVFZV9BcEp4cGY4RzdyVjNDRXVPM3pQdUp2UnladkZmeDRYZGVsdDF1VG9qekhNaU5xeXVYVkRQSjVZdnhvTjZmWUtYVi1tUzhwZTQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Gemini Titanium发布，专攻网络安全",
+   "summary": "Google DeepMind 发布 Gemini Titanium，定位前沿网络安全模型，可发现软件漏洞、验证是否可利用并生成补丁。据 VentureBeat 报道，它在 48 小时内找到 100 多个关键漏洞；该模型目前只面向获批合作伙伴，且成绩来自谷歌自家测试。普通用户暂时用不上，外部验证也还不足。",
+   "take": "HN 讨论对发现漏洞的能力有兴趣，但普遍质疑仅限受邀伙伴、普通用户拿不到，也有人希望有可本地部署的版本和更透明的测试数据。",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "295 条评论",
+     "url": "https://news.ycombinator.com/item?id=50921547"
+    },
+    {
+     "name": "Google News",
+     "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSGFKV0ZYTFFrbzFjWHFHSEExbTRncVpQaHFpTU53d2pwQ0ZYRlpoczE5X3k3Z0hldV9hOVgwd3JnSXkzU3g5MXNZYUVzTVBHVUxieVRRb1FxMTlvTl9femNIUkd6VUtJRElBOXByRlVONTVJdmRIb1doaGlBSW1aNFNfQjdkMlQzdHFEYnhMY0pNaXJMNVUwOW81M0pPUmNzVVVjWTRDUGN1Xzdqbm9DM1dwdGhDZnNiRE5leWpIRXJxN0M5YUZ2b1dNbU0yX0JjbE9EUlc5VHljUnF2c25mcFJtXzI?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google launches Gemini Titanium, a cyber model for vetted partners only",
+     "url": "https://news.sulat.com/2026/12/17/gemini-titanium/"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
+     "url": "https://9to5google.com/2026/12/16/gemini-titanium/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini语音模型升级，能边听边说边看",
+   "summary": "Google 发布 Gemini Live 1 和 Gemini Live Duplex 1，后者被描述为首个能同时看、听、说的全双工模型；Gemini Live 1 已正式可用，距离上一代音频模型发布仅 14 天。对用户来说，Gemini 的实时语音和视频对话会更自然，能边听边说边理解画面。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "81 条评论",
+     "url": "https://news.ycombinator.com/item?id=50925298"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+     "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
+    },
+    {
+     "name": "blog.google",
+     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google’s Gemini Live Duplex 1 listens while it talks",
+     "url": "https://news.sulat.com/2026/12/17/gemini-live-duplex-1/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini Decision 2一次查百份PDF",
+   "summary": "Google 发布 Gemini Decision 2，它输出概率而不是一段文字，并可在一次调用中检查 100 份 PDF。报道用 100 份合同、240 段视频和 88 条文本案例做了测试；这类模型更适合批量分类、审核等需要置信度的任务，普通聊天用户感知不强。",
+   "take": "HN 评论多认为决策模型方向有用，可能提升可靠性和降低成本；也有人质疑第一代还在测试就发第二代，而且概率结果还要另配代理来解释。",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Gemini Decision 2",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "179 条评论",
+     "url": "https://news.ycombinator.com/item?id=50911482"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Gemini Decision 2 checks 100 PDFs in one call",
+     "url": "https://news.sulat.com/2026/12/16/gemini-decision-2/"
+    }
+   ]
+  },
+  {
+   "title": "Gemini智能体在四国免费开放",
+   "summary": "Google 的新 Gemini 智能体在澳大利亚、加拿大、韩国和美国向所有用户免费开放，此前已在周一公布。对这四个国家的普通用户来说，不需要付费会员即可使用。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Gemini agent is widely rolling out in 4 countries for free",
+     "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/"
+    },
+    {
+     "name": "Google News",
+     "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT可代你发邮件，Plus、Pro和Business可用",
+   "summary": "OpenAI 将 Dotmail 开放给 Plus 用户，Plus、Pro 和 Business 档的 dots 现在可以代你给其他人发邮件，并读取对方的回复。对付费用户来说，ChatGPT 可以承担一部分对外邮件沟通和回复跟进。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "ChatGPT dots can now email other people for you",
+     "url": "https://news.sulat.com/2026/12/17/openai-dotmail-email-others/"
+    }
+   ]
+  }
+ ]
+}
