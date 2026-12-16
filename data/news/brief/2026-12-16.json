@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-16",
+ "time": "2026-12-16 08:00",
+ "headline": "GPT-6.3 Astra 建模口碑强，ChatGPT 可用语音操控 Mac",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: GPT-6.3 Astra 视频和建模口碑强，成本约 Claude 四分之一 (删去来源未支持的“已取代 Claude 成为 3D 设计首选”和对用户吸引力的推断。)",
+  "fix: ChatGPT 把聊天、工作与 Codex 的用量合并计算 (删去来源未载的“OpenAI 更新说明称”和“需要留意分配”。)",
+  "fix: 谷歌发布 Gemini Decision 2，决策 API 更快 (删去来源未提及的“主要面向调用 API 的开发者”。)"
+ ],
+ "items": [
+  {
+   "title": "GPT-6.3 Astra 视频和建模口碑强，成本约 Claude 四分之一",
+   "summary": "OpenAI 的 GPT-6.3 Astra 在视频创作和 3D 建模上获得较多好评。Hacker News 讨论提到，它的任务评分仅比 Claude Fable 5.2 低 1 分，单任务成本约为后者的四分之一。也有人认为它的表现依赖外部评审流程，实际 3D 打印用途并不理想。",
+   "take": "社区整体认可它在建模和写代码上的能力，尤其是愿意用 C++ 实现动画；质疑主要集中在结果依赖外部评审、缺少评审时不够主动，以及实际 3D 打印效果一般。",
+   "kind": "model",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "423 条评论",
+     "url": "https://news.ycombinator.com/item?id=50899404"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 的 Skydive 可用语音操控 Mac",
+   "summary": "OpenAI 在 ChatGPT for Mac 中推出 Skydive，用户可以通过语音让 ChatGPT 操作电脑。有媒体实测用它不碰键盘完成 Photoshop 操作，也有评测认为它速度快但容易过度执行、花费不低；另有变通办法可让它间接控制 iPhone。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+     "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+    },
+    {
+     "name": "Google News",
+     "title": "I tried OpenAI’s stunning Skydive agent – it’s fast, dangerously eager, and expensive - ZDNET",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLUNkeUFpRmtzSUFyblppZVNCSWdIOHVLS3dZSHNjbWViam4zZEZCTEtiRV9Yb2VBRUU0UndQRWtaWEg3SVp0XzcyUnV6ZGFZcDJteUJUNUlGaC1ac0hrSl9ZZkdONUkzdV9HOUh3eHhLQ294aHZhd05scUZNaG5TSzF3?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "I gave ChatGPT Skydive control of my Mac and used Photoshop without touching my keyboard — it was as wild as it sounds - TechRadar",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxORzhMV2VJNW56SnYxT1V4TjQ1dzZNUHhuVFd0czd1WFQwVlFGdkIwOVBhRFlhUTBSMnFWejB3aFVGR24teHBvWGFFdWZkM1k1NnUwQ1lkeThkc0k3dmh2Tnd4ckNmSGtRUUxiOHVfbWpUVGVLUnF4Qzd0c1ZpRWZodzR0dGQ0ajY1b3VveF83ME5zeDMyYkNQWGRrUTlETWNfaFlQeFotdG5mNENhQ1BQUVJQNmJKMVdZWk0wUlNlTG1NbjE2dTUwVWEzSVMwWHdZOVBtR3VVODFKQUwyOVk4NFRIRVdEeG41dUtTaE1hVDdheTZaTHF3TVRUR3V6MW9tTTZrVA?oc=5"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
+     "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 把聊天、工作与 Codex 的用量合并计算",
+   "summary": "ChatGPT 里的 Chat、Work 和 Codex 现在共享同一份额度。用户在其中一个功能中消耗的用量，会影响另外两个功能的可用额度。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "92 条评论",
+     "url": "https://news.ycombinator.com/item?id=50906936"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 电脑操作功能免费，Mac 版接入邮件和信息",
+   "summary": "谷歌在 Gemini agent 发布后更新 Mac 和 Windows 版 Gemini，Mac 版加入 Messages、Mail 等苹果应用集成。据报道，Gemini 的电脑操作功能已经免费开放，用户可以更直接地让 Gemini 代操作桌面应用。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
+     "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
+    }
+   ]
+  },
+  {
+   "title": "阿里 Qwen3.8 Flash Next 上架，多模态价格低",
+   "summary": "阿里 Qwen 团队的开源权重多模态推理模型 Qwen3.8 Flash Next 已上架 OpenRouter，支持文本、图像和视频输入。定价为每百万 token 输入 0.15 美元、输出 0.50 美元，上下文 262,144 token，适合需要低成本多模态能力的开发者。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Qwen: Qwen3.8 Flash Next",
+     "url": "https://openrouter.ai/qwen/qwen3.8-flash-next"
+    }
+   ]
+  },
+  {
+   "title": "谷歌 Lyria 4 可改写歌曲片段，支持哼唱起稿",
+   "summary": "Google DeepMind 发布 Lyria 4，称它会先规划整首歌再生成，并能只改一个段落、一种乐器或整体曲风。新模型支持用哼唱旋律或人声样本起稿，Flow Music 同步改版，开发者可通过 Gemini API 调用。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "blog.google",
+     "title": "Lyria 4: Evolving music generation into co-production",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Lyria 4 lets you start songs with hummed melody, vocal sample as Google Flow Music gets redesign",
+     "url": "https://9to5google.com/2026/12/15/lyria-4-music/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google’s Lyria 4 can rewrite one part of a song",
+     "url": "https://news.sulat.com/2026/12/16/lyria-4/"
+    }
+   ]
+  },
+  {
+   "title": "谷歌发布 Gemini Decision 2，决策 API 更快",
+   "summary": "谷歌发布 Gemini Decision 2，称其为前沿决策模型，也是 Decisions API 的更快升级版。官方表示它在长上下文、多模态和路由任务上提升明显。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "blog.google",
+     "title": "Gemini Decision 2: A frontier decision model",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Gemini Decision 2",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "34 条评论",
+     "url": "https://news.ycombinator.com/item?id=50911482"
+    }
+   ]
+  },
+  {
+   "title": "Claude 手机端可描述需求生成桌面小组件",
+   "summary": "Anthropic 在 Claude 的 iOS 和 Android 应用中提供小组件创建功能，用户描述想要的内容后，Claude 就能生成对应的小组件。iPhone 和 iPad 用户可以用它自定义主屏幕。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Claude now lets you create widgets on iOS and Android - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMzRxaTJ0UW03SnIza0V3VGtVOFhNdWNOa2FmUmdtY1Q2R01nTHBpYzVaUm9GZ0dvbEsyRG5rcm1kQ2RwUEpEVDRPT0x5Ykc3NDZnNGM3OXloRWFsd19QbHFyMFM4X3ZvREpvOW9nNGdwUEVLbnJkUTlVeTVNTFdQSVpfdVhiWFBMaHNZMm5ZNWVnQQ?oc=5"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "Claude has a clever new trick for your iPhone Home Screen",
+     "url": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/"
+    }
+   ]
+  }
+ ]
+}
