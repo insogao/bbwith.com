@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "time": "2026-12-18T00:37+08:00",
+ "time": "2026-12-18T04:33+08:00",
  "source": "16688",
  "currency": "CNY",
  "usd_cny": 6.711881,
@@ -74,10 +74,10 @@
   },
   "claude/max-5x": {
    "account-short": {
-    "count": 7,
+    "count": 6,
     "min": 1200.0,
     "p25": 1250.0,
-    "median": 1400.0,
+    "median": 1390.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -245,7 +245,7 @@
     "no_guarantee": 0
    },
    "account-long": {
-    "count": 12,
+    "count": 13,
     "min": 50.0,
     "p25": 69.0,
     "median": 75.0,
@@ -338,15 +338,6 @@
     "trimmed": 1,
     "no_guarantee": 0
    },
-   "account-short": {
-    "count": 6,
-    "min": 240.0,
-    "p25": 245.0,
-    "median": 312.0,
-    "sales": 0,
-    "trimmed": 0,
-    "no_guarantee": 3
-   },
    "topup": {
     "count": 7,
     "min": 139.85,
@@ -373,6 +364,15 @@
      }
     },
     "no_guarantee": 9
+   },
+   "account-short": {
+    "count": 5,
+    "min": 240.0,
+    "p25": 285.0,
+    "median": 339.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 3
    },
    "account-long": {
     "count": 1,
@@ -523,10 +523,10 @@
     "no_guarantee": 0
    },
    "promo": {
-    "count": 3,
+    "count": 4,
     "min": 970.0,
-    "p25": 970.0,
-    "median": 980.0,
+    "p25": 980.0,
+    "median": 985.0,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -572,18 +572,18 @@
     "no_guarantee": 0
    },
    "topup": {
-    "count": 16,
+    "count": 17,
     "min": 600.0,
-    "p25": 630.0,
-    "median": 642.5,
+    "p25": 629.0,
+    "median": 640.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "other": {
-      "count": 4,
+      "count": 5,
       "min": 600.0,
       "p25": 610.0,
-      "median": 644.5,
+      "median": 629.0,
       "sales": 0,
       "trimmed": 0
      },
@@ -671,8 +671,8 @@
    },
    "account-short": {
     "count": 3,
-    "min": 40.0,
-    "p25": 40.0,
+    "min": 38.0,
+    "p25": 38.0,
     "median": 55.0,
     "sales": 0,
     "trimmed": 0,
@@ -690,18 +690,18 @@
   },
   "google-ai/ultra": {
    "topup": {
-    "count": 4,
+    "count": 3,
     "min": 649.0,
-    "p25": 700.0,
-    "median": 710.0,
+    "p25": 649.0,
+    "median": 700.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "us-ios": {
-      "count": 4,
+      "count": 3,
       "min": 649.0,
-      "p25": 700.0,
-      "median": 710.0,
+      "p25": 649.0,
+      "median": 700.0,
       "sales": 0,
       "trimmed": 0
      }
