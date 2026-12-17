@@ -1,109 +1,6 @@
 [
  {
   "t": "2026-11-26 14:18",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Premier",
-  "period": "year",
-  "from": "288 USD",
-  "to": "201.6 USD"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Platinum",
-  "period": "year",
-  "from": "1200 USD",
-  "to": "840 USD"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "suno",
-  "kind": "promo",
-  "title": "Black Friday Sale",
-  "detail": "年付额外30% off；Pro首年$67.20、Premier首年$201.60、Platinum首年$840，之后分别$96/$288/$1,200每年"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Creator 黑五首年价",
-  "detail": "年付首年 $99，之后 $220/年；首年折合 $8.25/月"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Pro 黑五首年价",
-  "detail": "年付首年 $445.50，之后 $990/年；首年折合 $37.13/月"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Standard",
-  "period": "month",
-  "from": "8.8 USD",
-  "to": "6.5 USD"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Pro",
-  "period": "month",
-  "from": "32.56 USD",
-  "to": "24 USD"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Premier",
-  "period": "month",
-  "from": "181.99 USD",
-  "to": "135 USD"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Ultra+",
-  "period": "month",
-  "from": "544.99 USD",
-  "to": "402 USD"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "promo",
-  "title": "Yearly Limited-Time 50% Off",
-  "detail": "Yearly plan limited-time 50% Off"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "promo",
-  "title": "Monthly Limited-Time 35% Off",
-  "detail": "35% Off the First 3 Months; one-time offer; Standard $6.5/mo then $8.8/mo; Pro $24 then $32.56; Premier $135 then $181.99; Ultra+ $402 then $544.99"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "promo",
-  "title": "Kling Image 4.0 - 8K 40% Off",
-  "detail": "Kling Image 4.0 - 8K 40% Off"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "kling",
-  "kind": "promo",
-  "title": "Claim limited-time free credits",
-  "detail": "Claim limited-time free credits; Bonus Inspiration Credits are available on Kling AI platforms only"
- },
- {
-  "t": "2026-11-26 14:18",
   "id": "manus",
   "kind": "price",
   "plan": "Max",
@@ -2188,5 +2085,96 @@
   "kind": "promo",
   "title": "杜比视界减62%",
   "detail": "Premier 和 Ultra+ 提前使用并享 62% 折扣"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion 用量 7 折",
+  "detail": "Copilot Fusion 使用量享 30% 折扣"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月特价",
+  "detail": "首月 $1，之后 $6/月"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月 5 折",
+  "detail": "首月 $11，之后 $22/月"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创企业免费 12 个月",
+  "detail": "含 3300 万字符，可用于构建、上线和测试"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "会员升级限时礼",
+  "detail": "符合条件的升级享5折，另赠最多100张NB3 8K图片和20个Seedance视频。"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "Pro/Ultimate限时福利",
+  "detail": "免费赠送Seedance 2.5 Flash生成次数。"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月7折",
+  "detail": "首次购买 Standard、Pro、Premier、Ultra+ 可享首月价 $6.99、$25.99、$144.99、$432.99，每方案仅一次"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码优惠",
+  "detail": "升级时输入推荐码可享 +10% 加成"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "4.5预览最高5折",
+  "detail": "Kling 4.5 Preview 订阅用户可享模型积分折扣，最高减 50%"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0最高减67%",
+  "detail": "Kling Image 4.0 订阅用户可享模型积分折扣，最高减 67%"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "杜比视界提前体验减62%",
+  "detail": "Dolby Vision 向 Premier 与 Ultra+ 订阅用户开放提前体验，并享 62% 折扣"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费积分",
+  "detail": "登录个人工作区可领取，并享订阅者专属权益；灵感积分仅限 Kling AI 平台"
+ },
+ {
+  "t": "2026-12-18 06:42",
+  "id": "manus",
+  "kind": "promo",
+  "title": "限时免费视频通行证",
+  "detail": "每消费20美元得1张，含1小时MAGI-2视频生成；Pro和Max方案另赠"
  }
 ]
