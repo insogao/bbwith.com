@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-19",
+ "time": "2026-12-19 07:59",
+ "headline": "Gemini Helium 更省，ChatGPT 语音边看边聊",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: 谷歌发布更省 Gemini Helium，面向高频任务 (删除点评中无来源的社区命名吐槽和产品线定位讨论；其余有依据。)",
+  "fix: Claude 能生成手机桌面小组件，Pro、Max、Ultra 测试 (标题把测试范围写成仅 Pro 档，来源为 Pro、Max 和 Ultra 测试。)"
+ ],
+ "items": [
+  {
+   "title": "谷歌发布更省 Gemini Helium，面向高频任务",
+   "summary": "谷歌发布 Gemini Helium，接替上线仅一个月的 Gemini Hydrogen，定位高频任务、并行子代理和日常复杂任务。OpenRouter 显示其标准价为每百万 token 输入 1.50 美元、输出 7.50 美元，批处理价格减半，上下文为 100 万 token。",
+   "take": "社区主要吐槽模型命名越来越难记，很多人希望恢复数字编号；也有人追问它在 Gemini 产品线里到底属于小杯还是大杯。",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Gemini Helium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "466 条评论",
+     "url": "https://news.ycombinator.com/item?id=50953587"
+    },
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Google: Gemini Helium",
+     "url": "https://openrouter.ai/google/gemini-helium"
+    },
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Google: Gemini Helium (batch)",
+     "url": "https://openrouter.ai/google/gemini-helium:batch"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+     "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 语音能边聊边看摄像头和屏幕",
+   "summary": "OpenAI 发布 GPT-Live-1.2，把实时视频接入 ChatGPT 语音和 API；它能在听你说话和回答的同时持续看摄像头或屏幕，不需要反复提示。iPhone 版 ChatGPT Voice 也补上了实时视频和屏幕共享。",
+   "take": "社区对连续观看并主动汇报变化的能力评价积极，认为这才是普通人期待的虚拟助手；也有人觉得宣传视频观感一般，并遇到视频加载问题。",
+   "kind": "model",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "163 条评论",
+     "url": "https://news.ycombinator.com/item?id=50953208"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI’s GPT-Live-1.2 adds live video to ChatGPT voice",
+     "url": "https://news.sulat.com/2026/12/19/gpt-live-video/"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+     "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+    },
+    {
+     "name": "openai.com",
+     "title": "Introducing GPT-Live-1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+   ]
+  },
+  {
+   "title": "Mistral 发布两款开放权重模型，小模型可单卡跑",
+   "summary": "Mistral 发布 Mistral 5 Nano 和 Flash 两款开放权重模型，TechCrunch 称它们以性能和效率对标中国开源模型。Nano 据讨论为 95B 总参数、7B 激活，并有 100 万上下文的说法；有开发者展示在单张 RTX 3090 上达到 107.9 token/秒。",
+   "take": "发布初期社区抱怨只有下载链接、缺少公开跑分，命名也被吐槽又跟风叫 Flash；随后有人称跑分不错，并期待小模型在消费级硬件上的表现。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Mistral 5 Nano and Flash",
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "388 条评论",
+     "url": "https://news.ycombinator.com/item?id=50940325"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+     "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "65 条评论",
+     "url": "https://news.ycombinator.com/item?id=50956530"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 能生成手机桌面小组件，Pro、Max、Ultra 测试",
+   "summary": "据 Sulat 报道，Claude 应用现在可以根据一句描述生成 iPhone、iPad 和安卓的桌面小组件，每个组件可连接一个应用。功能处于测试阶段，面向 Pro、Max 和 Ultra 订阅用户。付费用户可以用自然语言定制桌面入口，不必写代码。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Claude can now build Home Screen widgets for your phone",
+     "url": "https://news.sulat.com/2026/12/19/claude-widgets/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 能在 Mac 上听写，免费用户也能用",
+   "summary": "Anthropic 宣布 Claude 可以在几乎任何 Mac 应用里做听写，免费套餐也能用。iPhone 版 Claude 还新增面对面实时翻译。对 Mac 用户来说，听写不再局限于 Claude 窗口。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Claude can now clean up your dictation in almost any Mac app",
+     "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/"
+    }
+   ]
+  },
+  {
+   "title": "Perplexity 编程助手登陆 Mac，全套餐可用",
+   "summary": "Perplexity 推出 Perplexity for Engineering，把编程代理放进 Mac 应用和命令行，所有套餐都包含。它能在任务中途切换模型；据 Sulat 报道，Artificial Analysis 将其排在编程指数第一。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "perplexity"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Perplexity's new agent collaborates with a medley of models - The Register",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclllY2RiY3JrdTlKcEZrVVFCaDJqaGRmcFAxUS0xX1F4WWNiNWduajF6SUUtX1dxTVNxV1NmTWN0ekpHTEF3cUZHUWVoaWxGN1JvZlBUOUg2THViN1RtNzY3RVB3aWp2LV9RUllFUnpOc2RoOHh5UEtGZjZiUTZ6UEx0SW94OVZmRTM4aU81UVMtc0NNdk05QXJPVktNUUpHVzJkQ2pGXzlBUzRzRnNaVll2TDkwdw?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Perplexity launches a coding agent in its Mac app and CLI",
+     "url": "https://news.sulat.com/2026/12/18/perplexity-for-engineering/"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+     "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/"
+    }
+   ]
+  },
+  {
+   "title": "技术博客提醒：选模型别只看单一第三方跑分",
+   "summary": "一篇技术博客讨论 AI 基准测试的失真问题，指出榜单背后存在商业利益、针对性优化和任务设置差异。文章建议不要凭单一第三方分数做决策，而应结合自己的任务试用。",
+   "take": "评论区普遍认同要按自己的实际任务试用；也有人指出前沿模型能力参差，固定榜单越来越难反映真实体验。",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Lies, Damned Lies, and AI Benchmarks",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "170 条评论",
+     "url": "https://news.ycombinator.com/item?id=50948647"
+    }
+   ]
+  },
+  {
+   "title": "EFF 发布免费插件，可去掉谷歌和必应的 AI 摘要",
+   "summary": "EFF 呼吁谷歌让所有用户都能关闭搜索中的 AI，并推出一款免费浏览器扩展，可从谷歌和必应结果里移除 AI 生成摘要。对不想看 AI 摘要的用户来说，这提供了一个现成的绕开办法。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "techcrunch.com",
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    }
+   ]
+  }
+ ]
+}
