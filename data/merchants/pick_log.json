@@ -1468,5 +1468,26 @@
   "full": true,
   "picked": [],
   "dropped": []
+ },
+ {
+  "date": "2026-12-18",
+  "plan": "chatgpt/pro-100",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-18",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-18",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
