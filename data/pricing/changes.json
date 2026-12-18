@@ -1,91 +1,5 @@
 [
  {
-  "t": "2026-11-26 14:18",
-  "id": "manus",
-  "kind": "price",
-  "plan": "Max",
-  "period": "year",
-  "from": "1600 USD",
-  "to": "2000 USD"
- },
- {
-  "t": "2026-11-26 14:18",
-  "id": "manus",
-  "kind": "promo",
-  "title": "黑五最高 33% off",
-  "detail": "黑五活动最高 33% off；Max 年付首年 $1,600，之后 $2,000/年"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "gemini",
-  "kind": "promo",
-  "title": "学生免费Pro一年",
-  "detail": "可免费获得 Google AI Pro 12 个月"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "grok",
-  "kind": "promo",
-  "title": "黑五买一送一",
-  "detail": "支付 1 个月订阅费，额外获得 1 个月免费。"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "grok",
-  "kind": "promo",
-  "title": "Premium黑五特价",
-  "detail": "前 2 个月共 30 美元，之后每月 30 美元。"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Pro 限时加赠积分",
-  "detail": "额外赠送价值 40 美元的 Computer 积分"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Max 限时加赠积分",
-  "detail": "额外赠送价值 350 美元的 Computer 积分"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "copilot",
-  "kind": "promo",
-  "title": "Fusion 使用费7折",
-  "detail": "Copilot Fusion 使用费用享 30% 折扣，截至 12 月 31 日。"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "suno",
-  "kind": "promo",
-  "title": "黑五额外7折",
-  "detail": "年付方案首年价：Pro $67.20、Premier $201.60、Platinum $840"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "黑五最高55%折扣",
-  "detail": "适用于 ElevenCreative 年付方案"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Creator黑五首年特价",
-  "detail": "年付首年99美元，之后每年220美元，折合首年每月8.25美元"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Pro黑五首年特价",
-  "detail": "年付首年445.50美元，之后每年990美元，折合首年每月37.13美元"
- },
- {
   "t": "2026-11-27 03:23",
   "id": "lovart",
   "kind": "promo",
@@ -2176,5 +2090,89 @@
   "kind": "promo",
   "title": "限时免费视频通行证",
   "detail": "每消费20美元得1张，含1小时MAGI-2视频生成；Pro和Max方案另赠"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro 限时额度加赠",
+  "detail": "额外获得 40 美元 Computer credits。"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max 限时额度加赠",
+  "detail": "额外获得 350 美元 Computer credits。"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月仅 $1",
+  "detail": "之后每月 $6"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "会员升级限时5折",
+  "detail": "符合升级条件的用户可享50%折扣，并最多获20条免费Sd视频。"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首次订阅首月7折",
+  "detail": "首月享30%折扣，仅限一次；Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级加赠10%",
+  "detail": "输入推荐码升级可额外获得10%优惠"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "Kling 4.5预览最高5折",
+  "detail": "使用 Kling 4.5 Preview 最高可享50%折扣"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0最高67折",
+  "detail": "使用 Kling Image 4.0 最高可享67%折扣"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "杜比视界62%折扣",
+  "detail": "可提前使用 Dolby Vision，并享62%折扣"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0 2K无限使用",
+  "detail": "Pro享7天、Premier享14天、Ultra+享30天 Kling Image 4.0 - 2K 无限使用"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费额度",
+  "detail": "登录个人工作区可领取限时免费灵感额度，仅限 Kling AI 平台使用"
+ },
+ {
+  "t": "2026-12-19 06:42",
+  "id": "manus",
+  "kind": "promo",
+  "title": "Manus视频生成满赠",
+  "detail": "每消费20美元获1个免费通票，每个可生成1小时MAGI-2视频。"
  }
 ]
