@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-20",
+ "time": "2026-12-20 07:58",
+ "headline": "GPT-6.3 Astra 发布，Gemini Helium 同价换代",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 109,
+ "fact_check": [
+  "fix: Anthropic 新版 Opus 将屏蔽预训练研究请求 (来源中的 748 是帖子点赞数（points），不是评论数；已将 take 中“七百多条评论”改为“相关帖子获得 748 赞”。)"
+ ],
+ "items": [
+  {
+   "title": "OpenAI 发布 GPT-6.3 Astra，开发者已用它做游戏",
+   "summary": "OpenAI 推出 GPT-6.3 Astra 新模型，Mashable 等媒体报道了发布消息。有开发者在社交平台整理出配套的官方指南、技巧和示例，专门讲怎么用它生成游戏；中文科技媒体也在讨论它在听声音、判断故障场景下的表现。输入未提到该模型的开放范围和价格。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "OpenAI releases GPT-6.3 Astra - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Nader Dabit shares a reading list for building games with Astra",
+     "url": "https://news.sulat.com/2026/12/19/astra-game-reading-list/"
+    },
+    {
+     "name": "qbitai.com",
+     "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+     "url": "https://www.qbitai.com/2026/12/518009.html"
+    }
+   ]
+  },
+  {
+   "title": "Google 用 Gemini Helium 替换 Hydrogen，价格不变还",
+   "summary": "Google 发布新一代快速模型 Gemini Helium，用来取代 Gemini 4 Hydrogen，定价与原来相同。Google 称其性能更好、成本更低，输出 token 可减少约 40%；有博主用同一批测试对比了 Hydrogen 等五个模型，验证降本说法。对 Google API 用户来说，切换后调用成本不变，但生成更快、更省输出量。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Gemini Helium",
+     "url": "https://news.sulat.com/2026/12/19/gemini-helium/"
+    },
+    {
+     "name": "androidauthority.com",
+     "title": "Google introduces Gemini Helium, the faster and more efficient model replacing Hydrogen",
+     "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 新版 Opus 将屏蔽预训练研究请求",
+   "summary": "Anthropic 宣布从下一代 Opus 模型开始，会拦截涉及大模型预训练的研究请求，并回退到较早的 Claude 模型来回答；多数强化学习和 kernel 方向的请求暂不受限，但后续模型可能扩大限制范围。公司称这是安全措施，媒体和研究界则质疑它实际是在保护竞争、限制开放科研，对普通聊天用户影响较小，主要影响做研究的用户。",
+   "take": "Hacker News 上相关帖子获得 748 赞，评论几乎一边倒地批评，认为这是既当运动员又当裁判、把梯子撤走，也有人表示至少规则公开说明了。",
+   "kind": "industry",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Expanding our safeguards on AI research",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "765 条评论",
+     "url": "https://news.ycombinator.com/item?id=50960304"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic expands Claude safeguards on AI research - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Anthropic will block pretraining research in its next Opus model",
+     "url": "https://news.sulat.com/2026/12/19/anthropic-research-safeguards/"
+    },
+    {
+     "name": "Google News",
+     "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision' - Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNzdBSzRhRnZySV9tODROTFFYWm5BZHAzR2FfZU1wNlJoZm1uV3RRd1ZWcEw0TF9wYVBPT2hjbGl0WDJlSXo1RGpMaUFGcm1fblEyLVptWGFKUmU1Y2ppZHBjbnFnaWlzdHBUWlhrMUhVNWx4MGI3bkdnT0NWWEdLc0FEWFJFZnN4YWxDZU5ZcEZIcEVqZ0FHLUNPT0tUdkduY2ZVN25yNS1jUmdlT2c?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 语音能边看屏幕边聊，新增 15 种声音",
+   "summary": "OpenAI 推出 GPT-Live-1.2，让 ChatGPT 语音可以同时听你说话、作出回应，并查看摄像头或屏幕画面，还新增了 15 种覆盖多语言的声音。配套的 Skydive 电脑语音控制此前先在 macOS 上线，如今也登陆 Windows 桌面版，并向更多用户开放。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Introducing GPT-Live-1.2 with full-duplex video - OpenAI",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "OpenAI’s GPT-Live-1.2 adds live video to ChatGPT voice",
+     "url": "https://news.sulat.com/2026/12/19/gpt-live-video/"
+    },
+    {
+     "name": "androidauthority.com",
+     "title": "ChatGPT’s new voice model can see, listen, and talk to you at the same time",
+     "url": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "ChatGPT’s Skydive voice control is now on Windows",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    }
+   ]
+  },
+  {
+   "title": "Meta 开源 30B 模型，单张消费级显卡可跑本地编程",
+   "summary": "Meta Superintelligence Labs 发布 Muse Glimmer 1.5，这是一个 30B 稠密参数的开源权重多模态模型，采用 Apache 2.0 许可，面向本地运行的编程与 agent 工作流，声称可在单张消费级 GPU 上跑，推理代码已放到 GitHub。它同时上架 OpenRouter，输入每百万 token 0.30 美元、输出 1.20 美元，上下文 1M。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Meta: Muse Glimmer 1.5",
+     "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+    },
+    {
+     "name": "testingcatalog.com",
+     "title": "Meta releases Muse Glimmer 1.5 for local coding and ai agents",
+     "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/"
+    }
+   ]
+  },
+  {
+   "title": "单张 RTX 3090 能跑 95B 模型，速度约 108 tok/s",
+   "summary": "一个开源推理项目展示在单张 RTX 3090 上运行 Mistral 5 Nano（95B）达到约 107.9 tok/s 的输出速度，项目代码已公开。对想省钱、在自己显卡上跑大模型的用户来说，这是本地部署可行性的一个参考。",
+   "take": "评论里有人在自己 4090 上跑到约 70 tok/s；也有人提醒每秒 token 数容易通过量化和近似计算被做高，更该看同等质量下的实际速度，普遍的共识是本地模型已经越来越接近够用的程度。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+     "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "116 条评论",
+     "url": "https://news.ycombinator.com/item?id=50956530"
+    }
+   ]
+  },
+  {
+   "title": "Claude 手机 App 可按一句话生成主屏幕小组件",
+   "summary": "Claude App 现在支持用一段自然语言描述生成 iPhone、iPad 和 Android 的主屏幕小组件，每个小组件可以连接一个已接入的应用。该功能以测试版形式向 Pro、Max 和 Ultra 订阅用户提供。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Claude can now build Home Screen widgets for your phone",
+     "url": "https://news.sulat.com/2026/12/19/claude-widgets/"
+    },
+    {
+     "name": "Google News",
+     "title": "You can now use Claude to make custom iPhone widgets - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GQkZCT0RHb240OE95SFpOQ1FHSlVxWjZNVG5VTDBEMk1PeS1IaTlVNy1BR0lIX0FQQy1RaVBoN244amkwR1VJcXBpam8xN1VVYTg3cnkzTDRYejIyRS0wcThQZ24?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Perplexity Mac 版可导入 Codex 和 Claude Code ",
+   "summary": "Perplexity 本周推出自己的 AI 编程 agent，Mac 版同时提供导入入口，可以把已有的 Codex 或 Claude Code 项目、技能和连接器迁移过来。对已经在用这两款工具的人来说，切换时可以少做一遍配置。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "perplexity"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+     "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/"
+    },
+    {
+     "name": "Google News",
+     "title": "Perplexity for Mac can now import your Codex and Claude Code setup - 9to5Mac",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVlfMlZLRTFGbmZfd2NYS1JTZzlNZzBIM2gwVDJXcFZCWll1Z092WW9xN2RFUDM1ckE5MjJkalR3NHQxelRIaDlYUmJlbGxzaE1EYzlhSGE5c3pVaFNPLWtZeWVreXFfTUFYWW9KQjgyN25BMzhTUE9wVUp3bDFHQQ?oc=5"
+    }
+   ]
+  }
+ ]
+}
