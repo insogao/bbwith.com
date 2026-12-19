@@ -1489,5 +1489,25 @@
   "full": true,
   "picked": [],
   "dropped": []
+ },
+ {
+  "date": "2026-12-19",
+  "removed_gone": [
+   "G95368608"
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G63766096",
+    "shop": "派大星（8000人群）",
+    "total": 771.0,
+    "reason": "Super 15x月卡，标题写30天订阅质保且店铺保证金2万、付款人数多；虽封号不保，但价格仅高约13.6%，在15%阈值内，可作高店铺信号备选。"
+   }
+  ],
+  "dropped": []
  }
 ]
