@@ -1,66 +1,26 @@
 {
- "time": "2026-12-19T04:35+00:00",
+ "time": "2026-12-19T16:37+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
    "goods_no": "G42288503",
-   "ok": true,
    "plan": "chatgpt/plus",
    "type": "topup",
-   "added": "2026-12-03",
-   "shop_no": "S734258",
+   "ok": false,
+   "why": "连续读取失败：商品已售罄",
    "shop": "智汇云仓Ai-分销码：HAO16688",
-   "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码",
-   "price": 107,
-   "total": 107.0,
-   "stock": 0,
-   "manual": false,
-   "in_stock": false,
-   "sales": "7631人付款",
-   "shop_sales": "7055人付款",
-   "months": 1,
-   "deposit": 200,
-   "region": "中国陕西",
-   "pays": [],
-   "warranty": "质保 30 天",
-   "risks": [
-    "会员到期后才能充"
-   ],
-   "url": "https://www.16688.com.cn/goods/G42288503",
-   "checked": "2026-12-19T01:48+00:00",
-   "missing": 0,
-   "since": "2026-12-18T16:36+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码"
   },
   {
    "goods_no": "G39683201",
-   "ok": true,
    "plan": "chatgpt/pro-200",
    "type": "topup",
-   "added": "2026-12-03",
-   "shop_no": "S315247",
+   "ok": false,
+   "missing": 1,
+   "why": "商品暂时读不到，等下一轮确认",
+   "gone_since": "2026-12-19T16:37+00:00",
    "shop": "AI官方源头(全网销量第一破万,可开发票,有平台保障）",
-   "title": "【可开发票】Pro 20x会员菲区 1个月30天会员直充自己号【同步官方售后】 带官方发票账单（1号1卡1付）",
-   "price": 965,
-   "total": 965.0,
-   "stock": 28,
-   "manual": false,
-   "in_stock": true,
-   "sales": "90人付款",
-   "shop_sales": "109人付款",
-   "months": 2,
-   "deposit": 0,
-   "region": "中国福建",
-   "pays": [],
-   "warranty": "售后同步官方",
-   "risks": [],
-   "url": "https://www.16688.com.cn/goods/G39683201",
-   "checked": "2026-12-19T01:48+00:00",
-   "missing": 0,
-   "since": "2026-12-03T02:15+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "title": "【可开发票】Pro 20x会员菲区 1个月30天会员直充自己号【同步官方售后】 带官方发票账单（1号1卡1付）"
   },
   {
    "goods_no": "G46449601",
@@ -73,25 +33,23 @@
    "title": "【Go会员官方直冲】（质保一个月订阅）带官方发票账单 充值个人账号---24小时全自动充值",
    "price": 27.6,
    "total": 28.37,
-   "stock": 5,
+   "stock": 3,
    "manual": false,
    "in_stock": true,
-   "sales": "1053人付款",
+   "sales": "1076人付款",
    "shop_sales": "1.5万+付款",
    "months": 3,
    "deposit": 1500,
    "region": "中国山东",
    "pays": [
-    "wxpay"
+    "alipay"
    ],
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G46449601",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-03T02:15+00:00"
   },
   {
    "goods_no": "G19014535",
@@ -104,15 +62,16 @@
    "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
    "price": 109,
    "total": 112.05,
-   "stock": 91,
+   "stock": 67,
    "manual": false,
    "in_stock": true,
-   "sales": "828人付款",
+   "sales": "848人付款",
    "shop_sales": "1.2万+付款",
    "months": 3,
    "deposit": 20000,
-   "region": "中国广东",
+   "region": "中国广西",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "质保 30 天",
@@ -120,11 +79,9 @@
     "可能不到账"
    ],
    "url": "https://www.16688.com.cn/goods/G19014535",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-05T12:42+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-05T12:42+00:00"
   },
   {
    "goods_no": "G96586931",
@@ -136,7 +93,7 @@
    "shop": "Melody Ai超市",
    "title": "Claude pro【官方直充｜月卡｜质保30天订阅】",
    "price": 159,
-   "total": 159.0,
+   "total": 163.45,
    "stock": null,
    "manual": true,
    "in_stock": true,
@@ -145,7 +102,9 @@
    "months": 1,
    "deposit": 0,
    "region": "中国浙江",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "质保 30 天",
    "risks": [
     "可能不到账",
@@ -154,18 +113,16 @@
     "新注册账号不建议充"
    ],
    "url": "https://www.16688.com.cn/goods/G96586931",
-   "checked": "2026-12-18T16:36+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-18T16:36 的数据"
+   "since": "2026-12-03T02:15+00:00"
   },
   {
    "goods_no": "G96072538",
    "plan": "grok/supergrok",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：该商户已关闭交易",
    "shop": "AI即刻智联-代理马∶ok12",
    "title": "【旧版本】Gro-k-Super  30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票"
   },
@@ -179,7 +136,7 @@
    "shop": "云洲AI",
    "title": "Claude Max 5x IOS代充（质保订阅）人工发货",
    "price": 770,
-   "total": 770.0,
+   "total": 791.56,
    "stock": null,
    "manual": true,
    "in_stock": true,
@@ -188,7 +145,9 @@
    "months": 2,
    "deposit": 0,
    "region": "中国上海",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "有质保，未写天数",
    "risks": [
     "可能不到账",
@@ -196,11 +155,9 @@
     "新注册账号不建议充"
    ],
    "url": "https://www.16688.com.cn/goods/G41075696",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-03T02:15+00:00"
   },
   {
    "goods_no": "G87336868",
@@ -212,24 +169,24 @@
    "shop": "与世隔绝的AI店铺",
    "title": "Claude 5X【质保订阅】卡付代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）",
    "price": 819,
-   "total": 819.0,
+   "total": 841.93,
    "stock": null,
    "manual": true,
    "in_stock": true,
    "sales": "1人付款",
-   "shop_sales": "1105人付款",
+   "shop_sales": "1109人付款",
    "months": 1,
    "deposit": 2000,
    "region": "中国浙江",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G87336868",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-03T02:15+00:00"
   },
   {
    "goods_no": "G92514094",
@@ -241,24 +198,24 @@
    "shop": "与世隔绝的AI店铺",
    "title": "Claude 20X【质保订阅】卡付代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）",
    "price": 1699,
-   "total": 1699.0,
+   "total": 1746.57,
    "stock": null,
    "manual": true,
    "in_stock": true,
    "sales": "1人付款",
-   "shop_sales": "1105人付款",
+   "shop_sales": "1109人付款",
    "months": 1,
    "deposit": 2000,
    "region": "中国浙江",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G92514094",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-03T02:15+00:00"
   },
   {
    "goods_no": "G15797626",
@@ -280,6 +237,7 @@
    "deposit": 0,
    "region": "中国广东",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "质保 30 天",
@@ -287,11 +245,9 @@
     "可能要过 KYC 身份验证"
    ],
    "url": "https://www.16688.com.cn/goods/G15797626",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-03T02:15+00:00"
   },
   {
    "goods_no": "G33640262",
@@ -302,9 +258,9 @@
    "shop_no": "S447090",
    "shop": "熊猫AI源头直供-诚招代理",
    "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
-   "price": 107.88,
-   "total": 110.9,
-   "stock": 258,
+   "price": 106.99,
+   "total": 109.99,
+   "stock": 372,
    "manual": false,
    "in_stock": true,
    "sales": "1.4万+付款",
@@ -313,25 +269,45 @@
    "deposit": 2000,
    "region": "中国浙江",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G33640262",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-07T02:00+00:00"
   },
   {
    "goods_no": "G70554833",
+   "ok": true,
    "plan": "chatgpt/pro-100",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：Remote end closed connection without response",
+   "added": "2026-12-07",
+   "shop_no": "S361816",
    "shop": "AI充值",
-   "title": "【智利卡冲】自动发货现货GP（T）Pro100美金 官方充值现货全自动发货 质保30天 秒开发票🔥🔥🔥（直充自己的号）"
+   "title": "【卡冲不可覆盖】自动发货现货GP（T）Pro100美金 官方充值现货全自动发货 质保30天 秒开发票🔥🔥🔥（直充自己的号）",
+   "price": 588,
+   "total": 604.46,
+   "stock": 80,
+   "manual": false,
+   "in_stock": true,
+   "sales": "3833人付款",
+   "shop_sales": "4663人付款",
+   "months": 3,
+   "deposit": 0,
+   "region": "中国云南",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G70554833",
+   "checked": "2026-12-19T16:37+00:00",
+   "missing": 0,
+   "since": "2026-12-19T16:37+00:00"
   },
   {
    "goods_no": "G46006870",
@@ -343,24 +319,24 @@
    "shop": "Ai星辰、Ai源头、全自动24小时兑换",
    "title": "【埃及区官充】Codex GO 月卡代充｜质保30天｜新开/续费均可｜自动发货",
    "price": 30,
-   "total": 30.0,
+   "total": 30.84,
    "stock": 93,
    "manual": false,
    "in_stock": true,
    "sales": "192人付款",
-   "shop_sales": "1479人付款",
+   "shop_sales": "1492人付款",
    "months": 2,
    "deposit": 0,
    "region": "中国河南",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G46006870",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-07T02:00+00:00"
   },
   {
    "goods_no": "G62963966",
@@ -372,24 +348,24 @@
    "shop": "火御AI源头批发 24小时自动充值",
    "title": "【埃及区官充】Codex GO 月卡代充｜质保30天｜可开票｜自动发货",
    "price": 28.98,
-   "total": 28.98,
+   "total": 29.79,
    "stock": 288,
    "manual": false,
    "in_stock": true,
    "sales": "111人付款",
-   "shop_sales": "939人付款",
+   "shop_sales": "941人付款",
    "months": 2,
    "deposit": 0,
    "region": "中国河南",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G62963966",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-07T02:00+00:00"
   },
   {
    "goods_no": "G98350308",
@@ -402,25 +378,24 @@
    "title": "【iOS美区】G Plus 20美金月卡官方充值 质保订阅30天【正规实付】",
    "price": 128,
    "total": 131.58,
-   "stock": 16,
+   "stock": 42,
    "manual": false,
    "in_stock": true,
-   "sales": "2310人付款",
-   "shop_sales": "2681人付款",
+   "sales": "2334人付款",
+   "shop_sales": "2709人付款",
    "months": 3,
    "deposit": 1000,
    "region": "中国浙江",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G98350308",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-11T08:44+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-11T08:44+00:00"
   },
   {
    "goods_no": "G47687155",
@@ -437,21 +412,20 @@
    "manual": false,
    "in_stock": true,
    "sales": "",
-   "shop_sales": "581人付款",
+   "shop_sales": "599人付款",
    "months": 1,
    "deposit": 100,
    "region": "中国浙江",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G47687155",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-07T02:00+00:00"
   },
   {
    "goods_no": "G31165904",
@@ -468,11 +442,12 @@
    "manual": true,
    "in_stock": true,
    "sales": "1人付款",
-   "shop_sales": "2829人付款",
+   "shop_sales": "2851人付款",
    "months": 2,
    "deposit": 1050,
    "region": "中国天津",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "没写质保",
@@ -481,20 +456,38 @@
     "封号不赔"
    ],
    "url": "https://www.16688.com.cn/goods/G31165904",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-08T01:49+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-08T01:49+00:00"
   },
   {
    "goods_no": "G36580884",
+   "ok": true,
    "plan": "chatgpt/pro-100",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-11",
+   "shop_no": "S677698",
    "shop": "大个儿---欢迎分销--对接：97dg",
-   "title": "Pro100 5X 100$ 官方充值月卡(质保一个月) -正规卡冲非ios-充值个人账号-(24小时全自动充值)-可开票 -可自助升级高等级套餐"
+   "title": "Pro100 5X 100$ 官方充值月卡(质保一个月) -正规卡冲非ios-充值个人账号-(24小时全自动充值)-可开票 -可自助升级高等级套餐",
+   "price": 589.8,
+   "total": 606.31,
+   "stock": 2,
+   "manual": false,
+   "in_stock": true,
+   "sales": "2067人付款",
+   "shop_sales": "1.5万+付款",
+   "months": 3,
+   "deposit": 1500,
+   "region": "中国山东",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G36580884",
+   "checked": "2026-12-19T16:37+00:00",
+   "missing": 0,
+   "since": "2026-12-19T16:37+00:00"
   },
   {
    "goods_no": "G42128095",
@@ -506,26 +499,26 @@
    "shop": "GiPiTa 菲区源头 诚招代理",
    "title": "【官方直充 】 菲区plus 月卡|直冲自己账号|质保订阅一个月|🌙 无地区限制 一卡一付 极速秒到 完美修复兑换",
    "price": 107,
-   "total": 107.0,
-   "stock": 122,
+   "total": 110.0,
+   "stock": 200,
    "manual": false,
    "in_stock": true,
    "sales": "1.1万+付款",
-   "shop_sales": "8583人付款",
+   "shop_sales": "8665人付款",
    "months": 3,
    "deposit": 0,
    "region": "中国广东",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "质保 30 天",
    "risks": [
     "封号不赔"
    ],
    "url": "https://www.16688.com.cn/goods/G42128095",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-14T02:04+00:00"
   },
   {
    "goods_no": "G73095534",
@@ -547,6 +540,7 @@
    "deposit": 1000,
    "region": "中国新疆",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "没写质保",
@@ -554,11 +548,9 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G73095534",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-14T02:04+00:00"
   },
   {
    "goods_no": "G53931744",
@@ -580,6 +572,7 @@
    "deposit": 1000,
    "region": "中国新疆",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "没写质保",
@@ -587,11 +580,9 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G53931744",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-14T02:04+00:00"
   },
   {
    "goods_no": "G71286073",
@@ -603,7 +594,7 @@
    "shop": "AI一手源头",
    "title": "【美区官网卡充】Claude Ultra Max20x 200刀 美区官网正规订阅代充  质保订阅  仅限有账单记录的Max老账号续费",
    "price": 1600,
-   "total": 1600.0,
+   "total": 1644.8,
    "stock": 45,
    "manual": false,
    "in_stock": true,
@@ -612,7 +603,9 @@
    "months": 2,
    "deposit": 1000,
    "region": "中国广东",
-   "pays": [],
+   "pays": [
+    "alipay"
+   ],
    "warranty": "有质保，未写天数",
    "risks": [
     "可能要过 KYC 身份验证",
@@ -620,11 +613,9 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G71286073",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-14T02:04+00:00"
   },
   {
    "goods_no": "G48247275",
@@ -646,6 +637,7 @@
    "deposit": 1000,
    "region": "中国新疆",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "没写质保",
@@ -653,49 +645,47 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G48247275",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-14T02:04+00:00"
   },
   {
    "goods_no": "G56710220",
-   "ok": true,
    "plan": "chatgpt/plus",
    "type": "topup",
-   "added": "2026-12-16",
-   "shop_no": "S121075",
+   "ok": false,
+   "why": "连续读取失败：商品已售罄",
    "shop": "基德小铺",
-   "title": "【质保订阅30天】codex plus官网正价直充  菲区卡充   20刀    plus代充",
-   "price": 106.27,
-   "total": 106.27,
-   "stock": 15,
-   "manual": false,
-   "in_stock": true,
-   "sales": "369人付款",
-   "shop_sales": "308人付款",
-   "months": 1,
-   "deposit": 200,
-   "region": "中国湖北",
-   "pays": [],
-   "warranty": "质保 30 天",
-   "risks": [],
-   "url": "https://www.16688.com.cn/goods/G56710220",
-   "checked": "2026-12-19T01:48+00:00",
-   "missing": 0,
-   "since": "2026-12-18T16:36+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "title": "【质保订阅30天】codex plus官网正价直充  菲区卡充   20刀    plus代充"
   },
   {
    "goods_no": "G14666280",
+   "ok": true,
    "plan": "chatgpt/pro-200",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：Remote end closed connection without response",
+   "added": "2026-12-16",
+   "shop_no": "S677698",
    "shop": "大个儿---欢迎分销--对接：97dg",
-   "title": "Pro200刀 官方充值月卡(质保一个月) 24小时全自动正规卡充值 直冲个人账号 -全自动发货-可开票-可自助升级高等级套餐"
+   "title": "Pro200刀 官方充值月卡(质保一个月) 24小时全自动正规卡充值 直冲个人账号 -全自动发货-可开票-可自助升级高等级套餐",
+   "price": 979.99,
+   "total": 1007.43,
+   "stock": 1,
+   "manual": false,
+   "in_stock": true,
+   "sales": "725人付款",
+   "shop_sales": "1.5万+付款",
+   "months": 3,
+   "deposit": 1500,
+   "region": "中国山东",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G14666280",
+   "checked": "2026-12-19T16:37+00:00",
+   "missing": 0,
+   "since": "2026-12-19T16:37+00:00"
   },
   {
    "goods_no": "G72580901",
@@ -708,25 +698,24 @@
    "title": "codex GO 卡付自助充值卡密 一个月（质保订阅）",
    "price": 29.99,
    "total": 30.83,
-   "stock": 35,
+   "stock": 31,
    "manual": false,
    "in_stock": true,
-   "sales": "215人付款",
+   "sales": "219人付款",
    "shop_sales": "1.3万+付款",
    "months": 1,
    "deposit": 2000,
    "region": "中国浙江",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G72580901",
-   "checked": "2026-12-18T16:36+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-16T01:33+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-18T16:36 的数据"
+   "since": "2026-12-16T01:33+00:00"
   },
   {
    "goods_no": "G45286054",
@@ -738,26 +727,26 @@
    "shop": "Smartx AI",
    "title": "【IOS】CLAUDE Pro 官方充值（月卡）可开票",
    "price": 170,
-   "total": 170.0,
+   "total": 174.76,
    "stock": null,
    "manual": true,
    "in_stock": true,
-   "sales": "4人付款",
+   "sales": "5人付款",
    "shop_sales": "1人付款",
    "months": 3,
    "deposit": 0,
-   "region": "中国湖北",
-   "pays": [],
+   "region": "中国新疆",
+   "pays": [
+    "alipay"
+   ],
    "warranty": "没写质保",
    "risks": [
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G45286054",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-16T01:33+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-16T01:33+00:00"
   },
   {
    "goods_no": "G12416427",
@@ -770,27 +759,25 @@
    "title": "【卡冲官方充值】Claude max5x （质保订阅）",
    "price": 720,
    "total": 740.16,
-   "stock": 53,
+   "stock": 50,
    "manual": false,
    "in_stock": true,
-   "sales": "197人付款",
+   "sales": "200人付款",
    "shop_sales": "1.4万+付款",
    "months": 3,
    "deposit": 100,
    "region": "中国湖北",
    "pays": [
-    "wxpay"
+    "alipay"
    ],
    "warranty": "有质保，未写天数",
    "risks": [
     "封号不赔"
    ],
    "url": "https://www.16688.com.cn/goods/G12416427",
-   "checked": "2026-12-19T01:48+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-16T01:45+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
+   "since": "2026-12-16T01:45+00:00"
   },
   {
    "goods_no": "G74205573",
@@ -803,16 +790,16 @@
    "title": "【卡冲官方充值】Claude max20x",
    "price": 1450,
    "total": 1490.6,
-   "stock": 37,
+   "stock": 36,
    "manual": false,
    "in_stock": true,
-   "sales": "33人付款",
+   "sales": "34人付款",
    "shop_sales": "1.4万+付款",
    "months": 3,
    "deposit": 100,
    "region": "中国湖北",
    "pays": [
-    "wxpay"
+    "alipay"
    ],
    "warranty": "没写质保",
    "risks": [
@@ -821,11 +808,9 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G74205573",
-   "checked": "2026-12-18T16:36+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-16T01:33+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-18T16:36 的数据"
+   "since": "2026-12-16T01:33+00:00"
   },
   {
    "goods_no": "G38317450",
@@ -842,23 +827,21 @@
    "manual": false,
    "in_stock": true,
    "sales": "152人付款",
-   "shop_sales": "1479人付款",
-   "months": 1,
+   "shop_sales": "1481人付款",
+   "months": 2,
    "deposit": 1000,
    "region": "日本Osaka",
    "pays": [
-    "wxpay"
+    "alipay"
    ],
    "warranty": "质保 30 天",
    "risks": [
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G38317450",
-   "checked": "2026-12-18T16:36+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-17T01:48+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-18T16:36 的数据"
+   "since": "2026-12-17T01:48+00:00"
   },
   {
    "goods_no": "G71228437",
@@ -871,27 +854,25 @@
    "title": "🔥🔥🔥【开票快，支持续费】GP,T Codex Pro200充值套餐【Pro20x】【质保订阅30天】【官方直充】【充值到自己的号】【一卡一绑】【未使用卡密支持销毁售后】plus",
    "price": 1020,
    "total": 1048.56,
-   "stock": 12,
+   "stock": 55,
    "manual": false,
    "in_stock": true,
-   "sales": "108人付款",
-   "shop_sales": "2078人付款",
+   "sales": "115人付款",
+   "shop_sales": "2167人付款",
    "months": 2,
    "deposit": 7117,
    "region": "日本Osaka",
    "pays": [
-    "wxpay"
+    "alipay"
    ],
    "warranty": "质保 30 天",
    "risks": [
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G71228437",
-   "checked": "2026-12-18T16:36+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-17T01:48+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-18T16:36 的数据"
+   "since": "2026-12-17T01:48+00:00"
   },
   {
    "goods_no": "G13829858",
@@ -904,25 +885,23 @@
    "title": "【美区IOS】JPT Codex Pro 5X 100美元月卡 官方充值 【质保30天】可开票^@【pro5x】",
    "price": 620,
    "total": 637.36,
-   "stock": 15,
+   "stock": 24,
    "manual": false,
    "in_stock": true,
-   "sales": "3217人付款",
-   "shop_sales": "4157人付款",
+   "sales": "3258人付款",
+   "shop_sales": "4249人付款",
    "months": 3,
    "deposit": 6999,
    "region": "中国山东",
    "pays": [
-    "wxpay"
+    "alipay"
    ],
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G13829858",
-   "checked": "2026-12-18T16:36+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-17T01:48+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-18T16:36 的数据"
+   "since": "2026-12-17T01:48+00:00"
   },
   {
    "goods_no": "G88583447",
@@ -935,34 +914,56 @@
    "title": "【IOS美】G Pro 5x 100刀会员 官充 月卡【质保订阅30天】",
    "price": 630,
    "total": 647.64,
-   "stock": 5,
+   "stock": 8,
    "manual": false,
    "in_stock": true,
-   "sales": "1462人付款",
+   "sales": "1470人付款",
    "shop_sales": "1.2万+付款",
    "months": 3,
    "deposit": 20000,
-   "region": "中国广东",
+   "region": "中国广西",
    "pays": [
+    "alipay",
     "wxpay"
    ],
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G88583447",
-   "checked": "2026-12-18T16:36+00:00",
+   "checked": "2026-12-19T16:37+00:00",
    "missing": 0,
-   "since": "2026-12-17T01:48+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-18T16:36 的数据"
+   "since": "2026-12-17T01:48+00:00"
   },
   {
    "goods_no": "G63766096",
+   "ok": true,
    "plan": "grok/supergrok",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：Remote end closed connection without response",
-   "shop": "",
-   "title": ""
+   "added": "2026-12-19",
+   "shop_no": "S343514",
+   "shop": "派大星（8000人群）",
+   "title": "【官充】Gro Super 15x 100刀 月卡 【质保订阅30天】",
+   "price": 750,
+   "total": 771.0,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "19人付款",
+   "shop_sales": "1.2万+付款",
+   "months": 3,
+   "deposit": 20000,
+   "region": "中国广西",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "掉订阅不负责"
+   ],
+   "url": "https://www.16688.com.cn/goods/G63766096",
+   "checked": "2026-12-19T16:37+00:00",
+   "missing": 0,
+   "since": "2026-12-19T16:37+00:00"
   }
  ]
 }
