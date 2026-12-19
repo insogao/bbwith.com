@@ -1,5 +1,5 @@
 {
- "time": "2026-12-19T01:48+00:00",
+ "time": "2026-12-19T04:35+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
@@ -29,7 +29,9 @@
    "url": "https://www.16688.com.cn/goods/G42288503",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-18T16:36+00:00"
+   "since": "2026-12-18T16:36+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G39683201",
@@ -56,7 +58,9 @@
    "url": "https://www.16688.com.cn/goods/G39683201",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00"
+   "since": "2026-12-03T02:15+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G46449601",
@@ -85,7 +89,9 @@
    "url": "https://www.16688.com.cn/goods/G46449601",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00"
+   "since": "2026-12-03T02:15+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G19014535",
@@ -116,7 +122,9 @@
    "url": "https://www.16688.com.cn/goods/G19014535",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-05T12:42+00:00"
+   "since": "2026-12-05T12:42+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G96586931",
@@ -157,7 +165,7 @@
    "plan": "grok/supergrok",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：该商户已关闭交易",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "AI即刻智联-代理马∶ok12",
    "title": "【旧版本】Gro-k-Super  30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票"
   },
@@ -190,7 +198,9 @@
    "url": "https://www.16688.com.cn/goods/G41075696",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00"
+   "since": "2026-12-03T02:15+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G87336868",
@@ -217,7 +227,9 @@
    "url": "https://www.16688.com.cn/goods/G87336868",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00"
+   "since": "2026-12-03T02:15+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G92514094",
@@ -244,7 +256,9 @@
    "url": "https://www.16688.com.cn/goods/G92514094",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00"
+   "since": "2026-12-03T02:15+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G15797626",
@@ -275,7 +289,9 @@
    "url": "https://www.16688.com.cn/goods/G15797626",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-03T02:15+00:00"
+   "since": "2026-12-03T02:15+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G33640262",
@@ -304,14 +320,16 @@
    "url": "https://www.16688.com.cn/goods/G33640262",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00"
+   "since": "2026-12-07T02:00+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G70554833",
    "plan": "chatgpt/pro-100",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：商品已售罄",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "AI充值",
    "title": "【智利卡冲】自动发货现货GP（T）Pro100美金 官方充值现货全自动发货 质保30天 秒开发票🔥🔥🔥（直充自己的号）"
   },
@@ -340,7 +358,9 @@
    "url": "https://www.16688.com.cn/goods/G46006870",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00"
+   "since": "2026-12-07T02:00+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G62963966",
@@ -367,7 +387,9 @@
    "url": "https://www.16688.com.cn/goods/G62963966",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00"
+   "since": "2026-12-07T02:00+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G98350308",
@@ -396,7 +418,9 @@
    "url": "https://www.16688.com.cn/goods/G98350308",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-11T08:44+00:00"
+   "since": "2026-12-11T08:44+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G47687155",
@@ -425,7 +449,9 @@
    "url": "https://www.16688.com.cn/goods/G47687155",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-07T02:00+00:00"
+   "since": "2026-12-07T02:00+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G31165904",
@@ -457,14 +483,16 @@
    "url": "https://www.16688.com.cn/goods/G31165904",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-08T01:49+00:00"
+   "since": "2026-12-08T01:49+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G36580884",
    "plan": "chatgpt/pro-100",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：商品已售罄",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "大个儿---欢迎分销--对接：97dg",
    "title": "Pro100 5X 100$ 官方充值月卡(质保一个月) -正规卡冲非ios-充值个人账号-(24小时全自动充值)-可开票 -可自助升级高等级套餐"
   },
@@ -495,7 +523,9 @@
    "url": "https://www.16688.com.cn/goods/G42128095",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00"
+   "since": "2026-12-14T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G73095534",
@@ -526,7 +556,9 @@
    "url": "https://www.16688.com.cn/goods/G73095534",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00"
+   "since": "2026-12-14T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G53931744",
@@ -557,7 +589,9 @@
    "url": "https://www.16688.com.cn/goods/G53931744",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00"
+   "since": "2026-12-14T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G71286073",
@@ -588,7 +622,9 @@
    "url": "https://www.16688.com.cn/goods/G71286073",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00"
+   "since": "2026-12-14T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G48247275",
@@ -619,7 +655,9 @@
    "url": "https://www.16688.com.cn/goods/G48247275",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-14T02:04+00:00"
+   "since": "2026-12-14T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G56710220",
@@ -646,14 +684,16 @@
    "url": "https://www.16688.com.cn/goods/G56710220",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-18T16:36+00:00"
+   "since": "2026-12-18T16:36+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G14666280",
    "plan": "chatgpt/pro-200",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "大个儿---欢迎分销--对接：97dg",
    "title": "Pro200刀 官方充值月卡(质保一个月) 24小时全自动正规卡充值 直冲个人账号 -全自动发货-可开票-可自助升级高等级套餐"
   },
@@ -715,7 +755,9 @@
    "url": "https://www.16688.com.cn/goods/G45286054",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-16T01:33+00:00"
+   "since": "2026-12-16T01:33+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G12416427",
@@ -746,7 +788,9 @@
    "url": "https://www.16688.com.cn/goods/G12416427",
    "checked": "2026-12-19T01:48+00:00",
    "missing": 0,
-   "since": "2026-12-16T01:45+00:00"
+   "since": "2026-12-16T01:45+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-19T01:48 的数据"
   },
   {
    "goods_no": "G74205573",
@@ -916,7 +960,7 @@
    "plan": "grok/supergrok",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "",
    "title": ""
   }
