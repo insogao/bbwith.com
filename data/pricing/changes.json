@@ -1,92 +1,5 @@
 [
  {
-  "t": "2026-11-27 03:23",
-  "id": "lovart",
-  "kind": "promo",
-  "title": "黑五会员早鸟优惠",
-  "detail": "最高享 61% 折扣，提前购。"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Standard",
-  "period": "month",
-  "from": "6.5 USD",
-  "to": "8.8 USD"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Pro",
-  "period": "month",
-  "from": "24 USD",
-  "to": "32.56 USD"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Premier",
-  "period": "month",
-  "from": "135 USD",
-  "to": "181.99 USD"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "price",
-  "plan": "Ultra+",
-  "period": "month",
-  "from": "402 USD",
-  "to": "544.99 USD"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "promo",
-  "title": "月付首3月6.5折",
-  "detail": "Standard $6.5/月、Pro $24/月、Premier $135/月、Ultra+ $402/月；首3个月后 Standard $8.8/月、Pro $32.56/月、Premier $181.99/月、Ultra+ $544.99/月；一次性优惠，可随时取消"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "promo",
-  "title": "年付限时5折",
-  "detail": "年付订阅适用"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "promo",
-  "title": "推荐码升级+10%",
-  "detail": "输入推荐码升级可享 +10%"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "kling",
-  "kind": "promo",
-  "title": "限时免费额度",
-  "detail": "登录个人工作区领取免费额度"
- },
- {
-  "t": "2026-11-27 03:23",
-  "id": "manus",
-  "kind": "promo",
-  "title": "黑五最高33%折扣",
-  "detail": "Max年付首年$1,600，之后$2,000/年"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "gemini",
-  "kind": "price",
-  "plan": "Google AI Ultra",
-  "period": "month",
-  "from": "199.99 USD",
-  "to": "99.99 USD"
- },
- {
   "t": "2026-11-27 06:43",
   "id": "gemini",
   "kind": "promo",
@@ -2174,5 +2087,82 @@
   "kind": "promo",
   "title": "Manus视频生成满赠",
   "detail": "每消费20美元获1个免费通票，每个可生成1小时MAGI-2视频。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion 用量限时优惠",
+  "detail": "Copilot Fusion 用量费用减免 30%"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月特价",
+  "detail": "$1，之后 $6/月；截止 12 月 29 日。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创企业免费额度",
+  "detail": "提供 12 个月免费、33M 字符，用于构建、上线和测试。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "Seedance升级5折",
+  "detail": "符合条件的升级最多赠送 20 个免费 Sd 视频；Pro/Ultimate 含限时免费 Sd 2.5 Flash 生成。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月7折",
+  "detail": "Standard 6.99 美元、Pro 25.99 美元、Premier 144.99 美元、Ultra+ 432.99 美元；仅限首次购买使用一次，月付可随时取消。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级+10%",
+  "detail": "输入推荐码升级可享 +10%。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费积分",
+  "detail": "登录个人工作区可领取限时免费灵感积分，仅限 Kling AI 平台使用。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "4.5预览最高5折",
+  "detail": "Kling 4.5 Preview 最高可享 50% 折扣。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图片4.0最高67折",
+  "detail": "Kling Image 4.0 最高可享 67% 折扣。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "2K图片限时无限用",
+  "detail": "Pro 7天、Premier 14天、Ultra+ 30天。"
+ },
+ {
+  "t": "2026-12-20 06:43",
+  "id": "manus",
+  "kind": "promo",
+  "title": "Manus 2.0 免费视频通行证",
+  "detail": "每消费20美元获1个通行证，可生成1小时 MAGI-2 视频"
  }
 ]
