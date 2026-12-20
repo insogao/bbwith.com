@@ -1,62 +1,6 @@
 [
  {
   "t": "2026-11-27 06:43",
-  "id": "gemini",
-  "kind": "promo",
-  "title": "大学生免费 Pro 一年",
-  "detail": "免费期 12 个月"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Pro 限时赠点数",
-  "detail": "订阅 Pro 可获 40 美元 Computer credits，限时活动。"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Max 限时赠点数",
-  "detail": "订阅 Max 可获 350 美元 Computer credits，限时活动。"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "黑五首年最高55%折扣",
-  "detail": "Creator 首年 $99/年，之后 $220/年；Pro 首年 $445.50/年，之后 $990/年。"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "初创项目12个月免费",
-  "detail": "含3300万字符，可用于构建、发布和测试。"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "lovart",
-  "kind": "promo",
-  "title": "黑五会员早鸟活动",
-  "detail": "会员方案最高可享61%折扣，提前访问期间有效。"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "kling",
-  "kind": "promo",
-  "title": "首3个月35%折扣",
-  "detail": "Standard 首3月 $6.5/月，之后 $8.8/月；Pro $24/月，之后 $32.56/月；Premier $135/月，之后 $181.99/月；Ultra+ $402/月，之后 $544.99/月；一次性优惠，可随时取消。"
- },
- {
-  "t": "2026-11-27 06:43",
-  "id": "kling",
-  "kind": "promo",
-  "title": "年付限时优惠",
-  "detail": "年付方案享 50% 折扣。"
- },
- {
-  "t": "2026-11-27 06:43",
   "id": "kling",
   "kind": "promo",
   "title": "推荐码优惠",
@@ -2164,5 +2108,63 @@
   "kind": "promo",
   "title": "Manus 2.0 免费视频通行证",
   "detail": "每消费20美元获1个通行证，可生成1小时 MAGI-2 视频"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion用量限时优惠",
+  "detail": "Copilot Fusion 用量享 30% 折扣，截止 2026-12-31。"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月半价",
+  "detail": "首月 $11，之后 $22/月；可随时暂停或取消。"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创项目免费 12 个月",
+  "detail": "提供 3300 万字符额度，有效期 12 个月，可用于构建、发布和测试。"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "lovart",
+  "kind": "price",
+  "plan": "Pro",
+  "period": "year",
+  "from": "540 USD",
+  "to": "528 USD"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "圣诞会员优惠",
+  "detail": "会员方案最高51%折扣，另赠20个免费Sd2.5 Flash视频"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "Kling4.5最高5折",
+  "detail": "订阅用户使用 Kling 4.5 Preview 最高可享 50% 折扣"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0最高67%折扣",
+  "detail": "订阅用户使用 Kling Image 4.0 最高可享 67% 折扣"
+ },
+ {
+  "t": "2026-12-21 06:43",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费灵感额度",
+  "detail": "登录即可领取限时免费 Credits，仅限 Kling AI 平台"
  }
 ]
