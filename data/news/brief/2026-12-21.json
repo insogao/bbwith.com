@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-21",
+ "time": "2026-12-21 07:59",
+ "headline": "Claude 禁用于预训练，社区发起退订；GPT-6.3 发布",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 80,
+ "fact_check": [
+  "fix: OpenAI 发布 GPT-6.3 Astra 新模型 (删去“后续在 ChatGPT 哪些档位可用”一句，来源只报道发布模型，没有提到任何档位或上线范围。)",
+  "fix: Anthropic 限制 Claude 预训练，引发退订 (删去“普通用户的日常聊天不在这五类限制之列，但做模型研究的团队会直接受到约束”这类来源没有的边界推断，以及 take 中同样无依据的“普通聊天用户不必跟风”和“开源模型”说法。)",
+  "fix: Claude 订阅比 API 便宜，HN 热议替代用法 (来源只给出 954 分，没有 430 条评论这个数字，已删去。)",
+  "fix: Gemini 聊天标题曾实时泄露，修复耗时一个多月 (来源未说明发帖者身份，删去“一位研究者”的称谓，其余（赏金、一个多月修复、评论观点）都有依据。)"
+ ],
+ "items": [
+  {
+   "title": "OpenAI 发布 GPT-6.3 Astra 新模型",
+   "summary": "据 Mashable 报道，OpenAI 发布了 GPT-6.3 Astra 新模型。对读者来说，这是今天最值得留意的模型更新。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "OpenAI releases GPT-6.3 Astra - Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 限制 Claude 预训练，引发退订",
+   "summary": "Anthropic 表示，从下一代 Opus 开始，不允许外部用 Claude 从事大模型预训练数据、分词器、模型架构、优化器和扩展这五类工作。相关报道质疑，这究竟是在保护安全，还是在限制竞争对手；社区同时出现“Cancel Claude”退订活动。",
+   "take": "Hacker News 上有人号召取消订阅、改用中国模型；也有人认为厂商有权拒绝客户。另一类声音担心限制会把前沿能力留在内部和少数合作伙伴手里，让公共用户停在现有水平。",
+   "kind": "industry",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Cancel Claude and Keep AI Research Open",
+     "url": "https://dumpclaude.com/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "63 条评论",
+     "url": "https://news.ycombinator.com/item?id=50970379"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic Blocks 5 AI-Training Areas in Next Opus Model - shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDBxbFpwYVlQVXpZOThNM3dZZWR6RTZzQ0lfYVM0c0FOTWpyS0hFbTc5cTk0V0dBakVYNi1MOUpkZjFVYWo1WU9XSFI4S0N5SXh0ZnlmOU1xM002OFNFLWdUQ3pCVDBQREt2Y3NPeWhIRkhMVGFOSmNraXNBY0dKbDNaUHJ2NENGMHhDLQ?oc=5"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 订阅比 API 便宜，HN 热议替代用法",
+   "summary": "一篇题为《别付 Claude API 价格》的文章在 Hacker News 获得 954 分，讨论个人使用 Claude 时订阅与 API 的价差。对高频个人用户来说，订阅计划通常比按 API 计费更划算。",
+   "take": "评论中有用户称通过订阅调用可享受约 10–20 倍补贴，也有人直接推荐本地模型，或认为新版 Gemini 更便宜好用；还有人质疑成本图表与实际账单是否吻合。",
+   "kind": "pricing",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Don't pay Claude API rates",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "430 条评论",
+     "url": "https://news.ycombinator.com/item?id=50971112"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 语音 Skydive 上线，Plus 免费试用",
+   "summary": "OpenAI 的 Skydive 已在 iPhone 上可用，Windows 版也可使用；WSJ 将这一步视为 OpenAI 押注语音界面。ChatGPT Plus 用户在 1 月 2 日前可免费试用。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up - WIRED",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3NuX1pkSmpFYVhhdkh4NGpqOFFiSXhVTmhYU0Z3cVNVTm1XUk1Rc2VQaGphS2QzNVU3Zy1TLWEzdG4zTjZUb3JYeEVqTXd5MVF4WG9VNGxtbXNIdUh2YXUtWVh1eFhUQXJVb05MQ3NfN0xCMlN1TlowTjlpNEpmeXBWa2FXVHdLUmp4NmlNMUlsbGNwcms2d1FYaw?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "OpenAI Makes Pivotal Bet on Voice Interface - WSJ",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObGtPcUktOG5TNnl2UzEybW9XT0VQT0VUYzdScGFTZmVtNnVpSm1jRGFBY0pyQmlzajB3dTF2NG5ueHUzUW8wel9pRTRvNHBsSXpyREdGQzUtc0Y3ZkJHNjd0Rmo4Ny0zNzNteUFCeHpGTzVqTGtsUldHVGhubXotTUVnOW82V0RmSmtCNA?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Is OpenAI Skydive on Windows? Yes, and ChatGPT Plus users can try it free until January 2 - Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXBQZERBVHVQZFJDa2FyelZIUm1RY1lWY3IyV0pDT0xxTUpORGZIWGgxSXg1NEtKOHFhNmQ2WXgxc3hwTWRBRThKbHVfMEVlNmUyS3hwSUJVcC1QUGg5ZktCLUpia2MwQXZ2ZzFDbjVub2pheW9BZHlGakhuak5LekdBOTF6TWtFVktHZlB0S3NlODE3MFdpc1dYcmwzRUJQaVE?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 聊天标题曾实时泄露，修复耗时一个多月",
+   "summary": "有人在 Hacker News 上称拿到了所有人的 Gemini 聊天标题实时流，并向 Google 报告；相关讨论提到赏金为 31,337 美元，修复用了一个多月。聊天标题可能暴露用户隐私，漏洞后来已修复。",
+   "take": "Hacker News 评论主要批评修复拖了一个多月，认为这种隐私问题本应在审查中拦住；也有人认为赏金相对影响偏低。",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "96 条评论",
+     "url": "https://news.ycombinator.com/item?id=50980867"
+    }
+   ]
+  },
+  {
+   "title": "DeepSeek v4.1 无审查版上线，812 token/秒",
+   "summary": "compute.cheap 上架了无审查版 DeepSeek v4.1 1214 Flash，标称速度 812 token/s，最低充值 25 美元。对想低成本、高速使用去审查模型的用户，这是一个新选择。",
+   "take": "Hacker News 上有人对高速、无审查访问感兴趣，但担心无日志政策会招来滥用和监管压力，也质疑隐私条款展示和去审查版本可能增加幻觉；另有评论认为 25 美元起充挡住了轻度试用。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+     "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "225 条评论",
+     "url": "https://news.ycombinator.com/item?id=50972876"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT Plus/Pro 将按订阅里程碑送额度",
+   "summary": "测试目录称 OpenAI 正在准备名为 Persimmon 的忠诚度计划，ChatGPT Plus 和 Pro 用户达到订阅里程碑后可获额外积分。对会员来说，这是订阅达到一定阶段后多拿额度的机制。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "OpenAI prepares loyalty rewards for ChatGPT Plus and Pro",
+     "url": "https://www.testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro/"
+    }
+   ]
+  },
+  {
+   "title": "Google Antigravity 免费开放远程智能体",
+   "summary": "Google Antigravity 最新版本允许用户自定义界面主题，免费档也获得了 Remote Agents（远程智能体）。对免费用户来说，这是可以直接使用的功能扩展。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "9to5google.com",
+     "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+     "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/"
+    }
+   ]
+  }
+ ]
+}
