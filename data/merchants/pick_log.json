@@ -1553,5 +1553,101 @@
     "reason": "同为Super月卡但实付771元且标注“掉订阅不负责”，比678.48元且明确30天质保的G47687155更贵、条款更差。"
    }
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "chatgpt/plus",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "chatgpt/pro-200",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G95368608",
+    "shop": "老源头AI--可开发票可对公--量大谈价",
+    "total": 1048.56,
+    "reason": "Pro200(20x)30天直充本人账号，价1048.56在最低价15%内，质保30天且无到期后续费限制，付款人数较多。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "chatgpt/go",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G39767904",
+    "shop": "叮当猫ai 官方直充 有保障",
+    "total": 27.89,
+    "reason": "27.89元为最低价，月付Go充自己号，条款写明免费号可充、30天质保，且有保证金和付款记录，风险仅需到期后兑换。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G95705923",
+    "shop": "Ai小铺",
+    "total": 30.84,
+    "reason": "唯一明确为Google AI Pro单月代充且价格最低，说明写清约20天时长和24小时首兑质保，条款可追溯。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G28413957",
+    "shop": "秋九一AI直购",
+    "total": 205.6,
+    "reason": "官方卡充月付，说明明确30天质保掉订阅并按剩余天数退款，条款和售后路径最清楚。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "claude/max-5x",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-21",
+  "plan": "claude/max-20x",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G12509220",
+    "shop": "小河君ai",
+    "total": 1494.95,
+    "reason": "同档月付，价格最低且说明写明30天订阅质保、掉订阅按比例退款，保证金和付款人数也较好。"
+   }
+  ],
+  "dropped": [
+   {
+    "goods_no": "G74205573",
+    "reason": "与G12509220档位价格几乎相同但未体现明确质保和店铺信号，条款无优势且已有更好替代。"
+   }
+  ]
  }
 ]
