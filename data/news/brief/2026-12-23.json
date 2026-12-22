@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-23",
+ "time": "2026-12-23 07:59",
+ "headline": "Claude 5.6 进免费版，HN 安全拦截帖获 1670 分",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: Claude 5.6 上线，Sonnet 5.6 进免费版 (来源没有提到批处理版价格减半，而且 HN 标题也没有标明作者是 Simon Willison。因此我删去这两点，并把标题的归属改为 HN 帖子。)",
+  "fix: Claude 安全审查拦下正常任务，付费用户也被拒 (来源没有评论数，因此我删去“508 条评论”，其余内容都有来源依据。)",
+  "fix: Claude 用户讨论退订 Max，转向其他工具 (来源没有提供评论数，因此我删去“后者有 514 条评论”。)",
+  "fix: Claude Opus 5.6 默认留存数据，用户需留意 (来源只有 HN 帖子标题，没有“Anthropic 更新日志”这一出处，也没有评论数，因此我改正来源归属，并删去“465 条评论”。)",
+  "fix: Mistral 发布 Discovery，公开训练细节 (来源没有评论数，因此我删去“249 条评论”。)"
+ ],
+ "items": [
+  {
+   "title": "Claude 5.6 上线，Sonnet 5.6 进免费版",
+   "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，主打编程与设计；Sonnet 5.6 成为免费版 Claude 的默认模型，据 9to5Mac 报道，它在一项编程测试中的得分高于上一代 Opus。两个模型在 OpenRouter 上都与上一代同价：Opus 5.6 输入 4 美元、输出 20 美元每百万 token，Sonnet 5.6 为 2 美元和 10 美元。HN 上一篇文章的标题还暗示：能否使用新模型，取决于 Anthropic 是否允许。",
+   "take": "",
+   "kind": "model",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
+     "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/"
+    },
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Anthropic: Claude Opus 5.6",
+     "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+    },
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Anthropic: Claude Sonnet 5.6",
+     "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "111 条评论",
+     "url": "https://news.ycombinator.com/item?id=50999634"
+    }
+   ]
+  },
+  {
+   "title": "Claude 安全审查拦下正常任务，付费用户也被拒",
+   "summary": "有用户称花了 700 多美元，Claude 仍拒绝完成对其个人网站的 XSS 安全审计，除非启用专门的“Defense Access”权限；另有讨论称 Opus 5.6 的防护会拦住用户查自己的家族树。测试显示，Claude 新模型对日常编程请求几乎不拒绝，主要触发点是预训练语言模型这类请求。对普通用户来说，付费并不等于一定能把任务交给它做完。",
+   "take": "HN 上该帖获 1670 分，不少人批评付费后仍被安全策略挡住正常任务，认为限制过严；也有人表示自己通过 GitHub Copilot 用 Opus 做安全审计从未被拒，怀疑限制因产品入口而异，部分人因此考虑转向 Google 或中国模型。",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "508 条评论",
+     "url": "https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+     "url": "https://news.ycombinator.com/item?id=51000903"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "How often Claude Opus 5.6 refuses, and why",
+     "url": "https://news.sulat.com/2026/12/23/claude-refusal-rates/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 用户讨论退订 Max，转向其他工具",
+   "summary": "HN 上“取消 Anthropic Max 订阅”和“从 Claude Code 搬去哪”两个帖子分别获得 1249 分和 1251 分。这些讨论一方面反映部分用户不满 Anthropic 近期的做法，另一方面也成为用户互相交流替代工具的地方。",
+   "take": "评论里提到的替代方案有 Codex、Google Antigravity（配 Gemini Neon）、Mistral 的包月套餐和 pi 等；有人看重 Mistral 按月而非按周或 5 小时计费，也有人认为 Anthropic 若不尽快推出新模型，客户还会继续流失。",
+   "kind": "pricing",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Ask HN: Where did you move to from Claude Code",
+     "url": "https://news.ycombinator.com/item?id=51002896"
+    },
+    {
+     "name": "Hacker News",
+     "title": "I'm canceling my Anthropic Max subscription",
+     "url": "https://news.ycombinator.com/item?id=51002983"
+    }
+   ]
+  },
+  {
+   "title": "Claude Opus 5.6 默认留存数据，用户需留意",
+   "summary": "HN 上有帖子称 Claude Opus 5.6 默认要求保留用户数据。在工作和敏感资料场景使用 Claude 的用户需要留意这一默认设置，必要时主动调整；同期 HN 上“工作中是否还用 Claude”的提问也有 468 分的讨论热度。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Claude Opus 5.6 requires data retention by default",
+     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "266 条评论",
+     "url": "https://news.ycombinator.com/item?id=51009951"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Ask HN: Are you going to stop using Claude at work?",
+     "url": "https://news.ycombinator.com/item?id=51010756"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 对话可在 Office 里接着聊",
+   "summary": "OpenAI 更新 ChatGPT for Microsoft Office：在 iPhone 上开始的对话可以在 Mac 的 Word、Excel 或 PowerPoint 里继续，反过来也可以。经常在手机和电脑之间切换办公的用户不必重新交代上下文。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
+     "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/"
+    }
+   ]
+  },
+  {
+   "title": "Claude 可在手机和电脑上代你登录网站",
+   "summary": "Anthropic 为 iPhone 和 Mac 上的 Claude 及 Claude Duet 推出保存登录信息功能，任务需要登录网站时可直接使用你为该网站保存的账号密码。AppleInsider 提醒，虽然它能保存网站密码，但重要网站的密码最好不要交给它。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Claude can now sign in to websites for you on iPhone and Mac",
+     "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/"
+    },
+    {
+     "name": "Google News",
+     "title": "Don't let Claude save your website passwords even though it can - AppleInsider",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDd6SW0zWmJSTV9tS1pQNTdLWS1aRGFPYjNiQzFrVElCTE9yZ29qMGRZZWtheXNwQ09vdTBodFg0TnNMLS03Q3EtdVFSYkxya1BhdlZLRE45eGduTFktR2RibXRPM1RJc1BvUVBSNEFuZHFLYW1NM3VnSHdrYmI0WlRLT1gyTnlGUVY4V0tNVFhRLU9FQWJ5Vi1LNGJabmZTWnA2VlJMSWM?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Grok 机器人进 iMessage，支持群聊",
+   "summary": "Grok Bot 现在可以在苹果“信息”里直接私聊，也可以被拉进与朋友的群聊。对 iPhone 用户来说，不用单独打开 App 就能让 Grok 参与对话。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "Grok Bot comes to iMessage with support for group chats",
+     "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/"
+    }
+   ]
+  },
+  {
+   "title": "Mistral 发布 Discovery，公开训练细节",
+   "summary": "Mistral 发布面向科研人员的 Discovery，并公开支撑结果的方法、数据集和思考轨迹，还包括 Mistral Large 4 的训练报告，供研究者复现和扩展。",
+   "take": "HN 上该帖获 1220 分，多数评论看好 Mistral 在大厂之外找到差异化方向，称其为一步妙棋；也有人好奇它为何最近频繁出现在首页。",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "249 条评论",
+     "url": "https://news.ycombinator.com/item?id=51008586"
+    }
+   ]
+  }
+ ]
+}
