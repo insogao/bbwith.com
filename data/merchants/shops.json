@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T00:55+00:00",
+ "time": "2026-12-22T01:51+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
@@ -10,17 +10,6 @@
    "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "智汇云仓Ai-分销码：HAO16688",
    "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码"
-  },
-  {
-   "goods_no": "G39683201",
-   "plan": "chatgpt/pro-200",
-   "type": "topup",
-   "ok": false,
-   "missing": 2,
-   "why": "商品已下架",
-   "gone_since": "2026-12-21T08:42+00:00",
-   "shop": "AI官方源头(全网销量第一破万,可开发票,有平台保障）",
-   "title": "【可开发票】Pro 20x会员菲区 1个月30天会员直充自己号【同步官方售后】 带官方发票账单（1号1卡1付）"
   },
   {
    "goods_no": "G46449601",
@@ -49,7 +38,9 @@
    "url": "https://www.16688.com.cn/goods/G46449601",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G19014535",
@@ -81,7 +72,9 @@
    "url": "https://www.16688.com.cn/goods/G19014535",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G96586931",
@@ -97,7 +90,7 @@
    "plan": "grok/supergrok",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：该商户已关闭交易",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "AI即刻智联-代理马∶ok12",
    "title": "【旧版本】Gro-k-Super  30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票"
   },
@@ -132,7 +125,9 @@
    "url": "https://www.16688.com.cn/goods/G41075696",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G87336868",
@@ -161,7 +156,9 @@
    "url": "https://www.16688.com.cn/goods/G87336868",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G92514094",
@@ -190,7 +187,9 @@
    "url": "https://www.16688.com.cn/goods/G92514094",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G15797626",
@@ -229,7 +228,9 @@
    "url": "https://www.16688.com.cn/goods/G33640262",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G70554833",
@@ -259,7 +260,9 @@
    "url": "https://www.16688.com.cn/goods/G70554833",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G46006870",
@@ -297,7 +300,9 @@
    "url": "https://www.16688.com.cn/goods/G62963966",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G98350308",
@@ -336,7 +341,9 @@
    "url": "https://www.16688.com.cn/goods/G47687155",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G31165904",
@@ -369,7 +376,9 @@
    "url": "https://www.16688.com.cn/goods/G31165904",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G36580884",
@@ -398,7 +407,9 @@
    "url": "https://www.16688.com.cn/goods/G36580884",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G73095534",
@@ -430,7 +441,9 @@
    "url": "https://www.16688.com.cn/goods/G73095534",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G53931744",
@@ -472,7 +485,9 @@
    "url": "https://www.16688.com.cn/goods/G71286073",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G48247275",
@@ -510,7 +525,9 @@
    "url": "https://www.16688.com.cn/goods/G56710220",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G14666280",
@@ -539,7 +556,9 @@
    "url": "https://www.16688.com.cn/goods/G14666280",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-19T16:37+00:00"
+   "since": "2026-12-19T16:37+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G72580901",
@@ -588,7 +607,9 @@
    "url": "https://www.16688.com.cn/goods/G12416427",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G38317450",
@@ -614,7 +635,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "126人付款",
-   "shop_sales": "2437人付款",
+   "shop_sales": "2447人付款",
    "months": 2,
    "deposit": 7117,
    "region": "日本Osaka",
@@ -626,7 +647,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G71228437",
-   "checked": "2026-12-22T00:55+00:00",
+   "checked": "2026-12-22T01:51+00:00",
    "missing": 0,
    "since": "2026-12-17T01:48+00:00"
   },
@@ -655,7 +676,7 @@
    "in_stock": true,
    "sales": "1487人付款",
    "shop_sales": "1.2万+付款",
-   "months": 3,
+   "months": 4,
    "deposit": 20000,
    "region": "中国广西",
    "pays": [
@@ -665,7 +686,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G88583447",
-   "checked": "2026-12-22T00:55+00:00",
+   "checked": "2026-12-22T01:51+00:00",
    "missing": 0,
    "since": "2026-12-17T01:48+00:00"
   },
@@ -715,23 +736,48 @@
    "url": "https://www.16688.com.cn/goods/G95368608",
    "checked": "2026-12-22T00:55+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T00:55 的数据"
   },
   {
    "goods_no": "G39767904",
+   "ok": true,
    "plan": "chatgpt/go",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-21",
+   "shop_no": "S434117",
    "shop": "叮当猫ai 官方直充 有保障",
-   "title": "🔥 🔥 Gt.P— Go 🔥【埃及正价直充】 GO 1个月｜ 售后同步官方 充自己号｜带官方发票账单｜24H全自动秒充"
+   "title": "🔥 🔥 Gt.P— Go 🔥【埃及正价直充】 GO 1个月｜ 售后同步官方 充自己号｜带官方发票账单｜24H全自动秒充",
+   "price": 27.13,
+   "total": 27.89,
+   "stock": 21,
+   "manual": false,
+   "in_stock": true,
+   "sales": "20人付款",
+   "shop_sales": "1415人付款",
+   "months": 1,
+   "deposit": 100,
+   "region": "中国湖南",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "售后同步官方",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G39767904",
+   "checked": "2026-12-22T01:51+00:00",
+   "missing": 0,
+   "since": "2026-12-22T01:51+00:00"
   },
   {
    "goods_no": "G95705923",
    "plan": "google-ai/pro",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：商品已售罄",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "Ai小铺",
    "title": "Gemini Pro 单月CDK卡密 | 自助升级自己账号 (24H内首兑质保·自动发卡)"
   },
@@ -750,7 +796,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "1人付款",
-   "shop_sales": "654人付款",
+   "shop_sales": "655人付款",
    "months": 1,
    "deposit": 100,
    "region": "中国浙江",
@@ -761,7 +807,7 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G28413957",
-   "checked": "2026-12-22T00:55+00:00",
+   "checked": "2026-12-22T01:51+00:00",
    "missing": 0,
    "since": "2026-12-21T02:04+00:00"
   },
@@ -780,7 +826,7 @@
    "manual": false,
    "in_stock": true,
    "sales": "",
-   "shop_sales": "2375人付款",
+   "shop_sales": "2429人付款",
    "months": 3,
    "deposit": 5200,
    "region": "中国广东",
@@ -794,7 +840,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G12509220",
-   "checked": "2026-12-22T00:55+00:00",
+   "checked": "2026-12-22T01:51+00:00",
    "missing": 0,
    "since": "2026-12-21T02:04+00:00"
   }

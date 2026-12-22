@@ -1649,5 +1649,32 @@
     "reason": "与G12509220档位价格几乎相同但未体现明确质保和店铺信号，条款无优势且已有更好替代。"
    }
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "removed_gone": [
+   "G39683201"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "plan": "chatgpt/plus",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-22",
+  "plan": "chatgpt/go",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-22",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
