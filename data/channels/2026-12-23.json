@@ -1,0 +1,665 @@
+{
+ "date": "2026-12-23",
+ "time": "2026-12-23T04:39+08:00",
+ "source": "16688",
+ "currency": "CNY",
+ "usd_cny": 6.71205,
+ "listings_seen": 305,
+ "mode": "sample",
+ "plans": {
+  "google-ai/pro": {
+   "account-long": {
+    "count": 3,
+    "min": 121.66,
+    "p25": 121.66,
+    "median": 138.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "topup": {
+    "count": 2,
+    "min": 109.0,
+    "p25": 109.0,
+    "median": 129.5,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "us-ios": {
+      "count": 2,
+      "min": 109.0,
+      "p25": 109.0,
+      "median": 129.5,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "promo": {
+    "count": 1,
+    "min": 130.0,
+    "p25": 130.0,
+    "median": 130.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "claude/max-5x": {
+   "account-short": {
+    "count": 7,
+    "min": 1200.0,
+    "p25": 1250.0,
+    "median": 1400.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "topup": {
+    "count": 13,
+    "min": 750.0,
+    "p25": 819.0,
+    "median": 849.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "us-ios": {
+      "count": 9,
+      "min": 750.0,
+      "p25": 799.0,
+      "median": 830.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "other": {
+      "count": 4,
+      "min": 819.0,
+      "p25": 849.0,
+      "median": 1024.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "account-long": {
+    "count": 1,
+    "min": 1180.0,
+    "p25": 1180.0,
+    "median": 1180.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "chatgpt/pro-500": {
+   "topup": {
+    "count": 16,
+    "min": 2930.0,
+    "p25": 3050.0,
+    "median": 3100.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "other": {
+      "count": 9,
+      "min": 2950.0,
+      "p25": 3050.0,
+      "median": 3100.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "cl": {
+      "count": 3,
+      "min": 2930.0,
+      "p25": 2930.0,
+      "median": 3200.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "ph": {
+      "count": 3,
+      "min": 2988.0,
+      "p25": 2988.0,
+      "median": 3100.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "eg": {
+      "count": 1,
+      "min": 3050.0,
+      "p25": 3050.0,
+      "median": 3050.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 2,
+    "min": 1550.0,
+    "p25": 1550.0,
+    "median": 1925.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "shared": {
+    "count": 1,
+    "min": 1600.0,
+    "p25": 1600.0,
+    "median": 1600.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "promo": {
+    "count": 1,
+    "min": 2930.0,
+    "p25": 2930.0,
+    "median": 2930.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "grok/plus": {
+   "topup": {
+    "count": 11,
+    "min": 50.0,
+    "p25": 52.0,
+    "median": 64.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "us-ios": {
+      "count": 4,
+      "min": 51.0,
+      "p25": 52.0,
+      "median": 57.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "other": {
+      "count": 7,
+      "min": 50.0,
+      "p25": 64.0,
+      "median": 65.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "account-long": {
+    "count": 1,
+    "min": 85.0,
+    "p25": 85.0,
+    "median": 85.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "chatgpt/plus": {
+   "topup": {
+    "count": 20,
+    "min": 107.0,
+    "p25": 110.0,
+    "median": 123.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "ph": {
+      "count": 7,
+      "min": 107.0,
+      "p25": 107.0,
+      "median": 115.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "us-ios": {
+      "count": 8,
+      "min": 108.0,
+      "p25": 125.0,
+      "median": 126.5,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "other": {
+      "count": 5,
+      "min": 108.99,
+      "p25": 110.0,
+      "median": 135.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "account-long": {
+    "count": 11,
+    "min": 55.0,
+    "p25": 62.0,
+    "median": 70.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 3,
+    "min": 42.77,
+    "p25": 42.77,
+    "median": 55.0,
+    "sales": 0,
+    "trimmed": 1,
+    "no_guarantee": 0
+   },
+   "shared": {
+    "count": 3,
+    "min": 39.5,
+    "p25": 39.5,
+    "median": 50.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "promo": {
+    "count": 9,
+    "min": 59.0,
+    "p25": 66.0,
+    "median": 95.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "claude/max-20x": {
+   "topup": {
+    "count": 10,
+    "min": 1529.0,
+    "p25": 1600.0,
+    "median": 1690.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "us-ios": {
+      "count": 6,
+      "min": 1529.0,
+      "p25": 1600.0,
+      "median": 1625.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "other": {
+      "count": 4,
+      "min": 1680.0,
+      "p25": 1700.0,
+      "median": 1740.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "account-long": {
+    "count": 1,
+    "min": 2130.0,
+    "p25": 2130.0,
+    "median": 2130.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 4,
+    "min": 2100.0,
+    "p25": 2200.0,
+    "median": 2275.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "claude/pro": {
+   "shared": {
+    "count": 2,
+    "min": 66.66,
+    "p25": 66.66,
+    "median": 132.76999999999998,
+    "sales": 0,
+    "trimmed": 1,
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 5,
+    "min": 240.0,
+    "p25": 245.0,
+    "median": 339.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 3
+   },
+   "topup": {
+    "count": 7,
+    "min": 145.0,
+    "p25": 149.0,
+    "median": 160.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "us-ios": {
+      "count": 3,
+      "min": 145.0,
+      "p25": 145.0,
+      "median": 160.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "other": {
+      "count": 4,
+      "min": 149.0,
+      "p25": 159.0,
+      "median": 172.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 6
+   },
+   "account-long": {
+    "count": 1,
+    "min": 279.0,
+    "p25": 279.0,
+    "median": 279.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "chatgpt/go": {
+   "topup": {
+    "count": 19,
+    "min": 27.0,
+    "p25": 30.0,
+    "median": 34.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "other": {
+      "count": 10,
+      "min": 27.0,
+      "p25": 29.99,
+      "median": 34.5,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "ph": {
+      "count": 4,
+      "min": 31.79,
+      "p25": 34.0,
+      "median": 35.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "eg": {
+      "count": 5,
+      "min": 28.98,
+      "p25": 30.0,
+      "median": 33.9,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   }
+  },
+  "chatgpt/pro-200": {
+   "topup": {
+    "count": 20,
+    "min": 985.0,
+    "p25": 1020.0,
+    "median": 1052.5,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "ph": {
+      "count": 6,
+      "min": 985.0,
+      "p25": 1000.0,
+      "median": 1010.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "other": {
+      "count": 12,
+      "min": 991.9,
+      "p25": 1040.0,
+      "median": 1059.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "us-ios": {
+      "count": 2,
+      "min": 1250.0,
+      "p25": 1250.0,
+      "median": 1485.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "account-long": {
+    "count": 2,
+    "min": 1010.0,
+    "p25": 1010.0,
+    "median": 1010.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "promo": {
+    "count": 3,
+    "min": 961.0,
+    "p25": 961.0,
+    "median": 970.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 4,
+    "min": 970.0,
+    "p25": 1100.0,
+    "median": 1104.5,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "chatgpt/team": {
+   "seat": {
+    "count": 7,
+    "min": 35.0,
+    "p25": 45.0,
+    "median": 95.0,
+    "sales": 0,
+    "trimmed": 5,
+    "no_guarantee": 0
+   }
+  },
+  "chatgpt/pro-100": {
+   "account-short": {
+    "count": 3,
+    "min": 610.0,
+    "p25": 610.0,
+    "median": 640.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "account-long": {
+    "count": 2,
+    "min": 600.0,
+    "p25": 600.0,
+    "median": 625.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "topup": {
+    "count": 18,
+    "min": 580.0,
+    "p25": 620.0,
+    "median": 640.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "other": {
+      "count": 6,
+      "min": 580.0,
+      "p25": 600.0,
+      "median": 619.5,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "us-ios": {
+      "count": 2,
+      "min": 620.0,
+      "p25": 620.0,
+      "median": 655.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "ph": {
+      "count": 6,
+      "min": 635.0,
+      "p25": 640.0,
+      "median": 647.5,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "eg": {
+      "count": 3,
+      "min": 620.0,
+      "p25": 620.0,
+      "median": 630.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "cl": {
+      "count": 1,
+      "min": 640.0,
+      "p25": 640.0,
+      "median": 640.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "promo": {
+    "count": 4,
+    "min": 608.0,
+    "p25": 620.0,
+    "median": 635.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "grok/supergrok": {
+   "topup": {
+    "count": 8,
+    "min": 200.0,
+    "p25": 209.0,
+    "median": 460.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "other": {
+      "count": 6,
+      "min": 200.0,
+      "p25": 209.0,
+      "median": 460.0,
+      "sales": 0,
+      "trimmed": 0
+     },
+     "us-ios": {
+      "count": 2,
+      "min": 200.0,
+      "p25": 200.0,
+      "median": 430.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   },
+   "promo": {
+    "count": 4,
+    "min": 125.0,
+    "p25": 250.0,
+    "median": 305.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   },
+   "account-short": {
+    "count": 1,
+    "min": 55.0,
+    "p25": 55.0,
+    "median": 55.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "google-ai/ultra": {
+   "topup": {
+    "count": 3,
+    "min": 480.0,
+    "p25": 480.0,
+    "median": 700.0,
+    "sales": 0,
+    "trimmed": 0,
+    "routes": {
+     "us-ios": {
+      "count": 3,
+      "min": 480.0,
+      "p25": 480.0,
+      "median": 700.0,
+      "sales": 0,
+      "trimmed": 0
+     }
+    },
+    "no_guarantee": 0
+   }
+  },
+  "cursor/ultra": {
+   "account-long": {
+    "count": 1,
+    "min": 1110.0,
+    "p25": 1110.0,
+    "median": 1110.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  },
+  "claude/team": {
+   "seat": {
+    "count": 1,
+    "min": 1150.0,
+    "p25": 1150.0,
+    "median": 1150.0,
+    "sales": 0,
+    "trimmed": 0,
+    "no_guarantee": 0
+   }
+  }
+ }
+}
