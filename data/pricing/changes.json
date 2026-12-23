@@ -1,95 +1,6 @@
 [
  {
   "t": "2026-11-30 06:43",
-  "id": "copilot",
-  "kind": "promo",
-  "title": "Fusion 用量七折",
-  "detail": "Copilot Fusion 用量享 30% 折扣，截止 2026-12-31。"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Pro",
-  "period": "month",
-  "from": "10 USD",
-  "to": "8 GBP"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Pro",
-  "period": "year",
-  "from": "67.2 USD",
-  "to": "50.4 GBP"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Premier",
-  "period": "month",
-  "from": "30 USD",
-  "to": "22 GBP"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Premier",
-  "period": "year",
-  "from": "201.6 USD",
-  "to": "151.2 GBP"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Platinum",
-  "period": "month",
-  "from": "120 USD",
-  "to": "90 GBP"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "suno",
-  "kind": "price",
-  "plan": "Platinum",
-  "period": "year",
-  "from": "840 USD",
-  "to": "630 GBP"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "黑五最高 55% 折扣",
-  "detail": "适用于 ElevenCreative 付费方案"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Creator 黑五首年特价",
-  "detail": "首年 99 美元，之后 220 美元/年"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Pro 黑五首年特价",
-  "detail": "首年 445.50 美元，之后 990 美元/年"
- },
- {
-  "t": "2026-11-30 06:43",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "初创免费 12 个月",
-  "detail": "含 3300 万字符，用于构建、发布和测试"
- },
- {
-  "t": "2026-11-30 06:43",
   "id": "lovart",
   "kind": "promo",
   "title": "黑五限时折扣",
@@ -2184,5 +2095,82 @@
   "kind": "promo",
   "title": "限时加赠视频通行证",
   "detail": "Pro 赠 1 个、Max 赠 10 个 MAGI-2 名额"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "grok",
+  "kind": "promo",
+  "title": "Premium 免费试用",
+  "detail": "前 14 天 $0，之后 $30/月"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月$1",
+  "detail": "首月支付 $1，之后按 $6/月续费"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月5折",
+  "detail": "首月 $11，之后 $22/月"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创项目免费12个月",
+  "detail": "提供 3300 万字符额度，有效期 12 个月"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "圣诞会员折扣",
+  "detail": "Starter/Basic 减 16%，Pro 减 51%，Ultimate 减 45%"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "限时赠20个视频",
+  "detail": "Sd2.5 Flash 视频免费生成额度，限 Pro 与 Ultimate 会员"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "Standard 首月7折",
+  "detail": "首月 $6.99（原价 $10），之后 $8.8/月；仅首次购买可用一次，可随时取消。"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "Pro 首月7折",
+  "detail": "首月 $25.99（原价 $37），之后 $32.56/月；仅首次购买可用一次，可随时取消。"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "Premier 首月7折",
+  "detail": "首月 $144.99（原价 $207），之后 $181.99/月；仅首次购买可用一次，可随时取消。"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "Ultra+ 首月7折",
+  "detail": "首月 $432.99（原价 $619），之后 $544.99/月；仅首次购买可用一次，可随时取消。"
+ },
+ {
+  "t": "2026-12-24 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级加10%",
+  "detail": "输入推荐码升级可享 +10%。"
  }
 ]
