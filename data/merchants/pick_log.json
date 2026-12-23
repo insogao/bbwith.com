@@ -1676,5 +1676,95 @@
   "full": true,
   "picked": [],
   "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "chatgpt/plus",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "chatgpt/pro-200",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G48143491",
+    "shop": "野马AI对接yema666",
+    "total": 992.02,
+    "reason": "价格最低，30天订阅质保、掉订阅按天退差价且可开票，销量高；虽封号不保并有到期后充值限制，但价格与退款路径明确。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "chatgpt/pro-100",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G39999293",
+    "shop": "AI-Club会员订阅源头",
+    "total": 610.92,
+    "reason": "OpenAI Pro100 5x月付代充，价格接近候选最低，保证金1.88万且付款1万+，掉订阅按剩余天数退款的路径写得最清楚。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "chatgpt/go",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G74933292",
+    "shop": "Melody Ai超市",
+    "total": 153.17,
+    "reason": "价格153.17元仅比最低价贵约2.8%，有质保且掉订阅按使用天数退款，退款路径相对明确，虽有限制较多但比同类低价条款更可比较。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "grok/supergrok",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G52440773",
+    "shop": "小久",
+    "total": 678.48,
+    "reason": "Super 15x 月付代充，价格最低且为卡密自助充值，说明写明30天掉订阅质保及封号不售后。"
+   },
+   {
+    "goods_no": "G63766096",
+    "shop": "派大星（9000人群）",
+    "total": 771.0,
+    "reason": "同为 Super 15x 月付，价格高约13.6%仍在15%内，有2万元保证金、明确30天质保，店铺信号更强。"
+   }
+  ],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-23",
+  "plan": "claude/max-5x",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]

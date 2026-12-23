@@ -1,42 +1,132 @@
 {
- "time": "2026-12-22T20:39+00:00",
+ "time": "2026-12-23T01:53+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
    "goods_no": "G42288503",
+   "ok": true,
    "plan": "chatgpt/plus",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-03",
+   "shop_no": "S734258",
    "shop": "智汇云仓Ai-分销码：HAO16688",
-   "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码"
+   "title": "【官方正价充值】菲区plus/质保订阅30天/售后稳定/充值自己号码",
+   "price": 105.5,
+   "total": 108.45,
+   "stock": 376,
+   "manual": false,
+   "in_stock": true,
+   "sales": "8255人付款",
+   "shop_sales": "7587人付款",
+   "months": 2,
+   "deposit": 200,
+   "region": "中国陕西",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G42288503",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G46449601",
+   "ok": true,
    "plan": "chatgpt/go",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-03",
+   "shop_no": "S677698",
    "shop": "大个儿---欢迎分销--对接：97dg",
-   "title": "【Go会员官方直冲】（质保一个月订阅）带官方发票账单 充值个人账号---24小时全自动充值"
+   "title": "【Go会员官方直冲】（质保一个月订阅）带官方发票账单 充值个人账号---24小时全自动充值",
+   "price": 27,
+   "total": 27.76,
+   "stock": 2,
+   "manual": false,
+   "in_stock": true,
+   "sales": "1155人付款",
+   "shop_sales": "1.6万+付款",
+   "months": 3,
+   "deposit": 1500,
+   "region": "中国山东",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G46449601",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G19014535",
+   "ok": true,
    "plan": "google-ai/pro",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
-   "shop": "派大星（8000人群）",
-   "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】"
+   "added": "2026-12-03",
+   "shop_no": "S343514",
+   "shop": "派大星（9000人群）",
+   "title": "【IOS渠道】Gemini Google AI Pro 20刀 月卡【质保订阅30天】",
+   "price": 109,
+   "total": 112.05,
+   "stock": 78,
+   "manual": false,
+   "in_stock": true,
+   "sales": "919人付款",
+   "shop_sales": "1.2万+付款",
+   "months": 4,
+   "deposit": 20000,
+   "region": "中国广东",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "可能不到账"
+   ],
+   "url": "https://www.16688.com.cn/goods/G19014535",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G96586931",
+   "ok": true,
    "plan": "claude/pro",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-03",
+   "shop_no": "S849558",
    "shop": "Melody Ai超市",
-   "title": "Claude pro【官方直充｜月卡｜质保30天订阅】"
+   "title": "Claude pro【官方直充｜月卡｜质保30天订阅】",
+   "price": 159,
+   "total": 163.45,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "",
+   "shop_sales": "3人付款",
+   "months": 1,
+   "deposit": 0,
+   "region": "中国浙江",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "可能不到账",
+    "不到账要自己找苹果退款",
+    "可能要过 KYC 身份验证",
+    "新注册账号不建议充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G96586931",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G96072538",
@@ -49,21 +139,65 @@
   },
   {
    "goods_no": "G41075696",
+   "ok": true,
    "plan": "claude/max-5x",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-03",
+   "shop_no": "S662124",
    "shop": "云洲AI",
-   "title": "Claude Max 5x IOS代充（质保订阅）人工发货"
+   "title": "Claude Max 5x IOS代充（质保订阅）人工发货",
+   "price": 770,
+   "total": 791.56,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "",
+   "shop_sales": "",
+   "months": 2,
+   "deposit": 0,
+   "region": "中国上海",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "有质保，未写天数",
+   "risks": [
+    "可能不到账",
+    "可能要过 KYC 身份验证",
+    "新注册账号不建议充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G41075696",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G87336868",
+   "ok": true,
    "plan": "claude/max-5x",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-03",
+   "shop_no": "S862261",
    "shop": "与世隔绝的AI店铺",
-   "title": "Claude 5X【质保订阅】卡付代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）"
+   "title": "Claude 5X【质保订阅】卡付代充【虚拟卡，仅老号可用】——封号官方退款可按比例退款（需预定，急单不接！！）",
+   "price": 819,
+   "total": 841.93,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "1人付款",
+   "shop_sales": "1125人付款",
+   "months": 2,
+   "deposit": 2000,
+   "region": "中国浙江",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "有质保，未写天数",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G87336868",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G92514094",
@@ -90,18 +224,41 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G92514094",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-21T02:04+00:00"
   },
   {
    "goods_no": "G15797626",
+   "ok": true,
    "plan": "claude/max-20x",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-03",
+   "shop_no": "S962873",
    "shop": "壹号铺",
-   "title": "Claude 20X 代充【 正规订阅，非违规低价号】质保订阅30天"
+   "title": "Claude 20X 代充【 正规订阅，非违规低价号】质保订阅30天",
+   "price": 1700,
+   "total": 1747.6,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "",
+   "shop_sales": "",
+   "months": 3,
+   "deposit": 0,
+   "region": "中国广东",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "可能要过 KYC 身份验证"
+   ],
+   "url": "https://www.16688.com.cn/goods/G15797626",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G33640262",
@@ -114,7 +271,7 @@
    "title": "【官方直充】G_PT Plus 月卡|菲区正规|卡付自助充值卡密 一个月（质保订阅）",
    "price": 106.99,
    "total": 109.99,
-   "stock": 424,
+   "stock": 399,
    "manual": false,
    "in_stock": true,
    "sales": "1.5万+付款",
@@ -129,7 +286,7 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G33640262",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-21T02:04+00:00"
   },
@@ -161,16 +318,38 @@
    "url": "https://www.16688.com.cn/goods/G70554833",
    "checked": "2026-12-22T20:39+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
   },
   {
    "goods_no": "G46006870",
+   "ok": true,
    "plan": "chatgpt/go",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-07",
+   "shop_no": "S733219",
    "shop": "Ai星辰、Ai源头、全自动24小时兑换",
-   "title": "【埃及区官充】Codex GO 月卡代充｜质保30天｜新开/续费均可｜自动发货"
+   "title": "【埃及区官充】Codex GO 月卡代充｜质保30天｜新开/续费均可｜自动发货",
+   "price": 30,
+   "total": 30.84,
+   "stock": 92,
+   "manual": false,
+   "in_stock": true,
+   "sales": "193人付款",
+   "shop_sales": "1614人付款",
+   "months": 2,
+   "deposit": 0,
+   "region": "中国河南",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G46006870",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G62963966",
@@ -197,7 +376,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G62963966",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-21T02:04+00:00"
   },
@@ -227,27 +406,72 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G98350308",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-22T20:39+00:00"
   },
   {
    "goods_no": "G47687155",
+   "ok": true,
    "plan": "grok/supergrok",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-07",
+   "shop_no": "S443412",
    "shop": "秋九一AI直购",
-   "title": "【官方充值】G。rok Super 卡充CDK 一个月（质保订阅）"
+   "title": "【官方充值】G。rok Super 卡充CDK 一个月（质保订阅）",
+   "price": 660,
+   "total": 678.48,
+   "stock": 20,
+   "manual": false,
+   "in_stock": true,
+   "sales": "",
+   "shop_sales": "693人付款",
+   "months": 1,
+   "deposit": 100,
+   "region": "中国浙江",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "有质保，未写天数",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G47687155",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G31165904",
+   "ok": true,
    "plan": "claude/max-5x",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-08",
+   "shop_no": "S209643",
    "shop": "👑XAI店铺（全品类✨超市）🔥",
-   "title": "Claude Max 5X 充值月卡 (美区卡付)"
+   "title": "Claude Max 5X 充值月卡 (美区卡付)",
+   "price": 830,
+   "total": 853.24,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "1人付款",
+   "shop_sales": "2939人付款",
+   "months": 2,
+   "deposit": 1050,
+   "region": "中国天津",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "没写质保",
+   "risks": [
+    "可能要过 KYC 身份验证",
+    "封号不赔"
+   ],
+   "url": "https://www.16688.com.cn/goods/G31165904",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G36580884",
@@ -260,30 +484,100 @@
   },
   {
    "goods_no": "G73095534",
+   "ok": true,
    "plan": "claude/pro",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-14",
+   "shop_no": "S774667",
    "shop": "似梦AI",
-   "title": "【官方美卡充值】Claude Pro"
+   "title": "【官方美卡充值】Claude Pro",
+   "price": 185,
+   "total": 190.18,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "3人付款",
+   "shop_sales": "125人付款",
+   "months": 3,
+   "deposit": 1000,
+   "region": "中国新疆",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "没写质保",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G73095534",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G53931744",
+   "ok": true,
    "plan": "claude/max-5x",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-14",
+   "shop_no": "S774667",
    "shop": "似梦AI",
-   "title": "【官方美卡充值】Claude Max 5x"
+   "title": "【官方美卡充值】Claude Max 5x",
+   "price": 849,
+   "total": 872.77,
+   "stock": null,
+   "manual": true,
+   "in_stock": true,
+   "sales": "1人付款",
+   "shop_sales": "125人付款",
+   "months": 3,
+   "deposit": 1000,
+   "region": "中国新疆",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "没写质保",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G53931744",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G71286073",
+   "ok": true,
    "plan": "claude/max-20x",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-14",
+   "shop_no": "S103573",
    "shop": "AI一手源头",
-   "title": "【美区官网卡充】Claude Ultra Max20x 200刀 美区官网正规订阅代充  质保订阅  仅限有账单记录的Max老账号续费"
+   "title": "【美区官网卡充】Claude Ultra Max20x 200刀 美区官网正规订阅代充  质保订阅  仅限有账单记录的Max老账号续费",
+   "price": 1600,
+   "total": 1644.8,
+   "stock": 45,
+   "manual": false,
+   "in_stock": true,
+   "sales": "",
+   "shop_sales": "",
+   "months": 3,
+   "deposit": 1000,
+   "region": "中国广东",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "有质保，未写天数",
+   "risks": [
+    "可能要过 KYC 身份验证",
+    "封号不赔",
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G71286073",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G48247275",
@@ -313,7 +607,7 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G48247275",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-22T20:39+00:00"
   },
@@ -331,7 +625,7 @@
    "plan": "chatgpt/pro-200",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：商品已售罄",
    "shop": "大个儿---欢迎分销--对接：97dg",
    "title": "Pro200刀 官方充值月卡(质保一个月) 24小时全自动正规卡充值 直冲个人账号 -全自动发货-可开票-可自助升级高等级套餐"
   },
@@ -361,7 +655,7 @@
    "warranty": "有质保，未写天数",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G72580901",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-22T20:39+00:00"
   },
@@ -392,45 +686,135 @@
     "会员到期后才能充"
    ],
    "url": "https://www.16688.com.cn/goods/G45286054",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-22T20:39+00:00"
   },
   {
    "goods_no": "G12416427",
+   "ok": true,
    "plan": "claude/max-5x",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-16",
+   "shop_no": "S974686",
    "shop": "小久",
-   "title": "【卡冲官方充值】Claude max5x （质保订阅）"
+   "title": "【卡冲官方充值】Claude max5x （质保订阅）",
+   "price": 720,
+   "total": 740.16,
+   "stock": 36,
+   "manual": false,
+   "in_stock": true,
+   "sales": "214人付款",
+   "shop_sales": "1.5万+付款",
+   "months": 3,
+   "deposit": 100,
+   "region": "中国广东",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "有质保，未写天数",
+   "risks": [
+    "封号不赔"
+   ],
+   "url": "https://www.16688.com.cn/goods/G12416427",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G38317450",
+   "ok": true,
    "plan": "chatgpt/pro-200",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-17",
+   "shop_no": "S335317",
    "shop": "AI源头批发｜源头代充｜可开发票",
-   "title": "🔥【官网正价直充】Pro200 Pro20x 200刀【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus"
+   "title": "🔥【官网正价直充】Pro200 Pro20x 200刀【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票支持续费】Codex支持未用卡密退款plus",
+   "price": 994.5,
+   "total": 1022.35,
+   "stock": 17,
+   "manual": false,
+   "in_stock": true,
+   "sales": "156人付款",
+   "shop_sales": "1500人付款",
+   "months": 2,
+   "deposit": 1000,
+   "region": "日本Osaka",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G38317450",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G71228437",
+   "ok": true,
    "plan": "chatgpt/pro-200",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-17",
+   "shop_no": "S556321",
    "shop": "Ai源头订阅（可开发票，有平台保障，源头直供）",
-   "title": "🔥🔥🔥【开票快，支持续费】GP,T Codex Pro200充值套餐【Pro20x】【质保订阅30天】【官方直充】【充值到自己的号】【一卡一绑】【未使用卡密支持销毁售后】plus"
+   "title": "🔥🔥🔥【开票快，支持续费】GP,T Codex Pro200充值套餐【Pro20x】【质保订阅30天】【官方直充】【充值到自己的号】【一卡一绑】【未使用卡密支持销毁售后】plus",
+   "price": 1020,
+   "total": 1048.56,
+   "stock": 38,
+   "manual": false,
+   "in_stock": true,
+   "sales": "132人付款",
+   "shop_sales": "2636人付款",
+   "months": 2,
+   "deposit": 7117,
+   "region": "中国山东",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G71228437",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G13829858",
+   "ok": true,
    "plan": "chatgpt/pro-100",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-17",
+   "shop_no": "S166169",
    "shop": "AI咕咕嘎嘎【直充源头】【对公 合同 开票 质保一条龙服务】 售后群：1136189788 【万人群售后群】",
-   "title": "【美区IOS】JPT Codex Pro 5X 100美元月卡 官方充值 【质保30天】可开票^@【pro5x】"
+   "title": "【美区IOS】JPT Codex Pro 5X 100美元月卡 官方充值 【质保30天】可开票^@【pro5x】",
+   "price": 605,
+   "total": 621.94,
+   "stock": 57,
+   "manual": false,
+   "in_stock": true,
+   "sales": "3410人付款",
+   "shop_sales": "4851人付款",
+   "months": 3,
+   "deposit": 6999,
+   "region": "中国山东",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "封号不赔",
+    "掉订阅不负责"
+   ],
+   "url": "https://www.16688.com.cn/goods/G13829858",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G88583447",
@@ -443,10 +827,10 @@
    "title": "【IOS美】G Pro 5x 100刀会员 官充 月卡【质保订阅30天】",
    "price": 630,
    "total": 647.64,
-   "stock": 2,
+   "stock": 1,
    "manual": false,
    "in_stock": true,
-   "sales": "1497人付款",
+   "sales": "1498人付款",
    "shop_sales": "1.2万+付款",
    "months": 4,
    "deposit": 20000,
@@ -458,7 +842,7 @@
    "warranty": "质保 30 天",
    "risks": [],
    "url": "https://www.16688.com.cn/goods/G88583447",
-   "checked": "2026-12-22T20:39+00:00",
+   "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
    "since": "2026-12-17T01:48+00:00"
   },
@@ -491,16 +875,40 @@
    "url": "https://www.16688.com.cn/goods/G82002994",
    "checked": "2026-12-22T20:39+00:00",
    "missing": 0,
-   "since": "2026-12-22T20:39+00:00"
+   "since": "2026-12-22T20:39+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
   },
   {
    "goods_no": "G25034038",
+   "ok": true,
    "plan": "chatgpt/plus",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-20",
+   "shop_no": "S335317",
    "shop": "AI源头批发｜源头代充｜可开发票",
-   "title": "🔥【官网正价直充】Plus会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】支持未用卡密退款Codex"
+   "title": "🔥【官网正价直充】Plus会员【官方直充】✅【质保订阅30天】✅【售后同步官方】【带官方账单】【正规卡充值】🟢【可开票】支持未用卡密退款Codex",
+   "price": 118.9,
+   "total": 122.23,
+   "stock": 528,
+   "manual": false,
+   "in_stock": true,
+   "sales": "3369人付款",
+   "shop_sales": "1500人付款",
+   "months": 2,
+   "deposit": 1000,
+   "region": "日本Osaka",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G25034038",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G95368608",
@@ -530,16 +938,41 @@
    "url": "https://www.16688.com.cn/goods/G95368608",
    "checked": "2026-12-22T20:39+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
   },
   {
    "goods_no": "G39767904",
+   "ok": true,
    "plan": "chatgpt/go",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-21",
+   "shop_no": "S434117",
    "shop": "叮当猫ai 官方直充 有保障",
-   "title": "🔥 🔥 Gt.P— Go 🔥【埃及正价直充】 GO 1个月｜ 售后同步官方 充自己号｜带官方发票账单｜24H全自动秒充"
+   "title": "🔥 🔥 Gt.P— Go 🔥【埃及正价直充】 GO 1个月｜ 售后同步官方 充自己号｜带官方发票账单｜24H全自动秒充",
+   "price": 27.13,
+   "total": 27.89,
+   "stock": 15,
+   "manual": false,
+   "in_stock": true,
+   "sales": "26人付款",
+   "shop_sales": "2040人付款",
+   "months": 1,
+   "deposit": 100,
+   "region": "中国湖南",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "售后同步官方",
+   "risks": [
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G39767904",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G95705923",
@@ -552,12 +985,33 @@
   },
   {
    "goods_no": "G28413957",
+   "ok": true,
    "plan": "grok/supergrok",
    "type": "topup",
-   "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "added": "2026-12-21",
+   "shop_no": "S443412",
    "shop": "秋九一AI直购",
-   "title": "【官方充值】G。rok Premium 卡充CDK 一个月（质保订阅）"
+   "title": "【官方充值】G。rok Premium 卡充CDK 一个月（质保订阅）",
+   "price": 200,
+   "total": 205.6,
+   "stock": 19,
+   "manual": false,
+   "in_stock": true,
+   "sales": "1人付款",
+   "shop_sales": "693人付款",
+   "months": 1,
+   "deposit": 100,
+   "region": "中国浙江",
+   "pays": [
+    "alipay",
+    "wxpay"
+   ],
+   "warranty": "有质保，未写天数",
+   "risks": [],
+   "url": "https://www.16688.com.cn/goods/G28413957",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
   },
   {
    "goods_no": "G12509220",
@@ -590,7 +1044,100 @@
    "url": "https://www.16688.com.cn/goods/G12509220",
    "checked": "2026-12-22T20:39+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
+  },
+  {
+   "goods_no": "G48143491",
+   "plan": "chatgpt/pro-200",
+   "type": "topup",
+   "ok": false,
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "shop": "",
+   "title": ""
+  },
+  {
+   "goods_no": "G39999293",
+   "ok": true,
+   "plan": "chatgpt/pro-100",
+   "type": "topup",
+   "added": "2026-12-23",
+   "shop_no": "S624028",
+   "shop": "AI-Club会员订阅源头",
+   "title": "GP【保证金两万有保障可开票】OpenAI Pro100 5x  🇨🇱智利正价CDK秒冲🔥24小时自助充值🔥【质保订阅30天带账单】",
+   "price": 594.28,
+   "total": 610.92,
+   "stock": 21,
+   "manual": false,
+   "in_stock": true,
+   "sales": "1453人付款",
+   "shop_sales": "1万+付款",
+   "months": 2,
+   "deposit": 18888,
+   "region": "德国Bavaria",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "质保 30 天",
+   "risks": [
+    "可能要过 KYC 身份验证",
+    "封号不赔",
+    "会员到期后才能充"
+   ],
+   "url": "https://www.16688.com.cn/goods/G39999293",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
+  },
+  {
+   "goods_no": "G74933292",
+   "plan": "claude/pro",
+   "type": "topup",
+   "ok": false,
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "shop": "",
+   "title": ""
+  },
+  {
+   "goods_no": "G52440773",
+   "ok": true,
+   "plan": "grok/supergrok",
+   "type": "topup",
+   "added": "2026-12-23",
+   "shop_no": "S974686",
+   "shop": "小久",
+   "title": "【卡冲官方充值】美区 Gork Super CDK 15x",
+   "price": 660,
+   "total": 678.48,
+   "stock": 174,
+   "manual": false,
+   "in_stock": true,
+   "sales": "35人付款",
+   "shop_sales": "1.5万+付款",
+   "months": 3,
+   "deposit": 100,
+   "region": "中国广东",
+   "pays": [
+    "alipay"
+   ],
+   "warranty": "没写质保",
+   "risks": [
+    "掉订阅不负责"
+   ],
+   "url": "https://www.16688.com.cn/goods/G52440773",
+   "checked": "2026-12-23T01:53+00:00",
+   "missing": 0,
+   "since": "2026-12-23T01:53+00:00"
+  },
+  {
+   "goods_no": "G63766096",
+   "plan": "grok/supergrok",
+   "type": "topup",
+   "ok": false,
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "shop": "",
+   "title": ""
   }
  ]
 }
