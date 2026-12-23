@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T01:53+00:00",
+ "time": "2026-12-23T12:42+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
@@ -31,7 +31,9 @@
    "url": "https://www.16688.com.cn/goods/G42288503",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G46449601",
@@ -60,7 +62,9 @@
    "url": "https://www.16688.com.cn/goods/G46449601",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G19014535",
@@ -92,7 +96,9 @@
    "url": "https://www.16688.com.cn/goods/G19014535",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G96586931",
@@ -126,14 +132,16 @@
    "url": "https://www.16688.com.cn/goods/G96586931",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G96072538",
    "plan": "grok/supergrok",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：该商户已关闭交易",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "AI即刻智联-代理马∶ok12",
    "title": "【旧版本】Gro-k-Super  30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票"
   },
@@ -168,7 +176,9 @@
    "url": "https://www.16688.com.cn/goods/G41075696",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G87336868",
@@ -197,7 +207,9 @@
    "url": "https://www.16688.com.cn/goods/G87336868",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G92514094",
@@ -226,7 +238,9 @@
    "url": "https://www.16688.com.cn/goods/G92514094",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G15797626",
@@ -258,7 +272,9 @@
    "url": "https://www.16688.com.cn/goods/G15797626",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G33640262",
@@ -288,39 +304,18 @@
    "url": "https://www.16688.com.cn/goods/G33640262",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G70554833",
-   "ok": true,
    "plan": "chatgpt/pro-100",
    "type": "topup",
-   "added": "2026-12-07",
-   "shop_no": "S361816",
+   "ok": false,
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "AI充值",
-   "title": "【卡冲不可覆盖】自动发货现货GP（T）Pro100美金 官方充值现货全自动发货 质保30天 秒开发票🔥🔥🔥（直充自己的号）",
-   "price": 580,
-   "total": 596.24,
-   "stock": 29,
-   "manual": false,
-   "in_stock": true,
-   "sales": "4237人付款",
-   "shop_sales": "5192人付款",
-   "months": 3,
-   "deposit": 0,
-   "region": "中国云南",
-   "pays": [
-    "alipay",
-    "wxpay"
-   ],
-   "warranty": "质保 30 天",
-   "risks": [],
-   "url": "https://www.16688.com.cn/goods/G70554833",
-   "checked": "2026-12-22T20:39+00:00",
-   "missing": 0,
-   "since": "2026-12-21T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
+   "title": "【卡冲不可覆盖】自动发货现货GP（T）Pro100美金 官方充值现货全自动发货 质保30天 秒开发票🔥🔥🔥（直充自己的号）"
   },
   {
    "goods_no": "G46006870",
@@ -349,7 +344,9 @@
    "url": "https://www.16688.com.cn/goods/G46006870",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G62963966",
@@ -378,7 +375,9 @@
    "url": "https://www.16688.com.cn/goods/G62963966",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-21T02:04+00:00"
+   "since": "2026-12-21T02:04+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G98350308",
@@ -408,7 +407,9 @@
    "url": "https://www.16688.com.cn/goods/G98350308",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-22T20:39+00:00"
+   "since": "2026-12-22T20:39+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G47687155",
@@ -438,7 +439,9 @@
    "url": "https://www.16688.com.cn/goods/G47687155",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G31165904",
@@ -471,14 +474,16 @@
    "url": "https://www.16688.com.cn/goods/G31165904",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G36580884",
    "plan": "chatgpt/pro-100",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：商品已售罄",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "大个儿---欢迎分销--对接：97dg",
    "title": "Pro100 5X 100$ 官方充值月卡(质保一个月) -正规卡冲非ios-充值个人账号-(24小时全自动充值)-可开票 -可自助升级高等级套餐"
   },
@@ -512,7 +517,9 @@
    "url": "https://www.16688.com.cn/goods/G73095534",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G53931744",
@@ -544,7 +551,9 @@
    "url": "https://www.16688.com.cn/goods/G53931744",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G71286073",
@@ -577,7 +586,9 @@
    "url": "https://www.16688.com.cn/goods/G71286073",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G48247275",
@@ -609,14 +620,16 @@
    "url": "https://www.16688.com.cn/goods/G48247275",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-22T20:39+00:00"
+   "since": "2026-12-22T20:39+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G56710220",
    "plan": "chatgpt/plus",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：商品已售罄",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "基德小铺",
    "title": "【质保订阅30天】codex plus官网正价直充  菲区卡充   20刀    plus代充"
   },
@@ -625,7 +638,7 @@
    "plan": "chatgpt/pro-200",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：商品已售罄",
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "大个儿---欢迎分销--对接：97dg",
    "title": "Pro200刀 官方充值月卡(质保一个月) 24小时全自动正规卡充值 直冲个人账号 -全自动发货-可开票-可自助升级高等级套餐"
   },
@@ -657,7 +670,9 @@
    "url": "https://www.16688.com.cn/goods/G72580901",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-22T20:39+00:00"
+   "since": "2026-12-22T20:39+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G45286054",
@@ -688,7 +703,9 @@
    "url": "https://www.16688.com.cn/goods/G45286054",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-22T20:39+00:00"
+   "since": "2026-12-22T20:39+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G12416427",
@@ -719,7 +736,9 @@
    "url": "https://www.16688.com.cn/goods/G12416427",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G38317450",
@@ -750,7 +769,9 @@
    "url": "https://www.16688.com.cn/goods/G38317450",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G71228437",
@@ -781,7 +802,9 @@
    "url": "https://www.16688.com.cn/goods/G71228437",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G13829858",
@@ -814,7 +837,9 @@
    "url": "https://www.16688.com.cn/goods/G13829858",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G88583447",
@@ -844,40 +869,18 @@
    "url": "https://www.16688.com.cn/goods/G88583447",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-17T01:48+00:00"
+   "since": "2026-12-17T01:48+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G82002994",
-   "ok": true,
    "plan": "chatgpt/plus",
    "type": "topup",
-   "added": "2026-12-20",
-   "shop_no": "S556321",
+   "ok": false,
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "Ai源头订阅（可开发票，有平台保障，源头直供）",
-   "title": "【开票快】🔥🔥🔥GP,T Codex Plus充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【未使用卡密支持销毁售后】",
-   "price": 118.5,
-   "total": 121.82,
-   "stock": 463,
-   "manual": false,
-   "in_stock": true,
-   "sales": "3747人付款",
-   "shop_sales": "2619人付款",
-   "months": 2,
-   "deposit": 7117,
-   "region": "日本Osaka",
-   "pays": [
-    "alipay"
-   ],
-   "warranty": "质保 30 天",
-   "risks": [
-    "会员到期后才能充"
-   ],
-   "url": "https://www.16688.com.cn/goods/G82002994",
-   "checked": "2026-12-22T20:39+00:00",
-   "missing": 0,
-   "since": "2026-12-22T20:39+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
+   "title": "【开票快】🔥🔥🔥GP,T Codex Plus充值套餐 【质保订阅30天】【官方直充】【充值到自己的号】【带官方账单】【未使用卡密支持销毁售后】"
   },
   {
    "goods_no": "G25034038",
@@ -908,39 +911,18 @@
    "url": "https://www.16688.com.cn/goods/G25034038",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G95368608",
-   "ok": true,
    "plan": "chatgpt/pro-200",
    "type": "topup",
-   "added": "2026-12-21",
-   "shop_no": "S332095",
+   "ok": false,
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "老源头AI--可开发票可对公--量大谈价",
-   "title": "【🔥🔥🔥可续费，开票快】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单（1号1卡1付）24小时全自动充值",
-   "price": 1050,
-   "total": 1079.4,
-   "stock": 64,
-   "manual": false,
-   "in_stock": true,
-   "sales": "1689人付款",
-   "shop_sales": "2125人付款",
-   "months": 3,
-   "deposit": 0,
-   "region": "中国福建",
-   "pays": [
-    "alipay",
-    "wxpay"
-   ],
-   "warranty": "质保 30 天",
-   "risks": [],
-   "url": "https://www.16688.com.cn/goods/G95368608",
-   "checked": "2026-12-22T20:39+00:00",
-   "missing": 0,
-   "since": "2026-12-21T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
+   "title": "【🔥🔥🔥可续费，开票快】官方正价直充 GP,T Pro200(20x)30天会员直充自己号 质保30天 可开发票 带官方发票账单（1号1卡1付）24小时全自动充值"
   },
   {
    "goods_no": "G39767904",
@@ -972,7 +954,9 @@
    "url": "https://www.16688.com.cn/goods/G39767904",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G95705923",
@@ -1011,42 +995,18 @@
    "url": "https://www.16688.com.cn/goods/G28413957",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G12509220",
-   "ok": true,
    "plan": "claude/max-20x",
    "type": "topup",
-   "added": "2026-12-21",
-   "shop_no": "S177922",
+   "ok": false,
+   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
    "shop": "小河君ai",
-   "title": "【卡冲官方充值】Claude max20x",
-   "price": 1494.95,
-   "total": 1494.95,
-   "stock": 32,
-   "manual": false,
-   "in_stock": true,
-   "sales": "",
-   "shop_sales": "2674人付款",
-   "months": 3,
-   "deposit": 5200,
-   "region": "中国广东",
-   "pays": [
-    "alipay"
-   ],
-   "warranty": "没写质保",
-   "risks": [
-    "可能要过 KYC 身份验证",
-    "封号不赔",
-    "会员到期后才能充"
-   ],
-   "url": "https://www.16688.com.cn/goods/G12509220",
-   "checked": "2026-12-22T20:39+00:00",
-   "missing": 0,
-   "since": "2026-12-21T02:04+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-22T20:39 的数据"
+   "title": "【卡冲官方充值】Claude max20x"
   },
   {
    "goods_no": "G48143491",
@@ -1088,7 +1048,9 @@
    "url": "https://www.16688.com.cn/goods/G39999293",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G74933292",
@@ -1128,7 +1090,9 @@
    "url": "https://www.16688.com.cn/goods/G52440773",
    "checked": "2026-12-23T01:53+00:00",
    "missing": 0,
-   "since": "2026-12-23T01:53+00:00"
+   "since": "2026-12-23T01:53+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-23T01:53 的数据"
   },
   {
    "goods_no": "G63766096",
