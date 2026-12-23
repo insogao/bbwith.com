@@ -1,20 +1,20 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "errors": {},
  "google": {
   "errors": {},
   "total_7d": {
    "keys": [],
    "clicks": 0,
-   "impressions": 221,
+   "impressions": 213,
    "ctr": 0,
    "position": 5.3
   },
   "total_28d": {
    "keys": [],
-   "clicks": 13,
-   "impressions": 1845,
-   "ctr": 0.007,
+   "clicks": 8,
+   "impressions": 1435,
+   "ctr": 0.0056,
    "position": 6.5
   },
   "queries_28d": [
@@ -137,15 +137,6 @@
    },
    {
     "keys": [
-     "gemini 费用"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "keys": [
      "gemini 黑五订阅"
     ],
     "clicks": 0,
@@ -164,57 +155,12 @@
    },
    {
     "keys": [
-     "gemini订阅"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 41
-   },
-   {
-    "keys": [
-     "gemini費用"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 79
-   },
-   {
-    "keys": [
-     "google ai plus black friday"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-   },
-   {
-    "keys": [
-     "google ai plus discount"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 4
-   },
-   {
-    "keys": [
      "google ai plus 价格"
     ],
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
     "position": 1
-   },
-   {
-    "keys": [
-     "google ai 黑五"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 51
    },
    {
     "keys": [
@@ -251,15 +197,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
-   },
-   {
-    "keys": [
-     "kimi 会员 价格 权益 2026"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 3
    },
    {
     "keys": [
@@ -308,33 +245,6 @@
    },
    {
     "keys": [
-     "x premium 优惠"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 5
-   },
-   {
-    "keys": [
-     "сколько стоит подписка kimi"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "keys": [
-     "可灵会员"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 10
-   },
-   {
-    "keys": [
      "各区gpt价格"
     ],
     "clicks": 0,
@@ -371,21 +281,12 @@
    },
    {
     "keys": [
-     "美区apple礼品卡购买"
+     "美區禮品卡"
     ],
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 29
-   },
-   {
-    "keys": [
-     "美區禮品卡"
-    ],
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 5.5
+    "position": 10
    },
    {
     "keys": [
@@ -416,15 +317,6 @@
    },
    {
     "keys": [
-     "谷歌ai会员"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 30
-   },
-   {
-    "keys": [
      "谷歌ai订阅"
     ],
     "clicks": 0,
@@ -443,39 +335,12 @@
    },
    {
     "keys": [
-     "谷歌黑色星期五"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 23
-   },
-   {
-    "keys": [
      "黑色星期五 2025"
     ],
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
     "position": 93
-   },
-   {
-    "keys": [
-     "黑色星期五 google ai pro"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 53
-   },
-   {
-    "keys": [
-     "黑色星期五优惠"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 87
    },
    {
     "keys": [
@@ -493,18 +358,9 @@
      "https://bbwith.com/google-ai/pro/"
     ],
     "clicks": 3,
-    "impressions": 28,
-    "ctr": 0.1071,
-    "position": 8.2
-   },
-   {
-    "keys": [
-     "https://bbwith.com/deals/google-ai-black-friday-2026/"
-    ],
-    "clicks": 2,
-    "impressions": 573,
-    "ctr": 0.0035,
-    "position": 7.0
+    "impressions": 24,
+    "ctr": 0.125,
+    "position": 8.3
    },
    {
     "keys": [
@@ -517,24 +373,6 @@
    },
    {
     "keys": [
-     "https://bbwith.com/ai-pricing/gemini/"
-    ],
-    "clicks": 1,
-    "impressions": 70,
-    "ctr": 0.0143,
-    "position": 17.8
-   },
-   {
-    "keys": [
-     "https://bbwith.com/chatgpt/pro-100/"
-    ],
-    "clicks": 1,
-    "impressions": 12,
-    "ctr": 0.0833,
-    "position": 9.6
-   },
-   {
-    "keys": [
      "https://bbwith.com/data/"
     ],
     "clicks": 1,
@@ -544,30 +382,21 @@
    },
    {
     "keys": [
+     "https://bbwith.com/deals/google-ai-black-friday-2026/"
+    ],
+    "clicks": 1,
+    "impressions": 430,
+    "ctr": 0.0023,
+    "position": 6.9
+   },
+   {
+    "keys": [
      "https://bbwith.com/google-ai/ultra/"
     ],
     "clicks": 1,
-    "impressions": 40,
-    "ctr": 0.025,
-    "position": 11.1
-   },
-   {
-    "keys": [
-     "https://bbwith.com/guides/subscribe-with-gift-card/"
-    ],
-    "clicks": 1,
-    "impressions": 99,
-    "ctr": 0.0101,
-    "position": 5.8
-   },
-   {
-    "keys": [
-     "https://bbwith.com/x/premium-basic/"
-    ],
-    "clicks": 1,
-    "impressions": 3,
-    "ctr": 0.3333,
-    "position": 8
+    "impressions": 36,
+    "ctr": 0.0278,
+    "position": 11.0
    },
    {
     "keys": [
@@ -583,9 +412,9 @@
      "https://bbwith.com/about/"
     ],
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 2.5
+    "position": 4
    },
    {
     "keys": [
@@ -607,12 +436,12 @@
    },
    {
     "keys": [
-     "https://bbwith.com/ai-pricing/elevenlabs/"
+     "https://bbwith.com/ai-pricing/gemini/"
     ],
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 51,
     "ctr": 0,
-    "position": 3
+    "position": 15.2
    },
    {
     "keys": [
@@ -637,27 +466,27 @@
      "https://bbwith.com/ai-pricing/kimi/"
     ],
     "clicks": 0,
-    "impressions": 94,
+    "impressions": 57,
     "ctr": 0,
-    "position": 5.2
+    "position": 5.4
    },
    {
     "keys": [
      "https://bbwith.com/ai-pricing/kling/"
     ],
     "clicks": 0,
-    "impressions": 259,
+    "impressions": 230,
     "ctr": 0,
-    "position": 5.0
+    "position": 5.1
    },
    {
     "keys": [
      "https://bbwith.com/ai-pricing/lovart/"
     ],
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 3,
     "ctr": 0,
-    "position": 1.8
+    "position": 2
    },
    {
     "keys": [
@@ -673,18 +502,18 @@
      "https://bbwith.com/ai-pricing/midjourney/"
     ],
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "ctr": 0,
-    "position": 1.3
+    "position": 1
    },
    {
     "keys": [
      "https://bbwith.com/ai-pricing/notion/"
     ],
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 3,
     "ctr": 0,
-    "position": 3.8
+    "position": 5
    },
    {
     "keys": [
@@ -700,9 +529,9 @@
      "https://bbwith.com/ai-pricing/suno/"
     ],
     "clicks": 0,
-    "impressions": 15,
+    "impressions": 13,
     "ctr": 0,
-    "position": 6.3
+    "position": 6.9
    },
    {
     "keys": [
@@ -736,27 +565,36 @@
      "https://bbwith.com/chatgpt/go/"
     ],
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 13.8
+    "position": 15.8
    },
    {
     "keys": [
      "https://bbwith.com/chatgpt/plus/"
     ],
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 9,
     "ctr": 0,
-    "position": 6.6
+    "position": 6.8
+   },
+   {
+    "keys": [
+     "https://bbwith.com/chatgpt/pro-100/"
+    ],
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 9.2
    },
    {
     "keys": [
      "https://bbwith.com/chatgpt/pro-200/"
     ],
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 1,
     "ctr": 0,
-    "position": 15
+    "position": 8
    },
    {
     "keys": [
@@ -769,30 +607,21 @@
    },
    {
     "keys": [
-     "https://bbwith.com/claude/"
-    ],
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 12.5
-   },
-   {
-    "keys": [
      "https://bbwith.com/claude/max/"
     ],
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 8,
     "ctr": 0,
-    "position": 15
+    "position": 9.4
    },
    {
     "keys": [
      "https://bbwith.com/claude/pro/"
     ],
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 7,
     "ctr": 0,
-    "position": 10.1
+    "position": 10.6
    },
    {
     "keys": [
@@ -808,9 +637,9 @@
      "https://bbwith.com/cursor/pro-plus/"
     ],
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 1,
     "ctr": 0,
-    "position": 9.5
+    "position": 7
    },
    {
     "keys": [
@@ -841,15 +670,6 @@
    },
    {
     "keys": [
-     "https://bbwith.com/daily/2026-11-21/"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 3
-   },
-   {
-    "keys": [
      "https://bbwith.com/daily/2026-11-22/"
     ],
     "clicks": 0,
@@ -862,52 +682,52 @@
      "https://bbwith.com/deals/"
     ],
     "clicks": 0,
-    "impressions": 148,
+    "impressions": 108,
     "ctr": 0,
-    "position": 5.6
+    "position": 6.0
    },
    {
     "keys": [
      "https://bbwith.com/gift-cards/"
     ],
     "clicks": 0,
-    "impressions": 22,
+    "impressions": 12,
     "ctr": 0,
-    "position": 3.4
+    "position": 3.9
    },
    {
     "keys": [
      "https://bbwith.com/gift-cards/apple/br/"
     ],
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
-    "position": 7.7
+    "position": 6.8
    },
    {
     "keys": [
      "https://bbwith.com/gift-cards/apple/jp/"
     ],
     "clicks": 0,
-    "impressions": 14,
+    "impressions": 6,
     "ctr": 0,
-    "position": 3.1
+    "position": 4.3
    },
    {
     "keys": [
      "https://bbwith.com/gift-cards/apple/tr/"
     ],
     "clicks": 0,
-    "impressions": 36,
+    "impressions": 23,
     "ctr": 0,
-    "position": 3.0
+    "position": 4.0
    },
    {
     "keys": [
      "https://bbwith.com/gift-cards/apple/us/"
     ],
     "clicks": 0,
-    "impressions": 210,
+    "impressions": 187,
     "ctr": 0,
     "position": 4.5
    },
@@ -916,9 +736,9 @@
      "https://bbwith.com/google-ai/"
     ],
     "clicks": 0,
-    "impressions": 19,
+    "impressions": 13,
     "ctr": 0,
-    "position": 7.8
+    "position": 9.8
    },
    {
     "keys": [
@@ -952,16 +772,16 @@
      "https://bbwith.com/grok/supergrok/"
     ],
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 4,
     "ctr": 0,
-    "position": 5.6
+    "position": 6.5
    },
    {
     "keys": [
      "https://bbwith.com/guides/"
     ],
     "clicks": 0,
-    "impressions": 33,
+    "impressions": 24,
     "ctr": 0,
     "position": 4.4
    },
@@ -970,18 +790,27 @@
      "https://bbwith.com/guides/apple-id-low-price-region/"
     ],
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 3,
     "ctr": 0,
-    "position": 3.9
+    "position": 5.3
    },
    {
     "keys": [
      "https://bbwith.com/guides/low-price-region-risks/"
     ],
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 6,
     "ctr": 0,
-    "position": 4.4
+    "position": 4.8
+   },
+   {
+    "keys": [
+     "https://bbwith.com/guides/subscribe-with-gift-card/"
+    ],
+    "clicks": 0,
+    "impressions": 71,
+    "ctr": 0,
+    "position": 6.3
    },
    {
     "keys": [
@@ -997,18 +826,18 @@
      "https://bbwith.com/news/"
     ],
     "clicks": 0,
-    "impressions": 40,
+    "impressions": 24,
     "ctr": 0,
-    "position": 4.3
+    "position": 4.5
    },
    {
     "keys": [
      "https://bbwith.com/news/2026-11-21/"
     ],
     "clicks": 0,
-    "impressions": 33,
+    "impressions": 21,
     "ctr": 0,
-    "position": 4.2
+    "position": 4.6
    },
    {
     "keys": [
@@ -1030,6 +859,15 @@
    },
    {
     "keys": [
+     "https://bbwith.com/x/premium-basic/"
+    ],
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 4
+   },
+   {
+    "keys": [
      "https://bbwith.com/x/premium-plus/"
     ],
     "clicks": 0,
@@ -1042,9 +880,9 @@
      "https://bbwith.com/x/premium/"
     ],
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 7,
     "ctr": 0,
-    "position": 5.4
+    "position": 5.6
    }
   ],
   "page_query_28d": [
@@ -1131,42 +969,12 @@
    {
     "keys": [
      "https://bbwith.com/ai-pricing/gemini/",
-     "gemini 费用"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "keys": [
-     "https://bbwith.com/ai-pricing/gemini/",
      "gemini会员"
     ],
     "clicks": 0,
     "impressions": 3,
     "ctr": 0,
     "position": 47.3
-   },
-   {
-    "keys": [
-     "https://bbwith.com/ai-pricing/gemini/",
-     "gemini订阅"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 41
-   },
-   {
-    "keys": [
-     "https://bbwith.com/ai-pricing/gemini/",
-     "gemini費用"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 79
    },
    {
     "keys": [
@@ -1201,16 +1009,6 @@
    {
     "keys": [
      "https://bbwith.com/ai-pricing/gemini/",
-     "谷歌ai会员"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 30
-   },
-   {
-    "keys": [
-     "https://bbwith.com/ai-pricing/gemini/",
      "谷歌ai订阅"
     ],
     "clicks": 0,
@@ -1227,36 +1025,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 9
-   },
-   {
-    "keys": [
-     "https://bbwith.com/ai-pricing/kimi/",
-     "kimi 会员 价格 权益 2026"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 3
-   },
-   {
-    "keys": [
-     "https://bbwith.com/ai-pricing/kimi/",
-     "сколько стоит подписка kimi"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 8
-   },
-   {
-    "keys": [
-     "https://bbwith.com/ai-pricing/kling/",
-     "可灵会员"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 10
    },
    {
     "keys": [
@@ -1360,16 +1128,6 @@
    },
    {
     "keys": [
-     "https://bbwith.com/deals/",
-     "google ai plus discount"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 4
-   },
-   {
-    "keys": [
      "https://bbwith.com/deals/google-ai-black-friday-2026/",
      "antigravity 黑五"
     ],
@@ -1401,26 +1159,6 @@
    {
     "keys": [
      "https://bbwith.com/deals/google-ai-black-friday-2026/",
-     "google ai plus black friday"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 6
-   },
-   {
-    "keys": [
-     "https://bbwith.com/deals/google-ai-black-friday-2026/",
-     "google ai 黑五"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 51
-   },
-   {
-    "keys": [
-     "https://bbwith.com/deals/google-ai-black-friday-2026/",
      "google 黑色星期五"
     ],
     "clicks": 0,
@@ -1441,42 +1179,12 @@
    {
     "keys": [
      "https://bbwith.com/deals/google-ai-black-friday-2026/",
-     "谷歌黑色星期五"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 23
-   },
-   {
-    "keys": [
-     "https://bbwith.com/deals/google-ai-black-friday-2026/",
      "黑色星期五 2025"
     ],
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
     "position": 93
-   },
-   {
-    "keys": [
-     "https://bbwith.com/deals/google-ai-black-friday-2026/",
-     "黑色星期五 google ai pro"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 53
-   },
-   {
-    "keys": [
-     "https://bbwith.com/deals/google-ai-black-friday-2026/",
-     "黑色星期五优惠"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 87
    },
    {
     "keys": [
@@ -1521,22 +1229,12 @@
    {
     "keys": [
      "https://bbwith.com/gift-cards/apple/us/",
-     "美区apple礼品卡购买"
+     "美區禮品卡"
     ],
     "clicks": 0,
     "impressions": 1,
     "ctr": 0,
-    "position": 29
-   },
-   {
-    "keys": [
-     "https://bbwith.com/gift-cards/apple/us/",
-     "美區禮品卡"
-    ],
-    "clicks": 0,
-    "impressions": 2,
-    "ctr": 0,
-    "position": 5.5
+    "position": 10
    },
    {
     "keys": [
@@ -1577,26 +1275,6 @@
     "impressions": 1,
     "ctr": 0,
     "position": 6
-   },
-   {
-    "keys": [
-     "https://bbwith.com/x/premium-basic/",
-     "x premium 优惠"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 11
-   },
-   {
-    "keys": [
-     "https://bbwith.com/x/premium/",
-     "x premium 优惠"
-    ],
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 5
    }
   ],
   "sitemaps": [
@@ -1606,13 +1284,13 @@
     "isPending": false,
     "isSitemapsIndex": false,
     "type": "sitemap",
-    "lastDownloaded": "2026-12-21T00:38:47.979Z",
+    "lastDownloaded": "2026-12-22T02:35:10.112Z",
     "warnings": "0",
     "errors": "0",
     "contents": [
      {
       "type": "web",
-      "submitted": "125",
+      "submitted": "127",
       "indexed": "0"
      }
     ]
@@ -1631,7 +1309,7 @@
    "https://bbwith.com/daily/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-17T15:51:09Z",
+    "lastCrawlTime": "2026-12-22T01:04:39Z",
     "googleCanonical": "https://bbwith.com/daily/",
     "userCanonical": "https://bbwith.com/daily/",
     "robotsTxtState": "ALLOWED",
@@ -1640,7 +1318,7 @@
    "https://bbwith.com/about/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-16T08:59:40Z",
+    "lastCrawlTime": "2026-12-22T07:42:17Z",
     "googleCanonical": "https://bbwith.com/about/",
     "userCanonical": "https://bbwith.com/about/",
     "robotsTxtState": "ALLOWED",
@@ -1685,7 +1363,7 @@
    "https://bbwith.com/grok/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-20T23:16:03Z",
+    "lastCrawlTime": "2026-12-22T10:41:57Z",
     "googleCanonical": "https://bbwith.com/grok/",
     "userCanonical": "https://bbwith.com/grok/",
     "robotsTxtState": "ALLOWED",
@@ -1730,7 +1408,7 @@
    "https://bbwith.com/chatgpt/pro-100/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-20T20:54:20Z",
+    "lastCrawlTime": "2026-12-22T20:03:52Z",
     "googleCanonical": "https://bbwith.com/chatgpt/pro-100/",
     "userCanonical": "https://bbwith.com/chatgpt/pro-100/",
     "robotsTxtState": "ALLOWED",
@@ -1739,7 +1417,7 @@
    "https://bbwith.com/chatgpt/pro-200/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-17T14:20:50Z",
+    "lastCrawlTime": "2026-12-22T18:48:52Z",
     "googleCanonical": "https://bbwith.com/chatgpt/pro-200/",
     "userCanonical": "https://bbwith.com/chatgpt/pro-200/",
     "robotsTxtState": "ALLOWED",
@@ -1775,7 +1453,7 @@
    "https://bbwith.com/claude/ultra/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-17T03:56:13Z",
+    "lastCrawlTime": "2026-12-22T11:56:57Z",
     "googleCanonical": "https://bbwith.com/claude/ultra/",
     "userCanonical": "https://bbwith.com/claude/ultra/",
     "robotsTxtState": "ALLOWED",
@@ -1927,7 +1605,7 @@
    },
    "https://bbwith.com/daily/2026-11-26/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -1954,7 +1632,7 @@
    },
    "https://bbwith.com/daily/2026-11-29/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -1972,7 +1650,7 @@
    },
    "https://bbwith.com/daily/2026-12-01/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2008,7 +1686,7 @@
    },
    "https://bbwith.com/daily/2026-12-05/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2035,7 +1713,7 @@
    },
    "https://bbwith.com/daily/2026-12-08/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2071,7 +1749,7 @@
    },
    "https://bbwith.com/daily/2026-12-12/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2080,7 +1758,7 @@
    },
    "https://bbwith.com/daily/2026-12-13/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2116,7 +1794,7 @@
    },
    "https://bbwith.com/daily/2026-12-17/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2134,7 +1812,7 @@
    },
    "https://bbwith.com/daily/2026-12-19/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2160,6 +1838,15 @@
     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
    },
    "https://bbwith.com/daily/2026-12-22/": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL is unknown to Google",
+    "lastCrawlTime": null,
+    "googleCanonical": null,
+    "userCanonical": null,
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   "https://bbwith.com/daily/2026-12-23/": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
@@ -2359,7 +2046,7 @@
    },
    "https://bbwith.com/news/2026-11-29/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2413,7 +2100,7 @@
    },
    "https://bbwith.com/news/2026-12-05/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2449,7 +2136,7 @@
    },
    "https://bbwith.com/news/2026-12-09/": {
     "verdict": "NEUTRAL",
-    "coverageState": "URL is unknown to Google",
+    "coverageState": "Discovered - currently not indexed",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2476,7 +2163,7 @@
    },
    "https://bbwith.com/news/2026-12-12/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2494,7 +2181,7 @@
    },
    "https://bbwith.com/news/2026-12-14/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2557,7 +2244,7 @@
    },
    "https://bbwith.com/news/2026-12-21/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2565,6 +2252,15 @@
     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
    },
    "https://bbwith.com/news/2026-12-22/": {
+    "verdict": "NEUTRAL",
+    "coverageState": "Discovered - currently not indexed",
+    "lastCrawlTime": null,
+    "googleCanonical": null,
+    "userCanonical": null,
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+   },
+   "https://bbwith.com/news/2026-12-23/": {
     "verdict": "NEUTRAL",
     "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
@@ -2575,7 +2271,7 @@
    },
    "https://bbwith.com/ai-pricing/": {
     "verdict": "NEUTRAL",
-    "coverageState": "Discovered - currently not indexed",
+    "coverageState": "URL is unknown to Google",
     "lastCrawlTime": null,
     "googleCanonical": null,
     "userCanonical": null,
@@ -2657,18 +2353,9 @@
    "https://bbwith.com/ai-pricing/lovart/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T17:27:26Z",
+    "lastCrawlTime": "2026-12-22T14:21:54Z",
     "googleCanonical": "https://bbwith.com/ai-pricing/lovart/",
     "userCanonical": "https://bbwith.com/ai-pricing/lovart/",
-    "robotsTxtState": "ALLOWED",
-    "pageFetchState": "SUCCESSFUL"
-   },
-   "https://bbwith.com/ai-pricing/manus/": {
-    "verdict": "PASS",
-    "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T10:23:35Z",
-    "googleCanonical": "https://bbwith.com/ai-pricing/manus/",
-    "userCanonical": "https://bbwith.com/ai-pricing/manus/",
     "robotsTxtState": "ALLOWED",
     "pageFetchState": "SUCCESSFUL"
    },
@@ -2693,7 +2380,7 @@
    "https://bbwith.com/ai-pricing/suno/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-17T22:22:36Z",
+    "lastCrawlTime": "2026-12-22T09:07:53Z",
     "googleCanonical": "https://bbwith.com/ai-pricing/suno/",
     "userCanonical": "https://bbwith.com/ai-pricing/suno/",
     "robotsTxtState": "ALLOWED",
@@ -2702,7 +2389,7 @@
    "https://bbwith.com/ai-pricing/windsurf/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-11-21T10:23:51Z",
+    "lastCrawlTime": "2026-12-22T21:18:52Z",
     "googleCanonical": "https://bbwith.com/ai-pricing/windsurf/",
     "userCanonical": "https://bbwith.com/ai-pricing/windsurf/",
     "robotsTxtState": "ALLOWED",
@@ -2747,7 +2434,7 @@
    "https://bbwith.com/guides/subscribe-with-gift-card/": {
     "verdict": "PASS",
     "coverageState": "Submitted and indexed",
-    "lastCrawlTime": "2026-12-21T13:49:37Z",
+    "lastCrawlTime": "2026-12-21T13:50:51Z",
     "googleCanonical": "https://bbwith.com/guides/subscribe-with-gift-card/",
     "userCanonical": "https://bbwith.com/guides/subscribe-with-gift-card/",
     "robotsTxtState": "ALLOWED",
@@ -2763,7 +2450,7 @@
     "pageFetchState": "SUCCESSFUL"
    }
   },
-  "indexed": 69
+  "indexed": 68
  },
  "bing": {
   "GetRankAndTrafficStats": [
@@ -2952,20 +2639,29 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 5,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "apple gift cards 美区"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 8,
     "Clicks": 0,
     "Date": "/Date(1796947200000)/",
     "Impressions": 1,
     "Query": "apple gift card us"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 10,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "苹果礼品卡哪个区便宜"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 5,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "美国apple gift"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -2997,38 +2693,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 5,
+    "AvgImpressionPosition": 10,
     "Clicks": 0,
     "Date": "/Date(1796947200000)/",
     "Impressions": 1,
-    "Query": "neyda礼品卡"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 4,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "苹果美区在加区买礼品卡"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 5,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "苹果礼品卡购买nediya"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 9,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "apple礼品卡购买美国"
+    "Query": "apple 美国 地区 礼品 卡"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3046,7 +2715,52 @@
     "Clicks": 0,
     "Date": "/Date(1796947200000)/",
     "Impressions": 1,
-    "Query": "美国apple gift"
+    "Query": "apple gift cards 美区"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 3,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "充值apple礼品卡最便宜"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "美国德apple礼品卡"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 4,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "苹果美区在加区买礼品卡"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 9,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "apple礼品卡购买美国"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 5,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "neyda礼品卡"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3078,38 +2792,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 10,
+    "AvgImpressionPosition": 5,
     "Clicks": 0,
     "Date": "/Date(1796947200000)/",
     "Impressions": 1,
-    "Query": "apple 美国 地区 礼品 卡"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 6,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "苹果美区官网直接订购 gift cards"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 3,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "美国苹果官网礼品卡最低是多少刀?"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 10,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "苹果礼品卡哪个区便宜"
+    "Query": "苹果礼品卡购买nediya"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3267,20 +2954,20 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 6,
-    "Clicks": 1,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 15,
-    "Query": "美国礼品卡购买网站"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 4,
     "Clicks": 1,
     "Date": "/Date(1797552000000)/",
     "Impressions": 15,
     "Query": "日区礼品卡"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 6,
+    "Clicks": 1,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 15,
+    "Query": "美国礼品卡购买网站"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3298,7 +2985,7 @@
     "Clicks": 1,
     "Date": "/Date(1797552000000)/",
     "Impressions": 2,
-    "Query": "美区礼品卡3美元"
+    "Query": "美国礼品卡 支付宝"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3307,7 +2994,7 @@
     "Clicks": 1,
     "Date": "/Date(1797552000000)/",
     "Impressions": 2,
-    "Query": "美国礼品卡 支付宝"
+    "Query": "美区礼品卡3美元"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3402,15 +3089,6 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 10,
-    "Clicks": 0,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 2,
-    "Query": "apple礼品卡美元"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 4,
     "Clicks": 0,
     "Date": "/Date(1797552000000)/",
@@ -3420,56 +3098,11 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 4,
+    "AvgImpressionPosition": 10,
     "Clicks": 0,
     "Date": "/Date(1797552000000)/",
-    "Impressions": 1,
-    "Query": "美区礼品卡 支付宝 正规 平台 现货 v2ex 推荐 apple gift card"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 3,
-    "Clicks": 0,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 1,
-    "Query": "bitrefill \"amazon brazil\" \"brl\" gift card"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 5,
-    "Clicks": 0,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 1,
-    "Query": "巴西apple 礼品卡"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
-    "Clicks": 0,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 1,
-    "Query": "nediya 奈达 支付宝小程序 苹果礼品卡"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 4,
-    "Clicks": 0,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 1,
-    "Query": "礼品卡日本"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
-    "AvgImpressionPosition": 1,
-    "Clicks": 0,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 1,
-    "Query": "일본 앱스토어 기프트카드 구매"
+    "Impressions": 2,
+    "Query": "apple礼品卡美元"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3488,6 +3121,60 @@
     "Date": "/Date(1797552000000)/",
     "Impressions": 1,
     "Query": "美国apple礼品卡网站"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 5,
+    "Clicks": 0,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 1,
+    "Query": "巴西apple 礼品卡"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 3,
+    "Clicks": 0,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 1,
+    "Query": "bitrefill \"amazon brazil\" \"brl\" gift card"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 4,
+    "Clicks": 0,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 1,
+    "Query": "美区礼品卡 支付宝 正规 平台 现货 v2ex 推荐 apple gift card"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 0,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 1,
+    "Query": "nediya 奈达 支付宝小程序 苹果礼品卡"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 1,
+    "Clicks": 0,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 1,
+    "Query": "일본 앱스토어 기프트카드 구매"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 4,
+    "Clicks": 0,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 1,
+    "Query": "礼品卡日本"
    }
   ],
   "GetPageStats": [
@@ -3575,15 +3262,6 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 9,
-    "Clicks": 0,
-    "Date": "/Date(1796342400000)/",
-    "Impressions": 1,
-    "Query": "https://bbwith.com/gift-cards/"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 10,
     "Clicks": 0,
     "Date": "/Date(1796342400000)/",
@@ -3598,6 +3276,15 @@
     "Date": "/Date(1796342400000)/",
     "Impressions": 1,
     "Query": "https://bbwith.com/merchant/join/"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 9,
+    "Clicks": 0,
+    "Date": "/Date(1796342400000)/",
+    "Impressions": 1,
+    "Query": "https://bbwith.com/gift-cards/"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3692,20 +3379,20 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 10,
-    "Clicks": 0,
-    "Date": "/Date(1796947200000)/",
-    "Impressions": 1,
-    "Query": "https://bbwith.com/chatgpt/plus/"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 9,
     "Clicks": 0,
     "Date": "/Date(1796947200000)/",
     "Impressions": 1,
     "Query": "https://bbwith.com/channels/"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 10,
+    "Clicks": 0,
+    "Date": "/Date(1796947200000)/",
+    "Impressions": 1,
+    "Query": "https://bbwith.com/chatgpt/plus/"
    },
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
@@ -3818,20 +3505,20 @@
    {
     "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
     "AvgClickPosition": -1,
-    "AvgImpressionPosition": 8,
-    "Clicks": 0,
-    "Date": "/Date(1797552000000)/",
-    "Impressions": 1,
-    "Query": "https://bbwith.com/chatgpt/deals/"
-   },
-   {
-    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
-    "AvgClickPosition": -1,
     "AvgImpressionPosition": 5,
     "Clicks": 0,
     "Date": "/Date(1797552000000)/",
     "Impressions": 1,
     "Query": "https://bbwith.com/"
+   },
+   {
+    "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+    "AvgClickPosition": -1,
+    "AvgImpressionPosition": 8,
+    "Clicks": 0,
+    "Date": "/Date(1797552000000)/",
+    "Impressions": 1,
+    "Query": "https://bbwith.com/chatgpt/deals/"
    }
   ],
   "GetCrawlIssues": [],
@@ -4344,7 +4031,7 @@
   "GetUrlSubmissionQuota": {
    "__type": "UrlSubmissionQuota:#Microsoft.Bing.Webmaster.Api",
    "DailyQuota": 100,
-   "MonthlyQuota": 1000
+   "MonthlyQuota": 900
   }
  },
  "cloudflare": {
@@ -4385,17 +4072,34 @@
     }
    },
    {
-    "date": "2026-12-22",
-    "requests": 187,
-    "pageViews": 137,
-    "uniques": 92,
+    "date": "2026-12-23",
+    "requests": 205,
+    "pageViews": 144,
+    "uniques": 94,
     "status": {
-     "200": 165,
-     "301": 1,
-     "302": 14,
-     "308": 3,
-     "404": 2,
-     "499": 2
+     "200": 180,
+     "301": 2,
+     "302": 17,
+     "304": 4,
+     "308": 1,
+     "499": 1
+    }
+   },
+   {
+    "date": "2026-12-22",
+    "requests": 7758,
+    "pageViews": 3451,
+    "uniques": 3439,
+    "status": {
+     "200": 6370,
+     "301": 177,
+     "302": 764,
+     "304": 53,
+     "308": 88,
+     "403": 35,
+     "404": 241,
+     "405": 10,
+     "499": 20
     }
    },
    {
@@ -4413,25 +4117,6 @@
      "404": 558,
      "405": 18,
      "499": 37
-    }
-   },
-   {
-    "date": "2026-12-15",
-    "requests": 9416,
-    "pageViews": 3399,
-    "uniques": 3149,
-    "status": {
-     "200": 8032,
-     "301": 100,
-     "302": 917,
-     "304": 50,
-     "308": 72,
-     "401": 2,
-     "403": 16,
-     "404": 186,
-     "405": 19,
-     "499": 20,
-     "500": 2
     }
    },
    {
@@ -4488,25 +4173,26 @@
   ],
   "errors_who_24h": [],
   "status_24h": {
-   "200": 6129,
-   "302": 770,
-   "404": 667,
-   "308": 197,
-   "301": 177,
-   "304": 36,
-   "499": 18,
-   "405": 12,
-   "403": 9
+   "200": 6071,
+   "302": 745,
+   "404": 220,
+   "301": 175,
+   "308": 81,
+   "304": 44,
+   "403": 32,
+   "499": 19,
+   "405": 10
   },
   "errors_24h": [],
   "crawlers_24h": {
-   "ChatGPT-User": 391,
-   "bingbot": 187,
-   "OAI-SearchBot": 144
+   "ChatGPT-User": 370,
+   "bingbot": 194,
+   "OAI-SearchBot": 135,
+   "Applebot": 90
   }
  },
  "site_search_gaps": {
-  "since": "2026-11-25",
+  "since": "2026-11-26",
   "gaps": [
    {
     "q": "解郁",
@@ -4537,13 +4223,6 @@
  },
  "visitors": {
   "daily": [
-   {
-    "day": "2026-11-25",
-    "visitors": 48,
-    "new": 48,
-    "back": 0,
-    "views": 84
-   },
    {
     "day": "2026-11-26",
     "visitors": 86,
@@ -4728,259 +4407,288 @@
    },
    {
     "day": "2026-12-22",
-    "visitors": 72,
-    "new": 66,
-    "back": 6,
-    "views": 108
+    "visitors": 340,
+    "new": 309,
+    "back": 31,
+    "views": 677
+   },
+   {
+    "day": "2026-12-23",
+    "visitors": 76,
+    "new": 71,
+    "back": 5,
+    "views": 120
    }
   ],
   "last7": {
-   "visitors": 2203,
-   "new": 2020,
-   "back": 183,
-   "views": 4263
+   "visitors": 2062,
+   "new": 1884,
+   "back": 178,
+   "views": 3985
   },
   "pages": [
    {
     "path": "/gift-cards/apple/us/",
-    "n": 5423,
-    "avg_ms": 70805,
-    "t10": 2177,
-    "t30": 1309,
-    "t120": 1069,
-    "tmore": 868,
-    "s50": 987,
-    "s100": 544
+    "n": 5606,
+    "avg_ms": 71232,
+    "t10": 2238,
+    "t30": 1371,
+    "t120": 1096,
+    "tmore": 901,
+    "s50": 1028,
+    "s100": 567
    },
    {
     "path": "/",
-    "n": 913,
-    "avg_ms": 21679,
-    "t10": 532,
-    "t30": 245,
-    "t120": 116,
-    "tmore": 20,
-    "s50": 193,
-    "s100": 125
+    "n": 970,
+    "avg_ms": 20311,
+    "t10": 574,
+    "t30": 257,
+    "t120": 120,
+    "tmore": 19,
+    "s50": 201,
+    "s100": 131
    },
    {
     "path": "/channels/",
-    "n": 809,
-    "avg_ms": 23123,
-    "t10": 445,
-    "t30": 254,
-    "t120": 99,
-    "tmore": 11,
-    "s50": 304,
-    "s100": 214
+    "n": 875,
+    "avg_ms": 27260,
+    "t10": 487,
+    "t30": 269,
+    "t120": 101,
+    "tmore": 18,
+    "s50": 330,
+    "s100": 236
    },
    {
     "path": "/gift-cards/",
-    "n": 799,
-    "avg_ms": 49436,
-    "t10": 365,
-    "t30": 231,
-    "t120": 125,
-    "tmore": 78,
-    "s50": 211,
-    "s100": 114
+    "n": 842,
+    "avg_ms": 49095,
+    "t10": 383,
+    "t30": 245,
+    "t120": 132,
+    "tmore": 82,
+    "s50": 226,
+    "s100": 121
    },
    {
     "path": "/chatgpt/plus/",
-    "n": 616,
-    "avg_ms": 61136,
-    "t10": 218,
-    "t30": 165,
-    "t120": 175,
-    "tmore": 58,
-    "s50": 270,
-    "s100": 89
+    "n": 670,
+    "avg_ms": 61043,
+    "t10": 236,
+    "t30": 180,
+    "t120": 190,
+    "tmore": 64,
+    "s50": 294,
+    "s100": 101
    },
    {
     "path": "/deals/",
-    "n": 503,
-    "avg_ms": 12824,
-    "t10": 371,
-    "t30": 105,
-    "t120": 23,
-    "tmore": 4,
-    "s50": 193,
-    "s100": 145
+    "n": 537,
+    "avg_ms": 13284,
+    "t10": 395,
+    "t30": 110,
+    "t120": 26,
+    "tmore": 6,
+    "s50": 204,
+    "s100": 153
    },
    {
     "path": "/chatgpt/pro-100/",
-    "n": 315,
-    "avg_ms": 54718,
-    "t10": 125,
-    "t30": 87,
-    "t120": 81,
-    "tmore": 22,
-    "s50": 148,
-    "s100": 40
+    "n": 338,
+    "avg_ms": 53186,
+    "t10": 133,
+    "t30": 94,
+    "t120": 88,
+    "tmore": 23,
+    "s50": 160,
+    "s100": 41
    },
    {
     "path": "/gift-cards/apple/tr/",
-    "n": 211,
-    "avg_ms": 23563,
-    "t10": 107,
-    "t30": 62,
-    "t120": 40,
+    "n": 224,
+    "avg_ms": 22897,
+    "t10": 114,
+    "t30": 67,
+    "t120": 41,
     "tmore": 2,
     "s50": 38,
     "s100": 12
    },
    {
     "path": "/google-ai/pro/",
-    "n": 179,
-    "avg_ms": 30288,
-    "t10": 77,
-    "t30": 56,
+    "n": 198,
+    "avg_ms": 28875,
+    "t10": 87,
+    "t30": 64,
     "t120": 41,
-    "tmore": 5,
-    "s50": 86,
-    "s100": 41
+    "tmore": 6,
+    "s50": 95,
+    "s100": 45
    },
    {
     "path": "/guides/",
-    "n": 178,
-    "avg_ms": 9235,
-    "t10": 132,
+    "n": 187,
+    "avg_ms": 8947,
+    "t10": 141,
     "t30": 35,
     "t120": 11,
     "tmore": 0,
-    "s50": 146,
-    "s100": 142
+    "s50": 153,
+    "s100": 149
    },
    {
     "path": "/gift-cards/apple/jp/",
-    "n": 149,
-    "avg_ms": 30027,
-    "t10": 63,
-    "t30": 42,
-    "t120": 42,
-    "tmore": 2,
-    "s50": 24,
-    "s100": 15
+    "n": 175,
+    "avg_ms": 31630,
+    "t10": 69,
+    "t30": 56,
+    "t120": 47,
+    "tmore": 3,
+    "s50": 33,
+    "s100": 21
    },
    {
     "path": "/chatgpt/pro-200/",
-    "n": 136,
-    "avg_ms": 52341,
-    "t10": 55,
-    "t30": 37,
-    "t120": 37,
-    "tmore": 7,
-    "s50": 55,
-    "s100": 22
+    "n": 152,
+    "avg_ms": 49659,
+    "t10": 63,
+    "t30": 41,
+    "t120": 40,
+    "tmore": 8,
+    "s50": 66,
+    "s100": 23
    },
    {
     "path": "/guides/subscribe-with-gift-card/",
-    "n": 134,
-    "avg_ms": 22018,
-    "t10": 62,
-    "t30": 49,
-    "t120": 21,
+    "n": 135,
+    "avg_ms": 21715,
+    "t10": 63,
+    "t30": 50,
+    "t120": 20,
     "tmore": 2,
-    "s50": 54,
-    "s100": 43
+    "s50": 53,
+    "s100": 42
    },
    {
     "path": "/guides/apple-id-low-price-region/",
     "n": 132,
-    "avg_ms": 59138,
-    "t10": 50,
+    "avg_ms": 60012,
+    "t10": 49,
     "t30": 46,
-    "t120": 28,
+    "t120": 29,
     "tmore": 8,
-    "s50": 82,
-    "s100": 24
-   },
-   {
-    "path": "/deals/google-ai-black-friday-2026/",
-    "n": 104,
-    "avg_ms": 10742,
-    "t10": 69,
-    "t30": 28,
-    "t120": 7,
-    "tmore": 0,
-    "s50": 47,
-    "s100": 39
+    "s50": 83,
+    "s100": 25
    },
    {
     "path": "/chatgpt/deals/",
-    "n": 103,
-    "avg_ms": 18757,
-    "t10": 60,
-    "t30": 29,
-    "t120": 11,
+    "n": 111,
+    "avg_ms": 18210,
+    "t10": 66,
+    "t30": 30,
+    "t120": 12,
     "tmore": 3,
-    "s50": 21,
+    "s50": 24,
     "s100": 5
    },
    {
     "path": "/chatgpt/go/",
-    "n": 98,
-    "avg_ms": 14048,
-    "t10": 54,
-    "t30": 35,
+    "n": 101,
+    "avg_ms": 18824,
+    "t10": 55,
+    "t30": 36,
     "t120": 8,
-    "tmore": 1,
-    "s50": 36,
+    "tmore": 2,
+    "s50": 37,
     "s100": 1
    },
    {
-    "path": "/claude/pro/",
-    "n": 88,
-    "avg_ms": 35310,
-    "t10": 41,
-    "t30": 22,
-    "t120": 22,
-    "tmore": 3,
-    "s50": 30,
-    "s100": 10
-   },
-   {
     "path": "/merchant/join/",
-    "n": 87,
-    "avg_ms": 241257,
-    "t10": 26,
-    "t30": 15,
-    "t120": 18,
-    "tmore": 28,
-    "s50": 48,
-    "s100": 44
+    "n": 100,
+    "avg_ms": 259481,
+    "t10": 30,
+    "t30": 16,
+    "t120": 23,
+    "tmore": 31,
+    "s50": 54,
+    "s100": 50
    },
    {
-    "path": "/google-ai/ultra/",
-    "n": 45,
-    "avg_ms": 27376,
-    "t10": 23,
-    "t30": 13,
-    "t120": 7,
-    "tmore": 2,
-    "s50": 20,
-    "s100": 17
+    "path": "/claude/pro/",
+    "n": 95,
+    "avg_ms": 34657,
+    "t10": 44,
+    "t30": 24,
+    "t120": 24,
+    "tmore": 3,
+    "s50": 35,
+    "s100": 12
    },
    {
-    "path": "/google-ai/",
-    "n": 45,
-    "avg_ms": 10474,
-    "t10": 34,
-    "t30": 8,
-    "t120": 3,
+    "path": "/deals/google-ai-black-friday-2026/",
+    "n": 79,
+    "avg_ms": 11056,
+    "t10": 53,
+    "t30": 20,
+    "t120": 6,
     "tmore": 0,
-    "s50": 14,
-    "s100": 14
+    "s50": 35,
+    "s100": 28
    },
    {
     "path": "/claude/max/",
-    "n": 45,
-    "avg_ms": 99416,
+    "n": 46,
+    "avg_ms": 97967,
     "t10": 30,
     "t30": 7,
-    "t120": 5,
+    "t120": 6,
     "tmore": 3,
-    "s50": 10,
+    "s50": 11,
+    "s100": 5
+   },
+   {
+    "path": "/google-ai/",
+    "n": 43,
+    "avg_ms": 10033,
+    "t10": 34,
+    "t30": 6,
+    "t120": 3,
+    "tmore": 0,
+    "s50": 12,
+    "s100": 12
+   },
+   {
+    "path": "/google-ai/ultra/",
+    "n": 40,
+    "avg_ms": 28414,
+    "t10": 20,
+    "t30": 13,
+    "t120": 5,
+    "tmore": 2,
+    "s50": 18,
+    "s100": 17
+   },
+   {
+    "path": "/claude/",
+    "n": 37,
+    "avg_ms": 8274,
+    "t10": 29,
+    "t30": 4,
+    "t120": 4,
+    "tmore": 0,
+    "s50": 7,
+    "s100": 7
+   },
+   {
+    "path": "/gift-cards/apple/br/",
+    "n": 36,
+    "avg_ms": 19820,
+    "t10": 20,
+    "t30": 9,
+    "t120": 6,
+    "tmore": 1,
+    "s50": 7,
     "s100": 5
    },
    {
@@ -4996,9 +4704,9 @@
    },
    {
     "path": "/claude/ultra/",
-    "n": 33,
-    "avg_ms": 11716,
-    "t10": 24,
+    "n": 34,
+    "avg_ms": 11521,
+    "t10": 25,
     "t30": 5,
     "t120": 4,
     "tmore": 0,
@@ -5006,54 +4714,32 @@
     "s100": 3
    },
    {
-    "path": "/gift-cards/apple/br/",
-    "n": 32,
-    "avg_ms": 18823,
-    "t10": 18,
-    "t30": 9,
-    "t120": 4,
-    "tmore": 1,
-    "s50": 5,
-    "s100": 4
-   },
-   {
     "path": "/ai-pricing/",
     "n": 32,
-    "avg_ms": 7366,
-    "t10": 25,
-    "t30": 6,
+    "avg_ms": 7596,
+    "t10": 24,
+    "t30": 7,
     "t120": 1,
     "tmore": 0,
     "s50": 6,
     "s100": 3
    },
    {
-    "path": "/claude/",
-    "n": 31,
-    "avg_ms": 7914,
-    "t10": 25,
-    "t30": 3,
-    "t120": 3,
-    "tmore": 0,
-    "s50": 4,
-    "s100": 4
-   },
-   {
     "path": "/google-ai/deals/",
-    "n": 29,
-    "avg_ms": 49288,
-    "t10": 9,
+    "n": 30,
+    "avg_ms": 47799,
+    "t10": 10,
     "t30": 13,
     "t120": 3,
     "tmore": 4,
-    "s50": 16,
+    "s50": 17,
     "s100": 12
    },
    {
     "path": "/chatgpt/",
-    "n": 27,
-    "avg_ms": 24349,
-    "t10": 18,
+    "n": 28,
+    "avg_ms": 23709,
+    "t10": 19,
     "t30": 4,
     "t120": 4,
     "tmore": 1,
@@ -5061,113 +4747,113 @@
     "s100": 7
    },
    {
-    "path": "/grok/supergrok/",
-    "n": 24,
-    "avg_ms": 20462,
-    "t10": 18,
-    "t30": 4,
+    "path": "/chatgpt/pro-500/",
+    "n": 27,
+    "avg_ms": 7544,
+    "t10": 23,
+    "t30": 3,
     "t120": 1,
-    "tmore": 1,
-    "s50": 2,
-    "s100": 1
+    "tmore": 0,
+    "s50": 3,
+    "s100": 2
    }
   ],
   "sections": [
    {
     "sec": "页面其他",
-    "n": 5007
+    "n": 5211
    },
    {
     "sec": "🇺🇸 美国区 App Store 礼品卡价格对比",
-    "n": 4359
+    "n": 4516
    },
    {
     "sec": "顶栏导航",
-    "n": 2185
+    "n": 2318
    },
    {
     "sec": "产品筛选",
-    "n": 666
+    "n": 703
    },
    {
     "sec": "App Store 礼品卡价格对比",
-    "n": 528
+    "n": 557
    },
    {
     "sec": "常见问题",
-    "n": 519
+    "n": 543
    },
    {
     "sec": "官网和 App Store 哪个便宜",
-    "n": 477
+    "n": 511
    },
    {
     "sec": "可以直接下单的店铺",
-    "n": 462
+    "n": 502
    },
    {
     "sec": "由我付",
-    "n": 426
+    "n": 442
    },
    {
     "sec": "用美国区礼品卡订阅 AI 会员",
-    "n": 291
+    "n": 304
    },
    {
     "sec": "代充、成品号、拼车价格行情",
-    "n": 274
+    "n": 297
    },
    {
     "sec": "首页比价表",
-    "n": 176
+    "n": 191
    },
    {
     "sec": "商品",
-    "n": 152
+    "n": 170
    },
    {
     "sec": "🇹🇷 土耳其区 App Store 礼品卡价格对比",
-    "n": 121
+    "n": 130
+   },
+   {
+    "sec": "🇯🇵 日本区 App Store 礼品卡价格对比",
+    "n": 81
    },
    {
     "sec": "首页-教程",
     "n": 76
    },
    {
-    "sec": "🇯🇵 日本区 App Store 礼品卡价格对比",
-    "n": 71
+    "sec": "各档位怎么买最便宜",
+    "n": 67
    },
    {
     "sec": "各地区 App Store 价格",
-    "n": 64
-   },
-   {
-    "sec": "各档位怎么买最便宜",
-    "n": 61
+    "n": 67
    },
    {
     "sec": "教程",
-    "n": 46
+    "n": 48
+   },
+   {
+    "sec": "ChatGPT Plus 各地区 App Store 价格",
+    "n": 45
+   },
+   {
+    "sec": "页脚",
+    "n": 44
    },
    {
     "sec": "注册后怎么订阅",
     "n": 43
    },
    {
-    "sec": "页脚",
-    "n": 38
+    "sec": "AI 会员优惠",
+    "n": 39
    },
    {
     "sec": "整体流程",
     "n": 38
-   },
-   {
-    "sec": "ChatGPT Plus 各地区 App Store 价格",
-    "n": 38
-   },
-   {
-    "sec": "AI 会员优惠",
-    "n": 35
    },
    {
     "sec": "用礼品卡订阅要花多少",
@@ -5177,35 +4863,35 @@
   "referrers": [
    {
     "host": "cn.bing.com",
-    "n": 1054
+    "n": 1118
    },
    {
     "host": "bing.com",
-    "n": 676
+    "n": 715
    },
    {
     "host": "chatgpt.com",
-    "n": 586
+    "n": 605
    },
    {
     "host": "google.com",
-    "n": 67
+    "n": 60
    },
    {
     "host": "baidu.com",
-    "n": 23
+    "n": 24
    },
    {
     "host": "m.baidu.com",
-    "n": 20
+    "n": 22
    },
    {
     "host": "duckduckgo.com",
-    "n": 18
+    "n": 19
    },
    {
     "host": "t.co",
-    "n": 10
+    "n": 16
    },
    {
     "host": "search.yahoo.com",
@@ -5220,15 +4906,15 @@
     "n": 3
    },
    {
+    "host": "doubao.com",
+    "n": 3
+   },
+   {
     "host": "weixin110.qq.com",
     "n": 2
    },
    {
     "host": "perplexity.ai",
-    "n": 2
-   },
-   {
-    "host": "gemini.google.com",
     "n": 2
    },
    {
@@ -5265,10 +4951,6 @@
    },
    {
     "host": "google.com.hk",
-    "n": 1
-   },
-   {
-    "host": "doubao.com",
     "n": 1
    },
    {
