@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-25",
+ "time": "2026-12-25 07:59",
+ "headline": "腾讯开源 Hy4.1 flash，输入每百万 token 0.04 美元",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 103,
+ "fact_check": [
+  "fix: 英伟达 4B 小模型 Dory2.0 可对标更大模型 (删去来源未提及的“提供 GGUF 版本下载”。)",
+  "fix: ChatGPT 订阅用户可免费领 30 天 Devin (删去来源未说明的“编程代理能力”。)",
+  "fix: Things 接入 ChatGPT 和 Claude，可用助手管待办 (删去来源未提及的“已经订阅相应 AI 服务的人”限定。)",
+  "fix: 黄仁勋称英伟达要做前沿模型，模型市场多一个玩家 (删去来源无法佐证的“高赞”和“政策游说”。)"
+ ],
+ "items": [
+  {
+   "title": "腾讯开源 Hy4.1 flash，百万上下文且调用便宜",
+   "summary": "腾讯发布并开放 Hy4.1 flash 权重，这是支持文本和图像输入的多模态模型，上下文达到 100 万 token。它已上架 OpenRouter，输入和输出价格分别为每百万 token 0.04 美元和 0.14 美元；另有测试提到其在 OSWorld 2.1 得到 74.9%，并可通过 WorkBuddy 免费使用。对需要长上下文、低调用成本的用户来说，这是一个新的开源选择。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "OpenRouter 新上架模型",
+     "title": "Tencent: Hy4.1 flash",
+     "url": "https://openrouter.ai/tencent/hy4.1-flash"
+    },
+    {
+     "name": "testingcatalog.com",
+     "title": "Tencent releases open-source Hy4.1 flash AI model",
+     "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/"
+    }
+   ]
+  },
+  {
+   "title": "英伟达 4B 小模型 Dory2.0 可对标更大模型",
+   "summary": "英伟达发布 Nemotron Dory2.0 4B，称这款 4B 模型在表现上可与 Gemma 4 26B、Qwen 3.6 35B 竞争。若实际体验接近宣传，小体积模型在资源有限场景中的可用性会更强。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "41 条评论",
+     "url": "https://news.ycombinator.com/item?id=51031390"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI 给 Codex 加声音，但禁代码作曲",
+   "summary": "OpenAI 为 ChatGPT 和 Codex 增加了声音生成能力，可根据文字生成音效、音乐和语音。同时，用户发现 Codex 会拒绝通过 MIDI、乐谱或代码创作原创音乐，相关讨论中有人称 OpenAI 员工确认这是有意设置。对用 Codex 做音乐相关项目的用户，相关代码请求可能被直接拦截。",
+   "take": "社区普遍不满这种限制过于武断、影响正当创作；也有人认为可能只是某个技能文件被加载，可以通过配置绕开，另有评论猜测与版权或安全策略有关。",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "url": "https://github.com/openai/codex/issues/70477"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "183 条评论",
+     "url": "https://news.ycombinator.com/item?id=51042083"
+    },
+    {
+     "name": "Hacker News",
+     "title": "OpenAI has banned composing music in Codex",
+     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "211 条评论",
+     "url": "https://news.ycombinator.com/item?id=51036911"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Did OpenAI just ban Codex from composing music through code?",
+     "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "74 条评论",
+     "url": "https://news.ycombinator.com/item?id=51033607"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "ChatGPT and Codex can now add sound to films and games",
+     "url": "https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 订阅用户可免费领 30 天 Devin",
+   "summary": "Cognition 为连接 ChatGPT 订阅计划的用户提供 30 天免费 Devin，并附 200 美元 Devin 额度，无需绑卡，需在 1 月 3 日前兑换。已有 ChatGPT 订阅的人可以借此试用 Devin。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Devin is free for 30 days with a ChatGPT plan",
+     "url": "https://news.sulat.com/2026/12/24/devin-chatgpt-free/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 和 Codex 下月停止支持 Intel Mac",
+   "summary": "OpenAI 宣布，ChatGPT 应用和 Codex 工具从下个月起不再官方支持 Intel 处理器的 Mac。仍在使用 Intel Mac 的用户将失去后续官方支持，需要留意自己的设备是否还能获得更新。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+     "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/"
+    }
+   ]
+  },
+  {
+   "title": "Claude Code 项目之间可以互发消息查答案",
+   "summary": "Claude Code 现在支持项目之间互相发消息：在一个项目中提问，可以取到另一个项目里的答案。对同时维护多个项目的用户来说，不必手动复制上下文，跨项目查询会更方便。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Claude Code projects can now message each other",
+     "url": "https://news.sulat.com/2026/12/24/claude-code-projects-messaging/"
+    }
+   ]
+  },
+  {
+   "title": "Things 接入 ChatGPT 和 Claude，可用助手管待办",
+   "summary": "待办应用 Things 已接入 ChatGPT 和 Claude，用户可以让这两个助手创建待办、整理项目和管理日程。可以直接用自然语言操作 Things，无需在应用里逐项设置。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt",
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Popular to-do app Things now works with ChatGPT and Claude - TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZmRkbEJLUTFXVmRzY3hiejM5QWt4N3JxdEVKWWpYVXVmWEU2LXBxdnZ5OTdkeFZ3bE03Rl84b3d3cUFfS2hkR3c0YlVTTHBYbWN2MmFFQ3pYM0lwY01EWnpsT1lhYkNScjIyeklzbkYzSnEwWkVldm52YTRwcmc5eTJvcVRkWktJRFp3dkFEYVhfMXJBcEpIVw?oc=5"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "Popular to-do app Things now works with ChatGPT and Claude",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+    }
+   ]
+  },
+  {
+   "title": "黄仁勋称英伟达要做前沿模型，模型市场多一个玩家",
+   "summary": "黄仁勋表示英伟达将把自己定位为前沿 AI 模型公司，并称未来芯片业务会更多采用保留所有权、全程监控的租赁方式。对普通用户目前没有直接功能变化，但这会影响模型供给和 AI 硬件竞争格局。",
+   "take": "有评论质疑这是为了股价，担心芯片租赁与全程监控带来反垄断问题；也有人认为大厂正转向 TPU 和自研芯片，英伟达是在把互补品商品化、拉拢模型公司。",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "640 条评论",
+     "url": "https://news.ycombinator.com/item?id=51036170"
+    }
+   ]
+  }
+ ]
+}
