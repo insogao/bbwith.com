@@ -1,12 +1,12 @@
 {
- "time": "2026-12-24 06:42",
+ "time": "2026-12-25 06:44",
  "products": {
   "chatgpt": {
    "id": "chatgpt",
    "name": "ChatGPT",
    "url": "https://chatgpt.com/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "页面打不开"
   },
   "claude": {
@@ -14,7 +14,7 @@
    "name": "Claude",
    "url": "https://claude.com/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -22,47 +22,47 @@
      "price": 20,
      "currency": "USD",
      "period": "month",
-     "note": "月付；比免费版更多用量"
+     "note": "含Free全部权益，用量更多"
     },
     {
      "name": "Pro",
      "price": 200,
      "currency": "USD",
      "period": "year",
-     "note": "年付$200，折合$17/月"
+     "note": "年付一次扣款，折合$17/月"
     },
     {
      "name": "Max",
      "price": 100,
      "currency": "USD",
      "period": "month",
-     "note": "5倍Pro用量，含API额度"
+     "note": "5倍Pro用量，含$100 API额度"
     },
     {
      "name": "Ultra",
      "price": 200,
      "currency": "USD",
      "period": "month",
-     "note": "10倍Pro周用量；验证后无5小时限制"
+     "note": "10倍Pro周用量，$200 API额度"
     },
     {
      "name": "Enterprise",
      "price": 20,
      "currency": "USD",
      "period": "year_monthly",
-     "note": "每席位月价，年付，另收用量费"
+     "note": "按席位月费，API用量另计"
     }
    ],
    "promos": [],
-   "annual_discount": "Pro 年付 $200（折合 $17/月），月付 $20/月",
-   "updated": "2026-12-24 06:42"
+   "annual_discount": "年付总价 $200，折合 $17/月（月付 $20/月）",
+   "updated": "2026-12-25 06:44"
   },
   "gemini": {
    "id": "gemini",
    "name": "Google AI（Gemini）",
    "url": "https://gemini.google/subscriptions/",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -70,40 +70,40 @@
      "price": 4.99,
      "currency": "USD",
      "period": "month",
-     "note": "含400GB存储及更多Gemini额度"
+     "note": "2倍免费版用量，400GB存储"
     },
     {
      "name": "Google AI Pro",
      "price": 19.99,
      "currency": "USD",
      "period": "month",
-     "note": "含5TB存储、YouTube Premium Lite"
+     "note": "4倍免费版用量，5TB存储"
     },
     {
      "name": "Google AI Ultra 5x",
      "price": 99.99,
      "currency": "USD",
      "period": "month",
-     "note": "5倍Pro额度、20TB存储"
+     "note": "Pro 5倍用量，20TB起存储"
     },
     {
      "name": "Google AI Ultra 20x",
      "price": 199.99,
      "currency": "USD",
      "period": "month",
-     "note": "20倍Pro额度、最高等级AI权益"
+     "note": "Pro 20倍用量，20TB起存储"
     }
    ],
    "promos": [],
    "annual_discount": "",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "grok": {
    "id": "grok",
    "name": "Grok / SuperGrok",
    "url": "https://grok.com/plans",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -111,69 +111,69 @@
      "price": 8,
      "currency": "USD",
      "period": "month",
-     "note": "共享 AI 额度，基础权益"
+     "note": "共享AI额度，含Grok API"
     },
     {
      "name": "Plus",
      "price": 8,
      "currency": "USD",
      "period": "year",
-     "note": "共享 AI 额度，基础权益"
+     "note": "共享AI额度，含Grok API"
     },
     {
      "name": "Premium",
      "price": 30,
      "currency": "USD",
      "period": "month",
-     "note": "Plus 全部，4 倍用量，14 天试用"
+     "note": "额度为Plus的4倍"
     },
     {
      "name": "Super",
      "price": 100,
      "currency": "USD",
      "period": "month",
-     "note": "Premium 全部，15 倍用量"
+     "note": "额度为Plus的15倍"
     },
     {
      "name": "Super",
      "price": 100,
      "currency": "USD",
      "period": "year",
-     "note": "Premium 全部，15 倍用量"
+     "note": "额度为Plus的15倍"
     },
     {
      "name": "Ultra",
      "price": 200,
      "currency": "USD",
      "period": "month",
-     "note": "Super 全部，50 倍用量"
+     "note": "额度为Plus的50倍"
     },
     {
      "name": "Ultra",
      "price": 200,
      "currency": "USD",
      "period": "year",
-     "note": "Super 全部，50 倍用量"
+     "note": "额度为Plus的50倍"
     }
    ],
    "promos": [
     {
-     "title": "Premium 免费试用",
-     "detail": "前 14 天 $0，之后 $30/月",
+     "title": "Premium 14天0元试用",
+     "detail": "前14天收费0美元，之后每月30美元",
      "audience": "",
      "ends": "",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     }
    ],
    "annual_discount": "",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "perplexity": {
    "id": "perplexity",
    "name": "Perplexity",
    "url": "https://www.perplexity.ai/pro",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "plans": [
     {
      "name": "Pro",
@@ -213,7 +213,7 @@
    "name": "Cursor",
    "url": "https://cursor.com/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -221,40 +221,40 @@
      "price": 8,
      "currency": "USD",
      "period": "month",
-     "note": "含免费功能及共享AI额度"
+     "note": "含免费版及共享AI额度、API"
     },
     {
      "name": "Premium",
      "price": 30,
      "currency": "USD",
      "period": "month",
-     "note": "4倍Plus用量，含Grok Bot和视频生成"
+     "note": "Plus 4倍额度，含Bot和视频生成"
     },
     {
      "name": "Super",
      "price": 100,
      "currency": "USD",
      "period": "month",
-     "note": "15倍Plus用量，更高额度与峰时加速"
+     "note": "Plus 15倍额度，含更高限额"
     },
     {
      "name": "Ultra",
      "price": 200,
      "currency": "USD",
      "period": "month",
-     "note": "50倍Plus用量，最高额度与优先支持"
+     "note": "Plus 50倍额度，最高限额"
     }
    ],
    "promos": [],
    "annual_discount": "",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "windsurf": {
    "id": "windsurf",
    "name": "Windsurf",
    "url": "https://windsurf.com/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -262,33 +262,33 @@
      "price": 20,
      "currency": "USD",
      "period": "month",
-     "note": "含日/周刷新额度，超额按量计费"
+     "note": "含每日和每周刷新用量额度"
     },
     {
      "name": "Max",
      "price": 200,
      "currency": "USD",
      "period": "month",
-     "note": "更高用量额度，包含 Pro 全部权益"
+     "note": "更高用量额度，含 Pro 全部权益"
     },
     {
      "name": "Teams",
      "price": 80,
      "currency": "USD",
      "period": "month",
-     "note": "最多100人共享按量积分"
+     "note": "最多100人共享按需额度"
     }
    ],
    "promos": [],
    "annual_discount": "",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "copilot": {
    "id": "copilot",
    "name": "GitHub Copilot",
    "url": "https://github.com/features/copilot/plans",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -296,41 +296,41 @@
      "price": 10,
      "currency": "USD",
      "period": "month",
-     "note": "含每月$15额度及云端功能"
+     "note": "每月15美元AI额度，含无限补全"
     },
     {
      "name": "Pro+",
      "price": 39,
      "currency": "USD",
      "period": "month",
-     "note": "含$70额度及高级模型"
+     "note": "每月70美元AI额度，含高级模型"
     },
     {
      "name": "Max",
      "price": 100,
      "currency": "USD",
      "period": "month",
-     "note": "含$200额度及优先访问"
+     "note": "每月200美元AI额度，优先新模型"
     }
    ],
    "promos": [
     {
-     "title": "Fusion 用量 7 折",
-     "detail": "Copilot Fusion 使用费减免 30%。",
+     "title": "Fusion用量限时优惠",
+     "detail": "Copilot Fusion 使用量享30%折扣，截止12月31日。",
      "audience": "",
      "ends": "2026-12-31",
-     "first_seen": "2026-12-23 06:43"
+     "first_seen": "2026-12-25 06:44"
     }
    ],
    "annual_discount": "",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "midjourney": {
    "id": "midjourney",
    "name": "Midjourney",
    "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "页面打不开"
   },
   "suno": {
@@ -338,7 +338,7 @@
    "name": "Suno",
    "url": "https://suno.com/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -346,54 +346,54 @@
      "price": 10,
      "currency": "USD",
      "period": "month",
-     "note": "2500积分，20次下载，含商用权"
+     "note": "2,500积分/月，可下载并商用"
     },
     {
      "name": "Pro",
      "price": 96,
      "currency": "USD",
      "period": "year",
-     "note": "2500积分/月，20次下载/月，含商用权"
+     "note": "2,500积分/月，可下载并商用"
     },
     {
      "name": "Premier",
      "price": 30,
      "currency": "USD",
      "period": "month",
-     "note": "10000积分，60次下载，含Studio"
+     "note": "10,000积分/月，含Suno Studio"
     },
     {
      "name": "Premier",
      "price": 288,
      "currency": "USD",
      "period": "year",
-     "note": "10000积分/月，60次下载/月，含Studio"
+     "note": "10,000积分/月，含Suno Studio"
     },
     {
      "name": "Platinum",
      "price": 120,
      "currency": "USD",
      "period": "month",
-     "note": "15000积分，120次下载，含视觉积分"
+     "note": "15,000积分/月，含视觉积分"
     },
     {
      "name": "Platinum",
      "price": 1200,
      "currency": "USD",
      "period": "year",
-     "note": "15000积分/月，120次下载/月，含视觉积分"
+     "note": "15,000积分/月，含视觉积分"
     }
    ],
    "promos": [],
    "annual_discount": "年付最高省 20%",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "elevenlabs": {
    "id": "elevenlabs",
    "name": "ElevenLabs",
    "url": "https://elevenlabs.io/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -401,125 +401,153 @@
      "price": 6,
      "currency": "USD",
      "period": "month",
-     "note": "首月$1，30k额度/月"
+     "note": "3万积分/月，含商用许可等"
     },
     {
      "name": "Creator",
      "price": 22,
      "currency": "USD",
      "period": "month",
-     "note": "首月$11，121k额度/月"
+     "note": "12.1万积分/月，含专业声音克隆等"
     },
     {
      "name": "Pro",
      "price": 99,
      "currency": "USD",
      "period": "month",
-     "note": "600k额度/月，192kbps音频"
+     "note": "60万积分/月，含高音质输出等"
     },
     {
      "name": "Scale",
      "price": 299,
      "currency": "USD",
      "period": "month",
-     "note": "1.8M额度/月，3个专业克隆"
+     "note": "180万积分/月，含660自定义音色槽"
     },
     {
      "name": "Business",
      "price": 990,
      "currency": "USD",
      "period": "month",
-     "note": "6M额度/月，10个专业克隆"
+     "note": "600万积分/月，含10个专业声音克隆"
     }
    ],
    "promos": [
     {
-     "title": "Starter 首月$1",
-     "detail": "首月支付 $1，之后按 $6/月续费",
+     "title": "Starter首月特惠",
+     "detail": "首月仅1美元，之后每月6美元",
      "audience": "",
      "ends": "2027-01-12",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     },
     {
-     "title": "Creator 首月5折",
-     "detail": "首月 $11，之后 $22/月",
+     "title": "Creator首月5折",
+     "detail": "首月11美元，之后每月22美元",
      "audience": "",
      "ends": "",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     },
     {
-     "title": "初创项目免费12个月",
-     "detail": "提供 3300 万字符额度，有效期 12 个月",
-     "audience": "新创产品或初创公司",
+     "title": "初创项目免费计划",
+     "detail": "可免费使用12个月，含3300万字符，用于构建、发布和测试",
+     "audience": "初创企业或新产品团队",
      "ends": "",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     }
    ],
    "annual_discount": "",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "lovart": {
    "id": "lovart",
    "name": "Lovart",
    "url": "https://www.lovart.ai/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
+    {
+     "name": "Starter",
+     "price": 19,
+     "currency": "USD",
+     "period": "month",
+     "note": "2,000额度/月，个人设计代理"
+    },
     {
      "name": "Starter",
      "price": 16,
      "currency": "USD",
      "period": "year_monthly",
-     "note": "2,000 credits/月；年付"
+     "note": "年付折合月价；2,000额度/月"
+    },
+    {
+     "name": "Basic",
+     "price": 32,
+     "currency": "USD",
+     "period": "month",
+     "note": "3,500额度/月，个人设计代理"
     },
     {
      "name": "Basic",
      "price": 27,
      "currency": "USD",
      "period": "year_monthly",
-     "note": "3,500 credits/月；年付"
+     "note": "年付折合月价；3,500额度/月"
+    },
+    {
+     "name": "Pro",
+     "price": 90,
+     "currency": "USD",
+     "period": "month",
+     "note": "11,000额度/月，个人设计代理"
     },
     {
      "name": "Pro",
      "price": 44,
      "currency": "USD",
      "period": "year_monthly",
-     "note": "11,000 credits/月；续费$74/月"
+     "note": "年付折合月价；11,000额度/月"
+    },
+    {
+     "name": "Ultimate",
+     "price": 199,
+     "currency": "USD",
+     "period": "month",
+     "note": "27,000额度/月，高级权益"
     },
     {
      "name": "Ultimate",
      "price": 109,
      "currency": "USD",
      "period": "year_monthly",
-     "note": "27,000 credits/月；续费$166/月"
+     "note": "年付折合月价；27,000额度/月"
     }
    ],
    "promos": [
     {
-     "title": "圣诞会员折扣",
-     "detail": "Starter/Basic 减 16%，Pro 减 51%，Ultimate 减 45%",
-     "audience": "会员方案用户",
+     "title": "圣诞会员限时特惠",
+     "detail": "会员方案最高减 51%，另赠 20 个 Sd2.5 Flash 视频",
+     "audience": "",
      "ends": "",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     },
     {
-     "title": "限时赠20个视频",
-     "detail": "Sd2.5 Flash 视频免费生成额度，限 Pro 与 Ultimate 会员",
-     "audience": "Pro、Ultimate 会员",
+     "title": "Pro和Ultimate限时赠",
+     "detail": "免费使用 Sd 2.5 Flash 生成",
+     "audience": "Pro、Ultimate 用户",
      "ends": "",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     }
    ],
-   "annual_discount": "年付最高省 51%（Starter/Basic 16%、Pro 51%、Ultimate 45%）",
-   "updated": "2026-12-24 06:42"
+   "annual_discount": "年付最高省51%（Starter/Basic 16%，Pro 51%，Ultimate 45%）",
+   "updated": "2026-12-25 06:44"
   },
   "kling": {
    "id": "kling",
    "name": "可灵 Kling",
    "url": "https://app.klingai.com/global/membership/membership-plan",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -527,108 +555,116 @@
      "price": 8.8,
      "currency": "USD",
      "period": "month",
-     "note": "660积分/月，去水印商用"
+     "note": "660积分/月，支持商用"
     },
     {
      "name": "Pro",
      "price": 32.56,
      "currency": "USD",
      "period": "month",
-     "note": "3000积分/月，去水印商用"
+     "note": "3000积分/月，支持商用"
     },
     {
      "name": "Premier",
      "price": 181.99,
      "currency": "USD",
      "period": "month",
-     "note": "18000积分/月，Dolby Vision"
+     "note": "18000积分/月，最快生成队列"
     },
     {
      "name": "Ultra+",
      "price": 544.99,
      "currency": "USD",
      "period": "month",
-     "note": "57000积分/月，Dolby Vision"
+     "note": "57000积分/月，最快生成队列"
     }
    ],
    "promos": [
     {
-     "title": "Standard 首月7折",
-     "detail": "首月 $6.99（原价 $10），之后 $8.8/月；仅首次购买可用一次，可随时取消。",
+     "title": "首月7折限时优惠",
+     "detail": "Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99；仅首次购买可用一次，之后按后续月费计费。",
      "audience": "首次购买用户",
      "ends": "",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     },
     {
-     "title": "Pro 首月7折",
-     "detail": "首月 $25.99（原价 $37），之后 $32.56/月；仅首次购买可用一次，可随时取消。",
-     "audience": "首次购买用户",
-     "ends": "",
-     "first_seen": "2026-12-24 06:42"
-    },
-    {
-     "title": "Premier 首月7折",
-     "detail": "首月 $144.99（原价 $207），之后 $181.99/月；仅首次购买可用一次，可随时取消。",
-     "audience": "首次购买用户",
-     "ends": "",
-     "first_seen": "2026-12-24 06:42"
-    },
-    {
-     "title": "Ultra+ 首月7折",
-     "detail": "首月 $432.99（原价 $619），之后 $544.99/月；仅首次购买可用一次，可随时取消。",
-     "audience": "首次购买用户",
-     "ends": "",
-     "first_seen": "2026-12-24 06:42"
-    },
-    {
-     "title": "推荐码升级加10%",
-     "detail": "输入推荐码升级可享 +10%。",
+     "title": "升级推荐码加赠",
+     "detail": "输入推荐码后升级可额外获得 10%",
      "audience": "",
      "ends": "",
-     "first_seen": "2026-12-24 06:42"
+     "first_seen": "2026-12-25 06:44"
     },
     {
-     "title": "限时免费积分",
-     "detail": "可领取免费灵感积分及订阅者专属福利，需登录；积分仅限 Kling AI 平台使用。",
-     "audience": "",
+     "title": "图像模型折扣",
+     "detail": "Kling Image 4.0 最高可享 67% 优惠（约 3.3 折）",
+     "audience": "付费订阅用户",
      "ends": "",
-     "first_seen": "2026-12-22 06:42"
+     "first_seen": "2026-12-25 06:44"
+    },
+    {
+     "title": "杜比视界折扣",
+     "detail": "Kling 4.0 杜比视界可抢先体验并享 62% 折扣",
+     "audience": "Premier/Ultra+ 订阅用户",
+     "ends": "",
+     "first_seen": "2026-12-25 06:44"
+    },
+    {
+     "title": "限时免费灵感积分",
+     "detail": "可领取，积分仅限在可灵平台内使用",
+     "audience": "登录用户",
+     "ends": "",
+     "first_seen": "2026-12-25 06:44"
     }
    ],
    "annual_discount": "年付省 34%",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "manus": {
    "id": "manus",
    "name": "Manus",
    "url": "https://manus.im/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
-   "plans": [],
-   "promos": [
+   "plans": [
     {
-     "title": "Pro 首月加赠积分",
-     "detail": "额外到账 1,000 credits。",
-     "audience": "Pro 方案用户",
-     "first_seen": "2026-12-24 06:42"
+     "name": "Pro",
+     "price": 20,
+     "currency": "USD",
+     "period": "month",
+     "note": "4,000积分/月，首月赠1,000"
     },
     {
-     "title": "Max 首月加赠积分",
-     "detail": "额外到账 10,000 credits。",
-     "audience": "Max 方案用户",
-     "first_seen": "2026-12-24 06:42"
+     "name": "Max",
+     "price": 200,
+     "currency": "USD",
+     "period": "month",
+     "note": "40,000积分/月，首月赠10,000"
+    }
+   ],
+   "promos": [
+    {
+     "title": "Pro 首月积分加赠",
+     "detail": "首月额外赠送 1,000 积分。",
+     "audience": "",
+     "first_seen": "2026-12-25 06:44"
+    },
+    {
+     "title": "Max 首月积分加赠",
+     "detail": "首月额外赠送 10,000 积分。",
+     "audience": "",
+     "first_seen": "2026-12-25 06:44"
     }
    ],
    "annual_discount": "年付省 17%",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "runninghub": {
    "id": "runninghub",
    "name": "RunningHub",
    "url": "https://www.runninghub.cn/vip-rights",
    "region": "cn",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "页面打不开"
   },
   "liblib": {
@@ -636,7 +672,7 @@
    "name": "LiblibAI 哩布哩布",
    "url": "https://www.liblib.art/pricing",
    "region": "cn",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "页面打不开"
   },
   "jimeng": {
@@ -644,27 +680,41 @@
    "name": "即梦 / Dreamina",
    "url": "https://dreamina.capcut.com/ai-tool/subscription",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
+   "status": "ok",
    "plans": [],
    "promos": [
     {
-     "title": "最高省78%",
-     "detail": "升级可解锁最高14天Seedance 2.5无限量使用。",
+     "title": "积分包最高 81% 优惠",
+     "detail": "积分包最高 81% OFF；通过 CLI/MCP 使用积分减少 20%",
      "audience": "",
      "ends": "",
-     "first_seen": "2026-12-20 06:43"
+     "first_seen": "2026-12-25 06:44"
+    },
+    {
+     "title": "套餐低至 $0.29",
+     "detail": "GPT Image 2.5 与 Nano Banana Pro 无限生成图片；Seedance 2.5 720p 每秒 $0.01 起；登录领取",
+     "audience": "",
+     "ends": "",
+     "first_seen": "2026-12-25 06:44"
+    },
+    {
+     "title": "注册最高赠 152 积分",
+     "detail": "新注册可领最高 152 积分；每日可领免费积分，完成任务可获 5 次模型使用",
+     "audience": "新用户",
+     "ends": "",
+     "first_seen": "2026-12-25 06:44"
     }
    ],
    "annual_discount": "",
-   "updated": "2026-12-20 06:43",
-   "status": "没有识别到价格（可能是登录页或验证页）"
+   "updated": "2026-12-25 06:44"
   },
   "kimi": {
    "id": "kimi",
    "name": "Kimi",
    "url": "https://www.kimi.com/membership/pricing",
    "region": "cn",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -679,7 +729,7 @@
      "price": 39,
      "currency": "USD",
      "period": "month",
-     "note": "2倍代理额度，Pro优选"
+     "note": "2倍代理额度，可访问高速模型"
     },
     {
      "name": "Max",
@@ -693,19 +743,19 @@
      "price": 199,
      "currency": "USD",
      "period": "month",
-     "note": "10倍代理额度，终极赋能"
+     "note": "10倍代理额度"
     }
    ],
    "promos": [],
-   "annual_discount": "年付最高省 $480",
-   "updated": "2026-12-24 06:42"
+   "annual_discount": "年付最多省 $480",
+   "updated": "2026-12-25 06:44"
   },
   "notion": {
    "id": "notion",
    "name": "Notion AI",
    "url": "https://www.notion.com/pricing",
    "region": "global",
-   "checked": "2026-12-24 06:42",
+   "checked": "2026-12-25 06:44",
    "status": "ok",
    "plans": [
     {
@@ -720,12 +770,12 @@
      "price": 20,
      "currency": "USD",
      "period": "month",
-     "note": "成长型企业团队协作，含AI额度"
+     "note": "成长型企业，含AI额度"
     }
    ],
    "promos": [],
    "annual_discount": "年付最多省 20%",
-   "updated": "2026-12-24 06:42"
+   "updated": "2026-12-25 06:44"
   },
   "poe": {
    "id": "poe",
