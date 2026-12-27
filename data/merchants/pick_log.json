@@ -1787,5 +1787,25 @@
   "full": true,
   "picked": [],
   "dropped": []
+ },
+ {
+  "date": "2026-12-27",
+  "removed_gone": [
+   "G48247275"
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "plan": "chatgpt/plus",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2026-12-27",
+  "plan": "chatgpt/pro-200",
+  "full": true,
+  "picked": [],
+  "dropped": []
  }
 ]
