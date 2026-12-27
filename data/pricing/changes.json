@@ -1,102 +1,5 @@
 [
  {
-  "t": "2026-12-03 06:46",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "初创企业免费12个月",
-  "detail": "含3300万字符，用于构建、发布和测试。"
- },
- {
-  "t": "2026-12-03 06:46",
-  "id": "kling",
-  "kind": "promo",
-  "title": "月付首3月35%折扣",
-  "detail": "Standard 6.5、Pro 24、Premier 135、Ultra+ 402 美元/月，之后分别 8.8、32.56、181.99、544.99 美元/月；一次性优惠，可取消。"
- },
- {
-  "t": "2026-12-03 06:46",
-  "id": "kling",
-  "kind": "promo",
-  "title": "推荐码福利",
-  "detail": "输入推荐码升级可享 +10%。"
- },
- {
-  "t": "2026-12-03 06:46",
-  "id": "kling",
-  "kind": "promo",
-  "title": "杜比视界限时优惠",
-  "detail": "享 2 次免费试用，生成费用 62% Off，限时。"
- },
- {
-  "t": "2026-12-03 06:46",
-  "id": "kling",
-  "kind": "promo",
-  "title": "限时免费积分",
-  "detail": "登录可领取，另享订阅者专属权益。"
- },
- {
-  "t": "2026-12-03 06:46",
-  "id": "manus",
-  "kind": "price",
-  "plan": "Pro",
-  "period": "month",
-  "from": "20 USD",
-  "to": "19 USD"
- },
- {
-  "t": "2026-12-03 06:46",
-  "id": "manus",
-  "kind": "price",
-  "plan": "Max",
-  "period": "month",
-  "from": "200 USD",
-  "to": "199 USD"
- },
- {
-  "t": "2026-12-04 06:45",
-  "id": "gemini",
-  "kind": "price",
-  "plan": "Google AI Ultra",
-  "period": "month",
-  "from": "199.99 USD",
-  "to": "99.99 USD"
- },
- {
-  "t": "2026-12-04 06:45",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Pro限时积分赠送",
-  "detail": "赠40美元Computer积分"
- },
- {
-  "t": "2026-12-04 06:45",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Max限时积分赠送",
-  "detail": "赠350美元Computer积分"
- },
- {
-  "t": "2026-12-04 06:45",
-  "id": "copilot",
-  "kind": "promo",
-  "title": "Fusion 用量 7 折",
-  "detail": "Copilot Fusion 用量享 30% 折扣，截止 12 月 31 日。"
- },
- {
-  "t": "2026-12-04 06:45",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Starter 首月特价",
-  "detail": "$1，之后 $6/月"
- },
- {
-  "t": "2026-12-04 06:45",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Creator 首月 5 折",
-  "detail": "$11，之后 $22/月"
- },
- {
   "t": "2026-12-04 06:45",
   "id": "elevenlabs",
   "kind": "promo",
@@ -2162,5 +2065,96 @@
   "kind": "promo",
   "title": "Max首月加赠10000积分",
   "detail": "订阅Max后首月额外到账，次月起恢复每月40,000积分"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "grok",
+  "kind": "promo",
+  "title": "14天免费试用",
+  "detail": "前两周$0，之后$30/月自动续订"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Pro限时积分加赠",
+  "detail": "赠送40美元 Computer 积分"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "perplexity",
+  "kind": "promo",
+  "title": "Max限时积分加赠",
+  "detail": "赠送350美元 Computer 积分"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion用量7折",
+  "detail": "Copilot Fusion 用量享30%折扣，截止12月31日"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月1美元",
+  "detail": "首月价格 $1，之后每月 $6"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月5折",
+  "detail": "首月价格 $11，之后每月 $22"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创项目免费用12个月",
+  "detail": "可免费使用 33M 字符，权益有效期 12 个月"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "Muse 2.0 限时赠图",
+  "detail": "圣诞活动期间，合资格方案可获最多400张免费图片或最多30天无限生成。"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月7折",
+  "detail": "Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99，仅限首次购买一次"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "推荐码升级礼遇",
+  "detail": "升级可额外获得 10% 加成"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0模型优惠",
+  "detail": "最高可享 67% 折扣"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "杜比视界早享优惠",
+  "detail": "Kling 4.0 Dolby Vision 抢先体验享 62% 折扣"
+ },
+ {
+  "t": "2026-12-28 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "积分限时赠送",
+  "detail": "可领取免费积分，Bonus Inspiration Credits 仅限 Kling AI 平台使用"
  }
 ]
