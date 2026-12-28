@@ -1,5 +1,5 @@
 {
- "time": "2026-12-28T01:54+00:00",
+ "time": "2026-12-28T12:42+00:00",
  "source": "16688 公开商品页接口",
  "items": [
   {
@@ -141,7 +141,7 @@
    "plan": "grok/supergrok",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：该商户已关闭交易",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "AI即刻智联-代理马∶ok12",
    "title": "【旧版本】Gro-k-Super  30刀1个月卡 【30天质保订阅，不质保封号】，要没会员的状态，不能覆盖，可开发票"
   },
@@ -282,7 +282,7 @@
    "plan": "chatgpt/pro-100",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "AI充值",
    "title": "【卡冲不可覆盖】自动发货现货GP（T）Pro100美金 官方充值现货全自动发货 质保30天 秒开发票🔥🔥🔥（直充自己的号）"
   },
@@ -449,34 +449,12 @@
   },
   {
    "goods_no": "G36580884",
-   "ok": true,
    "plan": "chatgpt/pro-100",
    "type": "topup",
-   "added": "2026-12-11",
-   "shop_no": "S677698",
+   "ok": false,
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "大个儿---欢迎分销--对接：97dg",
-   "title": "Pro100 5X 100$ 官方充值月卡(质保一个月) -正规卡冲非ios-充值个人账号-(24小时全自动充值)-可开票 -可自助升级高等级套餐",
-   "price": 589.8,
-   "total": 606.31,
-   "stock": 4,
-   "manual": false,
-   "in_stock": true,
-   "sales": "2432人付款",
-   "shop_sales": "1.7万+付款",
-   "months": 4,
-   "deposit": 1500,
-   "region": "中国山东",
-   "pays": [
-    "alipay"
-   ],
-   "warranty": "质保 30 天",
-   "risks": [],
-   "url": "https://www.16688.com.cn/goods/G36580884",
-   "checked": "2026-12-27T16:36+00:00",
-   "missing": 0,
-   "since": "2026-12-27T04:38+00:00",
-   "stale": true,
-   "why": "本轮读取失败，显示 2026-12-27T16:36 的数据"
+   "title": "Pro100 5X 100$ 官方充值月卡(质保一个月) -正规卡冲非ios-充值个人账号-(24小时全自动充值)-可开票 -可自助升级高等级套餐"
   },
   {
    "goods_no": "G53931744",
@@ -517,7 +495,7 @@
    "plan": "claude/max-20x",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "AI一手源头",
    "title": "【美区官网卡充】Claude Ultra Max20x 200刀 美区官网正规订阅代充  质保订阅  仅限有账单记录的Max老账号续费"
   },
@@ -622,7 +600,9 @@
    "url": "https://www.16688.com.cn/goods/G45286054",
    "checked": "2026-12-28T01:54+00:00",
    "missing": 0,
-   "since": "2026-12-27T04:38+00:00"
+   "since": "2026-12-27T04:38+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-28T01:54 的数据"
   },
   {
    "goods_no": "G12416427",
@@ -794,7 +774,7 @@
    "plan": "google-ai/pro",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "Ai小铺",
    "title": "Gemini Pro 单月CDK卡密 | 自助升级自己账号 (24H内首兑质保·自动发卡)"
   },
@@ -971,7 +951,7 @@
    "plan": "chatgpt/pro-200",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "",
    "title": ""
   },
@@ -980,7 +960,7 @@
    "plan": "chatgpt/pro-200",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "",
    "title": ""
   },
@@ -989,7 +969,7 @@
    "plan": "chatgpt/pro-200",
    "type": "topup",
    "ok": false,
-   "why": "连续读取失败：HTTP Error 522: Connection Timeout with Origin Server",
+   "why": "连续读取失败：Remote end closed connection without response",
    "shop": "",
    "title": ""
   },
@@ -1023,7 +1003,9 @@
    "url": "https://www.16688.com.cn/goods/G23611756",
    "checked": "2026-12-28T01:54+00:00",
    "missing": 0,
-   "since": "2026-12-28T01:54+00:00"
+   "since": "2026-12-28T01:54+00:00",
+   "stale": true,
+   "why": "本轮读取失败，显示 2026-12-28T01:54 的数据"
   }
  ]
 }
