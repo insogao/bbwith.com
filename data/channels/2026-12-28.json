@@ -1,10 +1,10 @@
 {
  "date": "2026-12-28",
- "time": "2026-12-28T00:36+08:00",
+ "time": "2026-12-28T08:54+08:00",
  "source": "16688",
  "currency": "CNY",
- "usd_cny": 6.690327,
- "listings_seen": 292,
+ "usd_cny": 6.685703,
+ "listings_seen": 289,
  "mode": "sample",
  "plans": {
   "google-ai/pro": {
@@ -165,9 +165,9 @@
    },
    "account-short": {
     "count": 6,
-    "min": 30.0,
-    "p25": 40.0,
-    "median": 62.5,
+    "min": 27.0,
+    "p25": 30.0,
+    "median": 47.5,
     "sales": 0,
     "trimmed": 0,
     "no_guarantee": 0
@@ -266,10 +266,10 @@
   },
   "claude/max-20x": {
    "topup": {
-    "count": 6,
+    "count": 5,
     "min": 1529.0,
-    "p25": 1600.0,
-    "median": 1699.5,
+    "p25": 1699.0,
+    "median": 1700.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
@@ -282,10 +282,10 @@
       "trimmed": 0
      },
      "us-ios": {
-      "count": 2,
+      "count": 1,
       "min": 1529.0,
       "p25": 1529.0,
-      "median": 1564.5,
+      "median": 1529.0,
       "sales": 0,
       "trimmed": 0
      }
@@ -408,18 +408,18 @@
   },
   "claude/max-5x": {
    "topup": {
-    "count": 6,
+    "count": 5,
     "min": 770.0,
     "p25": 819.0,
-    "median": 839.5,
+    "median": 830.0,
     "sales": 0,
     "trimmed": 0,
     "routes": {
      "us-ios": {
-      "count": 5,
+      "count": 4,
       "min": 770.0,
       "p25": 819.0,
-      "median": 830.0,
+      "median": 824.5,
       "sales": 0,
       "trimmed": 0
      },
