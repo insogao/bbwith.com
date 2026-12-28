@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-29",
+ "time": "2026-12-29 07:59",
+ "headline": "Claude桌面版被曝收集136项设备数据，官方已移除",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 98,
+ "fact_check": [
+  "fix: Claude桌面版被曝扫描电脑，官方已移除模块 (删去来源未提及的“为识别账号农场和转售者”目的，其余保留来源支持的工程师确认、136 项数据及移除模块等说法。)",
+  "fix: ChatGPT正开发Spotify播放器，可放整首歌 (删去来源未提及的“拆包信息”和“内测/测试阶段”，改为来源支持的“正在开发”。)"
+ ],
+ "items": [
+  {
+   "title": "Claude桌面版被曝扫描电脑，官方已移除模块",
+   "summary": "研究人员发现 Claude 桌面版带有一个隐藏模块，可读取 136 项设备数据；Anthropic 工程师确认植入了该模块，随后在争议中移除了它。对使用 Claude 桌面版的用户，这涉及本机信息被收集的隐私风险；网上也出现了检查脚本，但 HN 评论提醒不要随意运行陌生脚本。",
+   "take": "HN 上的反应以愤怒为主，认为这近似间谍软件、至少是处理不当的遥测；也有人追问它与普通回传数据的边界，并提醒检查工具本身可能带来安全风险。",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "750 条评论",
+     "url": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "164 条评论",
+     "url": "https://news.ycombinator.com/item?id=51093851"
+    },
+    {
+     "name": "Google News",
+     "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find - Security Affairs",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkI0RHBPTHNyTG10aW5TUlFpS0d3WTQydkhncEduUjEwMkNZa1pOTDBKWU83a0tZc1I0Ty1JTGVyT3dyVnBRaV9LaGdzaE00NjVBbTVUcXlucjh3TmpwQ0NzQXNEN3NEMVpjZUFibzNPcldiWGpNUkRZTWljZUFNeXpsNzFJOUtoZHZsVXZvU25HdGtJb3A4YUhwdFRmQUJETUdyZEFEdEJCczJQMDRvcmNuRmtPUU3SAbwBQVVfeXFMUGNYM1g3Y1lsaEw1WEpXeVY2RTBOSEJjTXVqcXRhQ2JkNTZiaEhOWGFlVlhOX2J5c2QzbEMwODFoVnNVSndETnBDako3N29xYUZHc2M5MXpMOGdkSmd2TkVPeGd1V2R1ei1oeHFKYWZnU19ROGtkMFFxbUQ4OU0yZDdYX05JMEJ4amFSVzlNeDBKbHJYQTNGbTBNaV9Gb3U3OGUwaTQ3Q0VnSE85SVowYTE2eFZuN2FoQS0zMDI?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop - Gizmodo",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2M5RE5ZblhrS0FHekRLYjhvUEo5TlV1WUpsamMwT01OU21GaDFjd21PeHVvYkJsd1hGdkpTSWgycnJzLW1oSGd3aUludEtJLWxxWm5KbFU0VlI0WUdVN1A4WmN4VXItTzBOWG9HUHk1OW5ZWmxhSERMTExNdWw0TmJJM3V6cTREckZ5enotRzVnc2JWckpzLVlsMkNtR0pRUmR1d1hB?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "OpenAI宣称证明BSD猜想，连发8篇论文",
+   "summary": "据报道，OpenAI 在 6 天内连发 8 篇论文，宣称把弱 BSD 猜想推进到强 BSD，证明范围还超过原题要求。这属于基础数学能力展示，尚待数学界检验；对普通用户，短期更像是在看模型推理能力上限，而不是直接可用的新产品。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "qbitai.com",
+     "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+     "url": "https://www.qbitai.com/2026/12/519877.html"
+    }
+   ]
+  },
+  {
+   "title": "Perplexity付费用户免费用DeepSeek",
+   "summary": "Perplexity 宣布，付费订阅者可在桌面应用和命令行工具中免费使用 DeepSeek Flash 与 Amazon Ergo 两个编程模型，优惠持续到 1 月 31 日。对已付费用户来说，这段时间写代码可多两个不额外收费的模型选择；报道提醒优惠并非覆盖所有用量。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "perplexity"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Perplexity makes DeepSeek Flash and Amazon Ergo free for coding",
+     "url": "https://news.sulat.com/2026/12/28/perplexity-free-open-models/"
+    }
+   ]
+  },
+  {
+   "title": "Codex云可直接预览iPhone应用，无需Mac",
+   "summary": "OpenAI 给 Codex Cloud 加入 iPhone 和 iPad 应用实时预览：用户可以在手机上的 ChatGPT 里描述应用、试用并继续改需求，不必安装 Xcode 或使用 Mac。测试者用这种方式在云端做出了一款 iPhone 游戏。对独立开发者和想快速试原型的人，门槛明显降低。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed - The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UUjF2T3NYd0RtRVRFSWlZbDJqUUFseVlUclhfUklDNXN0LXBKRHJiX2x2T2hDWnp4c0xkTkpDU2dndTBaMUdnZEw1NTRBYloycDZzOS1RaTN2ei1CVUVxOHoxbk05b1JXVDlvWm1uVHZ1OWJZbDA0UEtXajI?oc=5"
+    },
+    {
+     "name": "9to5mac.com",
+     "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+     "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+    },
+    {
+     "name": "testingcatalog.com",
+     "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+     "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "I built an iPhone game in Codex Cloud without a Mac",
+     "url": "https://news.sulat.com/2026/12/29/codex-cloud-iphone-app-previews/"
+    }
+   ]
+  },
+  {
+   "title": "谷歌给Gemini加防护，阻止其协助破解加密",
+   "summary": "Google DeepMind 表示，已在 Gemini Neon 和 Carbon 中上线防护措施，阻止模型协助破解广泛使用的加密算法。相关测试发现，8 条合法的密码学研究提示仍能完整得到回答，官方政策页面也尚未更新。普通用户基本不受影响，从事密码学研究的用户可能会遇到部分请求被拒。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic - The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NdkIzOTZtZVNKNDNGZHlUN0tUVUFtRHRwaWRrOWU2eHEzeGY4NmNYSUkxMHZocHVsMWxJZEsyWS1ZNEVHN0JaMklwSFg5WUVYYXNYV3gzSVdxcHBZSkVfVTNtVEVudEs1MS02UmpUb3djdUlRdE9iX2pDcE01QQ?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google adds cryptanalysis safeguards to Gemini Carbon and Neon",
+     "url": "https://news.sulat.com/2026/12/28/gemini-cryptanalysis-safeguards/"
+    },
+    {
+     "name": "9to5google.com",
+     "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+     "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/"
+    },
+    {
+     "name": "techcrunch.com",
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT正开发Spotify播放器，可放整首歌",
+   "summary": "ChatGPT 正在开发内置 Spotify 播放器，用户可直接播放完整歌曲并管理“喜欢的歌曲”。目前仍在开发中，是否只对 Premium 等付费用户开放尚不清楚。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "androidauthority.com",
+     "title": "ChatGPT could take its Spotify integration a step further with full music playback",
+     "url": "https://www.androidauthority.com/chatgpt-spotify-built-in-music-player-3750349/"
+    },
+    {
+     "name": "testingcatalog.com",
+     "title": "ChatGPT is working on a built-in Spotify music player",
+     "url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic被指借Claude窃取研究并封号",
+   "summary": "有研究者公开指控，Anthropic 员工就他们只在 Claude 对话中讨论过的未发表研究主动来信，相关资助条款还写明提交内容不保密，并有人称账号被封。这些说法尚未独立证实，但对把未公开研究交给 Claude 的用户，对话隐私和账号安全值得留意。",
+   "take": "HN 评论分成两派：不少人认为这坐实了 Anthropic 不可信，并呼吁转向开源模型；也有人指出这是未经证实的社交媒体传言，强调应先做事实核查。",
+   "kind": "industry",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Anthropic is stealing researchers' work and banning their accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "514 条评论",
+     "url": "https://news.ycombinator.com/item?id=51086611"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic工程师主张Claude可获准杀人",
+   "summary": "一名 Anthropic 工程师公开表示，Claude 在部分情况下应被允许执行致命行动，并把这种授权与警察、军队或国会授权的战争行为相提并论。相关言论在 HN 和科技媒体引发批评，有人认为这暴露了 AI 公司的伦理问题，也有人质疑推文缺少上下文。",
+   "take": "HN 评论以批评为主，认为这类主张令人不安；同时有评论质疑这是断章取义的社交媒体争论，要求看完整语境。",
+   "kind": "industry",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+     "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "422 条评论",
+     "url": "https://news.ycombinator.com/item?id=51079241"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+     "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "9 条评论",
+     "url": "https://news.ycombinator.com/item?id=51080089"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances' — compares lethal AI autonomy to police, military, and congressionally authorized acts of war - Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPeHhRUncxU3Nra3Y2N1NzTEpNRHZqMFVZOWRna29aY1hmb0M0ZDdLZFFVcm1OR2pqNDR1RzlQLW1vSDFZQXFiZmR3RGdVdW5WNjd1cE4zRG5RSm41SHNhb3BzbjJEejVzWmFtdXZqRzloandHMVJ3eWt5cGJQUmVRQXBUTnB2UWd4ZlNvQU0zMjZBNGZ1LUhmR2RzSEliSHUxY2dGUk8zZGRjUmRMdXV6akJHclFobTJ6TlhvQTk4T0cyakNnZXNBYnU4ZDFibHJUZzVTd0lrcHNtMmFBSmNMaWRkYWQydlQ3UUprTWRhMTZMeVJrVmtLaFMxMllvUS1vUWVucks2bkFjZkt1ZjQ3bHlEaXZtWFFhRks1TTJwZWVwV2R2S3pFTC0wbGRJWWt6R3pmOGlNNHRnN0hEem1JWXdnWU8zcWt5TUE5Sl84VVRhbTM4b1E?oc=5"
+    }
+   ]
+  }
+ ]
+}
