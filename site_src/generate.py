@@ -41,7 +41,8 @@ def load_days():
     return [json.load(open(f, encoding="utf8")) for f in files]
 
 
-CARRY_DAYS = 7  # how far back a plan missing from today's file may be taken from
+CARRY_DAYS = 30  # how far back a plan missing from today's file may be taken from
+# (seo 2026-12-28: was 7; X was missing 12-11..12-23, so from 12-18 its pages 404ed and Google dropped them)
 CARRIED = {}  # "product/plan" -> date of the file its prices were taken from, when not today
 
 
@@ -1614,6 +1615,9 @@ FX_ALL = {}
 # seo 2026-11-30 test: put the entry price in the search title for these pages first (high impressions, 0 clicks);
 # widen to the other /ai-pricing/ pages only if their click-through improves.
 PRICE_IN_TITLE = {"kimi", "kling"}
+# seo 2026-12-28: kling still 0 clicks on 440 impressions with the USD price in the title; add the CNY figure and
+# the full monthly price list in the description. Kimi stays as is (under 30 impressions, too few to judge).
+CNY_TITLE = {"kling"}
 
 
 def short_usd(v):
@@ -1678,9 +1682,18 @@ def build_pricing(day, cur):
             cp = min((x for x in plans if x.get("period") == "month" and (plan_price(x)[1] or 0) > 0), key=lambda x: plan_price(x)[1])
             yr = next((plan_price(x)[1] for x in plans if x.get("period") == "year" and x.get("name") == cp.get("name")), None)
             extra = (f"，{p['promos'][0]['title']}" if p.get("promos") else (f"，年付 {short_usd(yr)}" if yr else ""))
-            title_ = f"{p['name']} 会员多少钱？{cp.get('name', '')} {short_usd(cheapest)}/月起{extra}（{zh_date(day['date'])}）· 比比价"
+            cny = f"（约 ¥{cheapest * day['usd_cny']:.0f}）" if pid in CNY_TITLE and day.get("usd_cny") else ""
+            title_ = f"{p['name']} 会员多少钱？{cp.get('name', '')} {short_usd(cheapest)}/月起{cny}{extra}（{zh_date(day['date'])}）· 比比价"
+        desc_ = lead[:150]
+        if pid in CNY_TITLE and cheapest:
+            # seo 2026-12-28: searchers ask for a price list (「可灵收费价目表」「可灵会员多少钱」); give every monthly plan
+            mlist = "、".join(f"{x.get('name', '')} {short_usd(plan_price(x)[1])}" + (f"（{x['note']}）" if x.get("note") else "")
+                             for x in plans if x.get("period") == "month" and plan_price(x)[1])
+            desc_ = (f"{p['name']} 官网月付价格：{mlist}。"
+                     + (f"{p['promos'][0]['title']}。" if p.get("promos") else "")
+                     + (f"{p['annual_discount']}。" if p.get("annual_discount") else "") + "以结账页为准。")[:160]
         write(path, page(title_,
-                         lead[:150], path, body, [cr_ld], day["date"], noindex=not plans))
+                         desc_, path, body, [cr_ld], day["date"], noindex=not plans))
         if plans:  # a page with no prices at all stays out of the sitemap
             urls.append(path)
         rows += (f'<tr><td><a href="{path}">{e(p["name"])}</a></td><td data-v="{cheapest or 0:.2f}">{money(cheapest) if cheapest else "—"}</td>'
