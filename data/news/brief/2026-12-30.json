@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-30",
+ "time": "2026-12-30 07:58",
+ "headline": "Claude 隐蔽扫描被撤，Gemini 4 代码被窃",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 110,
+ "fact_check": [
+  "fix: Claude 桌面端扫描被撤，影响不到10%账号 (删除来源未提及的“应更新到最新版”建议，并将“大量评论”改为“有评论”。)",
+  "fix: Gemini 4 两款模型代码被窃，报道称联邦调查局介入调查 (将“谷歌称在调查”改为来源中的联邦调查局调查，并删除无来源的“对普通用户而言…功能变更”判断。)",
+  "fix: Marlin-4B 以 2.6GB 跑赢 24B (删除无来源的“GitHub 项目”和“作者称”，去掉来源未提的“等更大模型”，改以 Hacker News 条目为出处。)",
+  "fix: Codex 可在同个任务中切换两个 GPT 模型 (删除来源未提的“OpenAI 的”归属和“不同档位”说法。)",
+  "fix: Gemini 安卓版或将支持离线聊天和传文件 (删除来源未提及的“安装包中发现”和“拆解信息”，其余按报道保留。)"
+ ],
+ "items": [
+  {
+   "title": "Claude 桌面端扫描被撤，影响不到10%账号",
+   "summary": "Anthropic 确认曾在 12 月 15 日至 27 日对不到 10% 的 Free、Pro、Max、Ultra 账号运行一项“欺诈预防测试”，Claude 桌面端会收集设备信息；被曝光后，公司撤下该模块并删除已收集数据，iOS 和 Android 应用中的类似代码也已停用。Team 和 Enterprise 账号未参与这次测试。",
+   "take": "Hacker News 上有评论把它称为“间谍软件”，认为这严重损害了对 Anthropic 的信任；也有人指出这类设备信息收集与常见遥测差别不大，并提醒不要随意运行来源不明的检查脚本。",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "383 条评论",
+     "url": "https://news.ycombinator.com/item?id=51093851"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "756 条评论",
+     "url": "https://news.ycombinator.com/item?id=51097445"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Anthropic removes Claude feature that silently scanned your devices",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "243 条评论",
+     "url": "https://news.ycombinator.com/item?id=51101985"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code - The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOURhR3dNa2oxVHN0NmJfV2FiRUZBc1dKY1N4Sk1Tc3NRUC1XTkF6SDJyTFVJYk10SmF2d2dyaTRYMmlfV3RsYzY4RHpUWFlrcEZTNktwaW9kZE55cU92WERVS1dTejBxZ2g4cjZtN0FGbF9QcnR5VXM0anhSUnFxYUpPSFk?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 4 两款模型代码被窃，报道称联邦调查局介入调查",
+   "summary": "谷歌确认，一名攻击者在圣诞期间从内部测试环境复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款模型的代码；据报道联邦调查局已介入调查。谷歌没有说明模型权重是否也被拿走。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "Google News",
+     "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Google says a hacker stole Gemini 4 Carbon and Hydrogen code - The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0IzMTlUYmFKTFFGUkc0ck5OUExMZ0Q1M3pVLXpUOVNMTHhMemNQeFBEenhkWjhsY3JuVDR1U3Vpa1BFZGVfVngxZmlYVF9XRzZ0eHIzTm44MlBJYjBxQVZpdzI1eDh4Wk05NWFyNmpTR1NZcllLOXNOSGVxZ0pMdzNvUGs?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "FBI investigates theft of Google's advanced Gemini AI model code - Ynetnews",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MQmVPUUhaeG5UU0hPUUF1d0FOMTF0NDRVLTFaMm9pOUtrVFUyZndlMk80NFN1bHdMaUV2cDZwUmh4Mk00eHU0WkttVVBmNVc5QUplTWhpbUQwYVU5QWhtaWxB?oc=5"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "Google says a hacker copied Gemini code",
+     "url": "https://news.sulat.com/2026/12/30/gemini-code-theft/"
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT 手机端可直接预览并修改 App",
+   "summary": "OpenAI 给 Codex Cloud 加入 iPhone 和 iPad 应用预览：用户在 ChatGPT 里描述一个 App 后，可直接在手机上试运行并继续提修改要求，不必先配置 Xcode 或依赖 Mac。对没有完整开发环境的人来说，这降低了做一个手机 App 原型的门槛。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+     "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+    },
+    {
+     "name": "testingcatalog.com",
+     "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+     "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/"
+    }
+   ]
+  },
+  {
+   "title": "OpenRouter：Agent 占流量近八成",
+   "summary": "OpenRouter 的 2026 年度报告统计了 3.13 千万亿 token：11 月有 79% 的 token 来自 Agent 类应用，模型价格相比此前下降了 84%。这说明自动执行任务的程序已是用量主力，而模型调用成本仍在快速下降，按量付费的开发者和重度用户会直接感受到单价下降。",
+   "take": "",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "OpenRouter State of AI 2026 shows agents now lead in tokens",
+     "url": "https://www.testingcatalog.com/openrouter-state-of-ai-2026-shows-agents-now-lead-in-tokens/"
+    }
+   ]
+  },
+  {
+   "title": "Marlin-4B 以 2.6GB 跑赢 24B",
+   "summary": "Marlin-4B 只有约 2.6GB，Hacker News 条目称它在 115T/s 的速度下能跑赢 Mistral 24B 和 Gemma 12B。若这些数据在实际使用中成立，普通显卡或小内存机器也能运行质量不错的小模型。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "112 条评论",
+     "url": "https://news.ycombinator.com/item?id=51105330"
+    }
+   ]
+  },
+  {
+   "title": "Codex 可在同个任务中切换两个 GPT 模型",
+   "summary": "Codex 现在支持在一个任务执行到一半时切换模型，例如先让 GPT-6.2 Sol 起步，再引入 GPT-6.3 Astra 继续完成。用户不必为不同阶段重新开任务，可以按需要组合不同模型。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Switching Codex models in the middle of a prompt",
+     "url": "https://news.sulat.com/2026/12/29/codex-switch-models-mid-prompt/"
+    }
+   ]
+  },
+  {
+   "title": "索尼用 PlayStation 数据训练 AI",
+   "summary": "索尼更新 PlayStation 隐私政策，允许使用玩家的个人信息开发和训练 AI、机器学习模型，且用户不能选择退出；据 The Verge 报道，相关数据收集可能已持续数月，通知却到上周才发出。对玩家来说，账号和个人信息可能被用于 AI 训练，事前没有选择退出的机会。",
+   "take": "Hacker News 评论普遍批评通知滞后且无法退出，认为将游戏数据转用于 AI 训练应另行征得同意，也有人质疑这种条款是否符合 GDPR。",
+   "kind": "industry",
+   "products": [],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+     "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "386 条评论",
+     "url": "https://news.ycombinator.com/item?id=51102198"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "PlayStation can now train AI on player data",
+     "url": "https://news.sulat.com/2026/12/30/playstation-ai-training/"
+    },
+    {
+     "name": "theverge.com",
+     "title": "PlayStation has been training AI on your personal data for months",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    }
+   ]
+  },
+  {
+   "title": "Gemini 安卓版或将支持离线聊天和传文件",
+   "summary": "Android Authority 报道，Gemini 可能支持离线聊天和 Quick Share 文件分享：未来可能在没有网络时继续对话，并通过 Quick Share 一次发送最多 10 个文件。相关功能尚未上线；如果推出，地铁、飞机等无网场景也能用 Gemini，安卓用户传文件也会更方便。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "google-ai"
+   ],
+   "links": [
+    {
+     "name": "androidauthority.com",
+     "title": "Google Gemini could soon let you send files over Quick Share",
+     "url": "https://www.androidauthority.com/google-gemini-quick-share-files-apk-teardown-3750654/"
+    },
+    {
+     "name": "androidauthority.com",
+     "title": "Google could soon let you chat with Gemini even when your phone is offline",
+     "url": "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608/"
+    }
+   ]
+  }
+ ]
+}
