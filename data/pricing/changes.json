@@ -1,86 +1,5 @@
 [
  {
-  "t": "2026-12-07 06:43",
-  "id": "manus",
-  "kind": "price",
-  "plan": "Pro",
-  "period": "month",
-  "from": "19 USD",
-  "to": "20 USD"
- },
- {
-  "t": "2026-12-07 06:43",
-  "id": "manus",
-  "kind": "price",
-  "plan": "Max",
-  "period": "month",
-  "from": "199 USD",
-  "to": "200 USD"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Pro限时赠积分",
-  "detail": "赠送40美元Computer积分，限时活动"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "perplexity",
-  "kind": "promo",
-  "title": "Max限时赠积分",
-  "detail": "赠送350美元Computer积分，限时活动"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "copilot",
-  "kind": "promo",
-  "title": "Fusion 用量 7 折",
-  "detail": "Copilot Fusion 用量减免 30%"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "Starter首月1美元",
-  "detail": "截止 2026-12-15；次月起每月 6 美元"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "elevenlabs",
-  "kind": "promo",
-  "title": "初创企业免费12个月",
-  "detail": "含 3300 万字符，用于构建、发布和测试"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "lovart",
-  "kind": "promo",
-  "title": "HappyWan 最高5折",
-  "detail": "升级另赠最长 180 天无限生成。"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "kling",
-  "kind": "promo",
-  "title": "首月 30% 折扣",
-  "detail": "Standard $6.99、Pro $25.99、Premier $144.99、Ultra+ $432.99；仅限首次购买一次，月付可随时取消"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "kling",
-  "kind": "promo",
-  "title": "图像 8K 折扣",
-  "detail": "Kling Image 4.0 - 8K 可享 40% 折扣"
- },
- {
-  "t": "2026-12-08 06:42",
-  "id": "kling",
-  "kind": "promo",
-  "title": "4K 生成限时优惠",
-  "detail": "Dolby Vision 生成限时 62% 折扣，含 2 次免费试用"
- },
- {
   "t": "2026-12-08 06:42",
   "id": "kling",
   "kind": "promo",
@@ -2156,5 +2075,84 @@
   "kind": "promo",
   "title": "限时免费额度",
   "detail": "可领取限时免费额度，仅限在 Kling AI 平台使用。"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "grok",
+  "kind": "promo",
+  "title": "Premium 14天免费试用",
+  "detail": "前14天$0，之后$30/月"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "copilot",
+  "kind": "promo",
+  "title": "Fusion用量7折",
+  "detail": "Copilot Fusion 用量减价 30%，截至 12 月 31 日"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Starter 首月特价",
+  "detail": "首月费用 $1，之后每月 $6；截至 1 月 12 日。"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "Creator 首月特价",
+  "detail": "首月 $11（5 折），之后每月 $22；可随时暂停或取消。"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "elevenlabs",
+  "kind": "promo",
+  "title": "初创企业免费 12 个月",
+  "detail": "33M 字符额度，用于构建、上线和测试，有效期 12 个月。"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "lovart",
+  "kind": "price",
+  "plan": "Pro",
+  "period": "year_monthly",
+  "from": "45 USD",
+  "to": "44 USD"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "lovart",
+  "kind": "promo",
+  "title": "Qwen新年限时优惠",
+  "detail": "指定方案最高6折，另最多赠300张免费图片"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "首月7折",
+  "detail": "首次购买付费方案首月享30%折扣，仅一次"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "邀请码加赠10%",
+  "detail": "输入邀请码升级可额外增加10%"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "限时免费积分",
+  "detail": "登录可领取限时免费积分和订阅专属权益"
+ },
+ {
+  "t": "2027-01-01 06:42",
+  "id": "kling",
+  "kind": "promo",
+  "title": "图像4.0最高67%折扣",
+  "detail": "使用Kling Image 4.0最高可享67%折扣"
  }
 ]
