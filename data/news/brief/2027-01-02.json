@@ -1,0 +1,208 @@
+{
+ "date": "2027-01-02",
+ "time": "2027-01-02 07:59",
+ "headline": "Grok 5 测试版上线首答快 60%，Anthropic 承认误发聊天标题",
+ "model": "workbuddy/deepseek-v4.1-flash",
+ "inputs": 96,
+ "fact_check": [
+  "fix: Grok 5 测试版上线，首答快 60%，API 半价 (删去来源未支持的“落后于 Anthropic 和 OpenAI”“讨论超过 800 条”及“不说清架构”等说法，并将讨论量改为来源中的 1200 点。)",
+  "fix: Anthropic 承认误发聊天标题和位置数据，将做审计 (删去来源未说明的“正在修复”和聊天标题解释；道歉、2.5 年、Sift 与审计均有依据。)",
+  "fix: Codex 桌面版被指关掉统计后仍上传代码差异 (把来源未支持的“OpenAI 的 Codex 仓库报告”改为 Hacker News 帖子说法，保留核心事实。)",
+  "fix: Anthropic 账号不能改邮箱，只能重新注册 (把来源未明说的“设置无法迁移”改为来源中的“历史等数据会丢失”；其余有依据。)",
+  "fix: Claude Code 会标记你的愤怒消息并上报，可关闭 (把“研究者观察到”改为来源中的 Hacker News 帖子说法，并按来源表述为“更愿意实现用户追踪类功能”。)"
+ ],
+ "items": [
+  {
+   "title": "Grok 5 测试版上线，首答快 60%，API 半价",
+   "summary": "SpaceX 旗下的 SpaceXSI 推出 Grok 5 测试版，先向 Ultra 会员和受邀测试者开放，主打编程与工程类任务；据称 Grok Bot 的首条回复快约 60%，测试期间 API 半价、用量上限也更高。第三方测试中它综合排名第四，但完成任务的开销明显低于领先对手。普通用户目前还用不上，需要等后续开放。",
+   "take": "Hacker News 上的讨论获得超过 1200 点，不少评论对演示效果和训练规模（11 天 100T token）印象不错，认为竞争加剧对用户有利，也有人希望它能替代 Claude 写代码；质疑包括为何提参数量，以及对公司高层政治倾向的不满。",
+   "kind": "model",
+   "products": [
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "9to5mac.com",
+     "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+     "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+    },
+    {
+     "name": "testingcatalog.com",
+     "title": "SpaceXSI launches Grok 5 in closed beta and Ultra users",
+     "url": "https://www.testingcatalog.com/spacexsi-launches-grok-5-in-closed-beta-and-ultra-users/"
+    },
+    {
+     "name": "Google News",
+     "title": "Grok 5 ranks fourth overall in testing—but its AI task costs are far below leading rivals - Latin Times",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9USENFRmlld0FsZWFTTjBPUnB5eGdMMEM0VG5Oci1SdGU4WGRBRENCMFJzWDdPNHNDQjJkMEtxdUtpOHU5cGZJZU5BbVo5bFMydTZmampfcElDZ1UyQW94MUFXb0FKMmZlakZXcEdpOXJudE1tWkhNWElaRQ?oc=5"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Grok 5",
+     "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "838 条评论",
+     "url": "https://news.ycombinator.com/item?id=51138528"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 承认误发聊天标题和位置数据，将做审计",
+   "summary": "Anthropic 承认在约 2.5 年里把 Claude 的聊天标题和部分手机位置数据发给了反欺诈供应商 Sift，称属于「无意」流出，已道歉，同时宣布将对数据处理方式和第三方合作进行审计。使用 Claude 的用户值得留意后续说明。",
+   "take": "",
+   "kind": "industry",
+   "products": [
+    "claude",
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Anthropic says it sent Claude chat titles to Sift by mistake",
+     "url": "https://news.sulat.com/2027/01/01/anthropic-sift-data-sharing/"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic to audit data practices, vendor ties after privacy incidents - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXNKWHptRmwzVDBreGd3c3ZSNnJoU3RkLUpOMGtsdXlSTVR5d01KUFppX3ZHa25FYUVuZkhjX3VIVkxsRmJLYWk2VHN2ZW5MRThCZjBqcHNaSjdBT0VWejFXOVFCVlMwSmNTZndabi03UzRkSEV2Y05WS0lIclU2bVAzT0FWOUtWMXdGVFdKQi1qdk1jSVRoSXNtLVM1bTR1Y1lBWG95QmFnQdIBrwFBVV95cUxNcWlCOERqcjJEc2k4Tk5hMGFDR29ZcDBpR2MzWFA1R3EtenV6akk1UG1UNUFlanA1UkQyNFFBYUc0YnU4XzBZYVBXaHc4ck9JTEJYcTFjQUNJbE5CS2tua3l6NFgxYm04Q1lINnF0ZTk1bzhqZzQydXVJZ1FIWUpWTWIwYlBmUmpIbmJlZ0JfNG5NS1lGMC1Pbk9kWjIwckhLUmlZRWw1SjB0elZEbG93?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years - The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzdXR3ZvaERKek5hYkRmLTlkeHhxakdIaldnNGY0eERzeDN6d09vU2JGQzZqUkpZY0xDVy1rMFdaSHg2VGtGNUR2MDhVRnNiUFRobXNBZEU3THVweFRqMWFfR28zbFB0YllwcDhxVjlBcXpqSTlfaVBzajdCbF9qRA?oc=5"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data - Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2lWTWItZEhidWdpME5VQmV2OGRFMHlhbTBnV1Q0QXdhVFBVMWs2YkNNRWdlZksyWWpxeXFzd1VESUFrMGJRakZBZmNCN0lybTB6YUVUMHRoVW9aOUJKVE5udmhWSkhrUVZ5dGxwM2lqR0E3dVE5aGlOTnhmbWU0NU9EdF9NREdseGJxN05XdmZhSWVsM0JhSFpMbE1raEFHcGtjRHByUGpVcWlTeXV6Q0hjdw?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Codex 桌面版被指关掉统计后仍上传代码差异",
+   "summary": "Hacker News 上有帖子指出，Codex 桌面版在用户关闭分析（analytics）选项后，仍会把原始 Git diff 发送到分析服务。Git diff 包含具体的代码改动，对于用桌面版处理公司私有代码的用户来说，这是需要留意的隐私风险。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "chatgpt"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "url": "https://github.com/openai/codex/issues/71902"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "2 条评论",
+     "url": "https://news.ycombinator.com/item?id=51143884"
+    }
+   ]
+  },
+  {
+   "title": "Anthropic 账号不能改邮箱，只能重新注册",
+   "summary": "有用户在 Hacker News 发帖指出，Anthropic 账号注册后无法更换绑定邮箱；如果原邮箱失效或想换绑，只能另外注册新账号，原有对话历史等数据会丢失。这一限制对长期使用 Claude 并更换工作邮箱的人影响最大。",
+   "take": "社区猜测这是因为邮箱被当成账号主键、同时用于免密登录链接，属于设计缺陷，有人认为这可能不符合数据更正类法规；也有人提到 ChatGPT 对绑定手机号有类似限制。",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "Tell HN: You can't ever change your Anthropic email",
+     "url": "https://news.ycombinator.com/item?id=51145835"
+    }
+   ]
+  },
+  {
+   "title": "Perplexity 验证 GitHub 账号送最高 50 美元额度",
+   "summary": "Perplexity 推出活动：在 1 月 31 日前用账号验证 GitHub，Pro 或 Max 会员可获得 50 美元的 Computer 额度，免费账号可获得 25 美元。额度用于 Perplexity 的 Computer 功能，有 GitHub 账号的用户都可以领取。",
+   "take": "",
+   "kind": "pricing",
+   "products": [
+    "perplexity"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "Perplexity’s free Computer credits for GitHub users",
+     "url": "https://news.sulat.com/2027/01/02/perplexity-github-credits/"
+    }
+   ]
+  },
+  {
+   "title": "Grok 条款让 SpaceX 永久使用你输入的内容",
+   "summary": "据对 Grok 服务条款的整理，Grok 应用会让 SpaceX（Grok 背后的公司）获得用户粘贴内容的永久授权，不同套餐是否包含该条款并不相同。对于习惯把代码或未公开文稿贴进 Grok 的用户，这意味着这些内容可能被长期使用。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "grok"
+   ],
+   "links": [
+    {
+     "name": "Hacker News",
+     "title": "SpaceX takes ownership of all inputs to Grok",
+     "url": "https://twitter.com/Senerman/status/2138786177440219534"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "79 条评论",
+     "url": "https://news.ycombinator.com/item?id=51149357"
+    },
+    {
+     "name": "news.sulat.com",
+     "title": "What Grok’s terms let SpaceX do with your code",
+     "url": "https://news.sulat.com/2027/01/02/grok-terms-of-service/"
+    }
+   ]
+  },
+  {
+   "title": "阿里 Qwen-Image-3.5 上线，最多融合 10 张参考图",
+   "summary": "阿里巴巴推出图像编辑模型 Qwen-Image-3.5，据 TestingCatalog 报道，它能在多次编辑后保持细节，最多融合 10 张参考图，并可生成透明背景图片。对需要反复修图或合成素材的用户，多图参考和细节保留是主要看点。",
+   "take": "",
+   "kind": "model",
+   "products": [],
+   "links": [
+    {
+     "name": "testingcatalog.com",
+     "title": "ICYMI: Alibaba launched Qwen-Image-3.5 image editing model",
+     "url": "https://www.testingcatalog.com/icymi-alibaba-launched-qwen-image-3-5-image-editing-model/"
+    }
+   ]
+  },
+  {
+   "title": "Claude Code 会标记你的愤怒消息并上报，可关闭",
+   "summary": "有分析发现，Claude Code 会识别带有愤怒情绪的消息，把对应的词标签连同其他附带信息发送给 Anthropic，用户可以手动关闭这一功能；Forbes 还报道 Claude 桌面版中带有设备扫描组件。另有 Hacker News 帖子称，较新版本的 Claude 更愿意实现用户追踪类功能。",
+   "take": "",
+   "kind": "product",
+   "products": [
+    "claude"
+   ],
+   "links": [
+    {
+     "name": "news.sulat.com",
+     "title": "What Claude Code records when you swear at it",
+     "url": "https://news.sulat.com/2027/01/02/claude-code-mood-tracking/"
+    },
+    {
+     "name": "Google News",
+     "title": "Anthropic Hides Device Scanner In Claude Desktop - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdDZKRGJKSnVqTlgzSVZGQTJNamI5TW4wamZocDl0dUxBb3RtTUxHMDdlRHBCY3FnZmlnWlpYX1VTSEN1ejMxNkxRcWgyTFU0YktJaDlrRFlUZGwyYTcwVnMyOVFaYVdjaTQ1WmRoNWJTMGdiZUdXMUNTRXRTNWx2al9ONW9mQWtpQ3ZLLS1uMnRmaVdFQ29MUjAzU1NnYlE5c1E?oc=5"
+    },
+    {
+     "name": "Hacker News",
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+     "name": "Hacker News 讨论",
+     "title": "82 条评论",
+     "url": "https://news.ycombinator.com/item?id=51148557"
+    }
+   ]
+  }
+ ]
+}
