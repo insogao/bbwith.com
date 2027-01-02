@@ -1918,5 +1918,26 @@
   "removed_gone": [
    "G71286073"
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "plan": "google-ai/pro",
+  "full": true,
+  "picked": [],
+  "dropped": []
+ },
+ {
+  "date": "2027-01-02",
+  "plan": "claude/pro",
+  "full": true,
+  "picked": [
+   {
+    "goods_no": "G73095534",
+    "shop": "似梦AI",
+    "total": 190.18,
+    "reason": "官方美卡充值、掉订阅按使用天数退款且下单前检测规则清楚，店铺有1000元保证金和132人付款，虽价格偏高但条款与售后信号明显更好。"
+   }
+  ],
+  "dropped": []
  }
 ]
